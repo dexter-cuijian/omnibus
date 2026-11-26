@@ -1,4 +1,7 @@
 registerSiteTranslations({
+  '项目与许可':'Project and licensing',
+  '源代码':'Source code',
+  '素材与许可':'Credits and licenses',
   '专题快捷入口':'Topic shortcuts',
   '3D 展厅':'3D gallery',
   '王冠纪年':'Crown Chronicle',

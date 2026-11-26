@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Omnibus, please cite this repository and the relevant primary sources."
+title: "Omnibus · 万象志"
+type: software
+authors:
+  - name: Omnibus contributors
+repository-code: "https://github.com/dexter-cuijian/omnibus"
+url: "https://dexter-cuijian.github.io/omnibus/"
+license: MIT

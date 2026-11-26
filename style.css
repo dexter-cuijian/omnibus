@@ -74,6 +74,9 @@ figcaption .credit{padding:0;margin-top:6px}
 footer{border-top:1px solid var(--line);color:var(--muted)}
 footer>div{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:15px}
 footer .brand{font-size:16px}
+.project-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 14px;font-size:12px}
+.project-links a{padding-block:5px}
+.project-links a:hover,.project-links a:focus-visible{color:var(--gold)}
 footer .brand img{width:33px;height:33px}
 @media(max-width:1050px){.shell,.top-inner,footer>div{width:calc(100% - 64px)}.comparison{gap:14px}}
 @media(max-width:720px){
@@ -469,6 +472,8 @@ body[data-page="landing"] .top,body[data-page="landing"] footer{display:none}
   display:flex;align-items:center;min-height:44px;color:#f2e7d3;
   font:650 17px/1.2 var(--serif);letter-spacing:.06em;text-shadow:0 1px 6px #101820,0 0 12px #10182099;
 }
+.landing-masthead a{margin-inline-start:12px;padding:7px 0;color:#e7d2ac;font:500 12px/1.3 system-ui,sans-serif;letter-spacing:0}
+.landing-masthead a:hover{text-decoration:underline}
 .site-language{display:none}
 body[data-page="landing"] .site-language{
   display:flex;position:fixed;z-index:4;top:max(12px,env(safe-area-inset-top));right:max(clamp(14px,3vw,40px),env(safe-area-inset-right));

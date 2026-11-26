@@ -1,0 +1,37 @@
+# Omnibus · 万象志
+
+[Live site](https://dexter-cuijian.github.io/omnibus/) · [简体中文](README.md) · [Contributing](CONTRIBUTING.md) · [Credits and licenses](THIRD_PARTY_NOTICES.md)
+
+Omnibus is a self-hostable interactive atlas for history, literature, and stories on screen.
+
+- **Crown Chronicle** follows British monarchs and major events through a timeline, historical maps, a royal family tree, side-by-side comparisons, and a 3D gallery.
+- **One Hundred Years of Solitude** follows the Buendía family through a family tree, character profiles, a plot timeline, and relationship guides filtered by episode.
+
+## Run locally
+
+You need Git and Python 3. The site uses plain HTML, CSS, and JavaScript with bundled libraries and datasets.
+
+```sh
+git clone https://github.com/dexter-cuijian/omnibus.git
+cd omnibus
+python3 -m http.server 8867 --bind 127.0.0.1
+```
+
+Open the [local site](http://127.0.0.1:8867/). The map and gallery load assets over HTTP. The gallery requires WebGL 2. Language and episode progress are stored in your browser.
+
+## Self-hosting and checks
+
+Serve the repository root with a static web server. Relative asset paths and hash routes support deployment under a subdirectory. For GitHub Pages, deploy from the root of the default branch.
+
+Run `python3 scripts/check.py` from the root with Python 3.9 or newer and Node.js 22 or newer. GitHub Actions runs the same checks on pushes and pull requests.
+
+## Project layout
+
+- `index.html`, `app.js`, and `style.css` contain the page shell, routes, and styles.
+- `history.js`, `pre-1066.js`, `biographies.js`, and `relationship-data.js` hold history and relationship data.
+- `macondo*.js` contains the Macondo content and interactions. `translations-*.js` provides the English localization.
+- `assets/` holds images and map data. `vendor/` holds bundled libraries and their license texts.
+
+## License
+
+The original code and project documentation are licensed under [MIT](LICENSE). Images, map datasets, and bundled libraries retain their respective licenses. See the [third-party notices](THIRD_PARTY_NOTICES.md).

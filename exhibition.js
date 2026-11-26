@@ -73,7 +73,7 @@ function guideDetail(entry) {
 
 function landing() {
   return `<div class="cover-guide">
-  <header class="landing-masthead">万象志</header>
+  <header class="landing-masthead"><span>万象志</span><a href="https://github.com/dexter-cuijian/omnibus">源代码</a></header>
   <section class="cover" aria-labelledby="cover-title">
     <div class="cover-copy">
       <img src="assets/crown.svg" alt="" width="48" height="48">
