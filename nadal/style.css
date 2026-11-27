@@ -389,3 +389,7 @@ main:has(> .grounds){background:linear-gradient(136deg,#3e211c,#51271c 48%,#2219
   .topic-header.mast nav a{display:flex;align-items:center;min-height:44px;padding:4px 6px;white-space:normal;font-size:13px}
   .filters button,.year-grid a{min-height:44px}
 }
+
+@media (741px <= width <= 1050px) {
+  .topic-header.mast nav { gap: clamp(9px,1.2vw,16px); }
+}

@@ -27,6 +27,7 @@ registerSiteTranslations({
   '纳达尔捧着 2019 年法网冠军奖杯竖起拇指':'Rafael Nadal giving a thumbs-up with the 2019 French Open trophy',
   '法网 2019 · Corinne Dubreuil / FFT':'2019 French Open · Corinne Dubreuil / FFT',
   '返回万象志首页':'Back to Omnibus home',
+  '专题封面':'Topic cover',
   '开始阅读':'Start reading',
   '专题目录':'Topics',
   '首页专题目录':'Home topics',

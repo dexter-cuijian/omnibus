@@ -416,6 +416,14 @@ function render() {
   } else if (route.view === 'relations') {
     if (changedView) window.scrollTo(0,0);
     mountedRelations.update(route.id,route.figure);
+  } else if (route.view === 'landing' && changedView) {
+    const selected = new URLSearchParams(location.search).get('topic');
+    const topic = omnibusTopics.find(entry => entry.id === selected);
+    const title = topic && document.getElementById(topic.titleId);
+    if (title) {
+      title.focus({preventScroll:true});
+      title.closest('.cover').scrollIntoView({block:'start',behavior:'instant'});
+    } else window.scrollTo(0,0);
   } else if (route.view === 'gallery' && route.id) {
     document.getElementById('portrait-' + route.id)?.scrollIntoView({block:'center'});
   } else {

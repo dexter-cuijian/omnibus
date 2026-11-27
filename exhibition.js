@@ -73,7 +73,7 @@ function guideDetail(entry) {
 
 function landing() {
   return `<div class="cover-guide">
-  <header class="landing-masthead"><span>万象志</span></header>
+  <header class="landing-masthead"><a href="./">万象志</a></header>
   ${omnibusTopics.map((topic,index) => {
     const heading = index === 0 ? 'h1' : 'h2';
     return `<section class="cover cover-${topic.id}" aria-labelledby="${topic.titleId}">
@@ -274,6 +274,13 @@ function mountLanding(guide, signal) {
   },{signal});
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const showCover = cover => cover.scrollIntoView({behavior:reducedMotion.matches ? 'instant' : 'smooth'});
+  const home = guide.querySelector('.landing-masthead a');
+  home.addEventListener('click',event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    history.replaceState(null,'',home.href);
+    showCover(covers[0]);
+  },{signal});
   let wheelTimer;
   let wheelDistance = 0;
   let wheelHandled = false;

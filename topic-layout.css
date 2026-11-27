@@ -20,19 +20,17 @@
 
 .topic-menu-toggle{display:none}
 .topic-header [data-topic-menu-panel][hidden]{display:none!important}
-@media(max-width:740px){
-  .topic-header .topic-menu-toggle{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    grid-column:2;grid-row:1;justify-self:end;min-height:44px;padding:0 12px;
-    border:1px solid currentColor;border-radius:6px;background:transparent;
-    color:var(--gold,var(--bright));font:inherit;font-size:13px;
-  }
-  .topic-menu-toggle::after{
-    content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;
-    transform:translateY(-2px) rotate(45deg);
-  }
-  .topic-menu-toggle[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+
+.topic-header[data-topic-compact] .topic-menu-toggle{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:0 12px;border:1px solid currentColor;border-radius:6px;background:transparent;
+  color:var(--gold,var(--bright));font:inherit;font-size:13px;
 }
+.topic-menu-toggle::after{
+  content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;
+  transform:translateY(-2px) rotate(45deg);
+}
+.topic-menu-toggle[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
 
 .topic-footer {
   border-top: 1px solid var(--line);
@@ -131,4 +129,36 @@
   color: var(--gold, var(--bright));
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.topic-header-actions {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 8px;
+}
+
+.topic-header .topic-site-name {
+  flex: none;
+  margin-inline-start: 6px;
+  color: var(--gold, var(--bright));
+  font: 600 11px/1.2 system-ui, sans-serif;
+  white-space: nowrap;
+}
+
+.topic-header .topic-cover-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 5px;
+  color: var(--gold, var(--bright));
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.topic-cover-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 740px) {
+  .topic-header-actions { grid-area: 1 / 2; gap: 5px; }
+  .topic-header .topic-cover-link { font-size: 12px; }
 }
