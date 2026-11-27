@@ -73,7 +73,7 @@ function guideDetail(entry) {
 
 function landing() {
   return `<div class="cover-guide">
-  <header class="landing-masthead"><span>万象志</span><a href="https://github.com/dexter-cuijian/omnibus">源代码</a></header>
+  <header class="landing-masthead"><span>万象志</span></header>
   ${omnibusTopics.map((topic,index) => {
     const heading = index === 0 ? 'h1' : 'h2';
     return `<section class="cover cover-${topic.id}" aria-labelledby="${topic.titleId}">
