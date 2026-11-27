@@ -65,7 +65,7 @@ function guideDetail(entry) {
   </div>
   <div class="sheet-actions">${hasHistoricalLocation(entry.id) ? `<a class="button secondary" href="#/map/${entry.id}">在地图查看 ↗</a>` : ''}${entry.id === 'conquest' || entry.id === 'stamford-bridge' ? '<a class="button secondary" href="#/map/norman-1066">查看 1066 专题 ↗</a>' : ''}${entry.event ? '' : `<a class="button secondary" href="${relationHref(entry.id)}">人物关系 ↗</a>`}${['roses','henry-vi-return','bosworth'].includes(entry.id) ? '<a class="button secondary" href="#/map/wars-of-the-roses">查看玫瑰战争专题 ↗</a>' : ''}<button class="button secondary" type="button" data-copy-detail>复制链接</button></div>
   ${richard ? `<details class="sheet-reconstruction"><summary>理查三世的艺术重建</summary><figure class="bust">
-    <div class="bust-stage" aria-label="理查三世可旋转 3D 艺术半身像"><img class="bust-fallback" src="assets/richard-reconstruction.png" alt="理查三世二维艺术重建"></div>
+    <div class="bust-stage" aria-label="理查三世可旋转 3D 艺术半身像"><img class="bust-fallback" src="assets/richard-reconstruction.webp" alt="理查三世二维艺术重建" loading="lazy"></div>
     <div class="bust-controls" hidden><button type="button" data-turn="-1" aria-label="向左旋转半身像">←</button><span>拖动旋转</span><button type="button" data-turn="1" aria-label="向右旋转半身像">→</button></div>
     <figcaption>参考后世画像的艺术诠释，五官与服饰含推测。${sourceNote('莱斯特大学面貌复原研究','https://le.ac.uk/richard-iii/identification/what-we-know-now/face-of-a-king')}</figcaption>
   </figure></details>` : ''}`;

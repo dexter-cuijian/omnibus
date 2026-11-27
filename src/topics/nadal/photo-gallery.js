@@ -1,18 +1,17 @@
-async function mountPhotoGallery() {
-  if (data.photosReady) await data.photosReady;
+function mountPhotoGallery() {
   const wall = get("photo-wall");
   const dialog = get("photo-dialog");
   const filterList = get("photo-filters");
   const categories = ["全部", ...new Set(data.photos.map(photo => photo.group))];
   let category = "全部";
-  let visible = data.photos;
+  let visible;
   let index = 0;
 
   function renderPhotos() {
-    visible = category === "全部" ? data.photos : data.photos.filter(photo => photo.group === category);
+    visible = category === "全部" ? [...data.photos] : data.photos.filter(photo => photo.group === category);
     filterList.querySelectorAll("button").forEach(button => button.setAttribute("aria-pressed", button.dataset.filter === category));
     wall.innerHTML = visible.map(photo => `<button type="button" class="photo-card" data-photo="${photo.id}">
-      <img src="${photo.image}" alt="" loading="lazy">
+      <img src="${photo.thumbnail || photo.image}" alt="" loading="lazy" decoding="async">
       <span class="photo-label"><small>${photo.date.slice(0,4)} · ${photo.group}</small><strong>${photo.title}</strong></span>
       <span class="photo-open" aria-hidden="true">↗</span></button>`).join("");
   }
@@ -95,6 +94,14 @@ async function mountPhotoGallery() {
   });
   renderPhotos();
   openFromHash();
+  data.photosReady?.then(() => {
+    const refresh = () => {
+      renderPhotos();
+      openFromHash();
+    };
+    if (dialog.open) dialog.addEventListener("close", refresh, {once:true});
+    else refresh();
+  });
 }
 
 if (document.getElementById("photo-wall")) mountPhotoGallery();

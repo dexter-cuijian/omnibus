@@ -20,10 +20,8 @@ if (pageWithArt) {
   const artId = pageWithArt.dataset.pageArt;
   const photo = pagePhotos[artId] || data.photos.find(item => item.id === artId);
   if (photo) {
-    const image = photo.image || `assets/page-art/${artId}.jpg`;
     const credit = `${photo.title} · ${photo.credit} · ${photo.licenseName}`;
-    pageWithArt.insertAdjacentHTML("afterbegin", `<div class="page-art" aria-hidden="true"><img src="${image}" alt=""></div>
-      <a class="page-art-credit" href="${photo.source}" title="${credit}" aria-label="背景照片 · ${credit}">照片来源 ↗</a>`);
+    pageWithArt.insertAdjacentHTML("afterbegin", `<a class="page-art-credit" href="${photo.source}" title="${credit}" aria-label="背景照片 · ${credit}">照片来源 ↗</a>`);
     if (artId === "big-three" && ["localhost","127.0.0.1","[::1]"].includes(location.hostname)) {
       const preview = new Image();
       preview.src = "assets/local-preview/laver-cup-big-three.jpg";

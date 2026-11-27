@@ -64,8 +64,18 @@ def main():
         if not (ROOT / "assets" / "macondo-portraits" / f"{character_id}.webp").is_file():
             raise SystemExit(f"Missing Macondo illustration for {character_id}")
 
+    photo_js = (ROOT / "src" / "topics" / "nadal" / "photos.js").read_text(encoding="utf-8")
+    public_photos = photo_js.split("const localPhotoPreview", 1)[0]
+    photo_ids = re.findall(r'^  \["([a-z0-9-]+)","\d{4}', public_photos, re.MULTILINE)
+    if not photo_ids:
+        raise SystemExit("No public Nadal photographs found")
+    for photo_id in photo_ids:
+        for image in (f"champions/{photo_id}.jpg", f"thumbnails/{photo_id}.webp"):
+            if not (ROOT / "nadal" / "assets" / image).is_file():
+                raise SystemExit(f"Missing Nadal gallery asset: {image}")
+
     count = len(credits) + len(macondo_ids)
-    print(f"JavaScript, topic routes, HTML assets, GeoJSON, and {count} portrait files verified.")
+    print(f"JavaScript, topic routes, HTML assets, GeoJSON, {count} portraits and {len(photo_ids)} gallery photos verified.")
 
 
 if __name__ == "__main__":

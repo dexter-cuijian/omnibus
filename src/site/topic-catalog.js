@@ -14,6 +14,7 @@ const omnibusTopics = [
     title: '王冠纪年', titleId: 'cover-title',
     copy: '英国君王图谱 <span aria-hidden="true">·</span> 公元 43 年至今',
     icon: 'assets/crown.svg', image: 'assets/westminster-photochrom.webp',
+    mobileImage: 'assets/westminster-cover-mobile.webp',
     alt: '约 1890 年的伦敦威斯敏斯特宫与街景',
     credit: ['威斯敏斯特宫 · 约 1890 年 · 美国国会图书馆','https://commons.wikimedia.org/wiki/File:Houses_of_Parliament,_London,_England_LCCN92518894.jpg']
   },
@@ -29,6 +30,7 @@ const omnibusTopics = [
     },
     title: '百年孤独', titleId: 'cover-macondo-title', original: 'Cien años de soledad', originalLanguage: 'es',
     copy: '从马孔多的建立，读到布恩迪亚家族第七代。', image: 'assets/aracataca-station.jpg',
+    mobileImage: 'assets/aracataca-cover-mobile.webp',
     alt: '哥伦比亚阿拉卡塔卡火车站',
     credit: ['阿拉卡塔卡火车站 · Daniel Mendez Moran · CC BY-SA 4.0 · 缩放','https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg','https://creativecommons.org/licenses/by-sa/4.0/'],
     localCover: {
@@ -46,6 +48,7 @@ const omnibusTopics = [
     ],
     copy: '红土之王 <span aria-hidden="true">·</span> 生涯时间线、经典对决与冠军展馆',
     icon: 'nadal/assets/nadal-bull.png', image: 'nadal/assets/nadal-paris-2006-cover.jpg',
+    mobileImage: 'nadal/assets/nadal-cover-mobile.webp',
     alt: '纳达尔捧着 2006 年法网冠军奖杯',
     credit: ['法网 2006 · Sylvain Weber · CC BY-SA 2.0','https://commons.wikimedia.org/wiki/File:Nadal_photographi%C3%A9.jpg','https://creativecommons.org/licenses/by-sa/2.0/'],
     localCover: {
@@ -55,6 +58,11 @@ const omnibusTopics = [
     }
   }
 ];
+
+function landingTopic() {
+  const id = new URLSearchParams(location.search).get('topic');
+  return omnibusTopics.find(topic => topic.id === id);
+}
 
 const topicSections = omnibusTopics.flatMap(topic => Object.entries(topic.sections || {}).map(
   ([slug, routes]) => ({path: topic.path + slug + '/', routes})

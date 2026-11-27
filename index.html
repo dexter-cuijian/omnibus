@@ -6,6 +6,22 @@
 <meta name="description" content="万象志 Omnibus 是一个开源互动专题网站，收录历史、文学和影视作品中的人物、关系与事件。">
 <meta name="theme-color" content="#121915">
 <title>万象志</title>
+<!-- Landing image preload -->
+<script>
+(() => {
+  if (location.hash && location.hash !== '#/') return;
+  const images = [["chronicle","assets/westminster-photochrom.webp","assets/westminster-cover-mobile.webp"],["macondo","assets/aracataca-station.jpg","assets/aracataca-cover-mobile.webp"],["nadal","nadal/assets/nadal-paris-2006-cover.jpg","nadal/assets/nadal-cover-mobile.webp"]];
+  const id = new URLSearchParams(location.search).get('topic');
+  const [, desktop, mobile] = images.find(cover => cover[0] === id) || images[0];
+  const link = document.createElement('link');
+  link.rel = 'preload';
+  link.as = 'image';
+  link.fetchPriority = 'high';
+  link.href = mobile && matchMedia('(max-width: 700px)').matches ? mobile : desktop;
+  document.head.append(link);
+})();
+</script>
+<!-- End landing image preload -->
 <link rel="icon" href="assets/crown.svg" type="image/svg+xml">
 <link rel="stylesheet" href="src/shared/topic-layout.css">
 <link rel="stylesheet" href="src/site/style.css">

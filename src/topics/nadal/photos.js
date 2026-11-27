@@ -14,6 +14,7 @@ window.nadalData.photos = [
 ].map(([id,date,group,title,caption,credit,license,file,titleId]) => ({
   id,date,group,title,caption,credit,titleId,
   image:"assets/champions/" + id + ".jpg",
+  thumbnail:"assets/thumbnails/" + id + ".webp",
   source:"https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replaceAll(" ","_")),
   licenseName:"CC " + license.replace("/"," ").toUpperCase(),
   licenseUrl:"https://creativecommons.org/licenses/" + license + "/"

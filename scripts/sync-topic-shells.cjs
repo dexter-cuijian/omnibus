@@ -3,7 +3,8 @@ const { resolve, dirname } = require('node:path');
 const topics = require('../src/site/topic-catalog.js');
 
 const root = resolve(__dirname, '..');
-const shell = readFileSync(resolve(root, 'index.html'), 'utf8');
+const homepagePath = resolve(root, 'index.html');
+const homepage = readFileSync(homepagePath, 'utf8');
 const check = process.argv.includes('--check');
 const claimed = {id: new Set(), titleId: new Set(), path: new Set(), hash: new Set()};
 const directory = /^(?:[a-z0-9]+(?:-[a-z0-9]+)*\/)+$/;
@@ -18,7 +19,7 @@ for (const topic of topics) {
   claim('titleId', topic.titleId, topic);
   claim('path', topic.path, topic);
   if (!directory.test(topic.path)) throw new Error(`${topic.id}: invalid directory route ${topic.path}`);
-  for (const asset of [topic.image, topic.icon].filter(Boolean)) {
+  for (const asset of [topic.image, topic.mobileImage, topic.icon].filter(Boolean)) {
     const file = resolve(root, asset);
     if (!existsSync(file) || !statSync(file).isFile()) throw new Error(`${topic.id}: missing cover asset ${asset}`);
   }
@@ -43,6 +44,37 @@ for (const topic of topics) {
     }
   }
 }
+
+const preloadBlock = /<!-- Landing image preload -->[\s\S]*?<!-- End landing image preload -->\n/;
+if (!preloadBlock.test(homepage)) throw new Error('Missing landing image preload markers in index.html');
+const images = JSON.stringify(topics.map(topic => [topic.id, topic.image, topic.mobileImage]))
+  .replaceAll('<', '\\u003c');
+const preload = `<!-- Landing image preload -->
+<script>
+(() => {
+  if (location.hash && location.hash !== '#/') return;
+  const images = ${images};
+  const id = new URLSearchParams(location.search).get('topic');
+  const [, desktop, mobile] = images.find(cover => cover[0] === id) || images[0];
+  const link = document.createElement('link');
+  link.rel = 'preload';
+  link.as = 'image';
+  link.fetchPriority = 'high';
+  link.href = mobile && matchMedia('(max-width: 700px)').matches ? mobile : desktop;
+  document.head.append(link);
+})();
+</script>
+<!-- End landing image preload -->
+`;
+if (homepage.replace(preloadBlock, preload) !== homepage) {
+  if (check) {
+    console.error('Outdated landing image preload; run node scripts/sync-topic-shells.cjs.');
+    process.exitCode = 1;
+  } else {
+    writeFileSync(homepagePath, homepage.replace(preloadBlock, preload));
+  }
+}
+const shell = homepage.replace(preloadBlock, '');
 
 for (const topic of topics.filter(entry => entry.defaultHash)) {
   const entries = [

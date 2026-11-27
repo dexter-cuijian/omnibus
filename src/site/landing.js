@@ -1,4 +1,5 @@
 function landing() {
+  const initial = landingTopic() || omnibusTopics[0];
   return `<div class="cover-guide">
   <header class="landing-masthead"><a href="./">万象志</a></header>
   ${omnibusTopics.map((topic,index) => {
@@ -12,7 +13,10 @@ function landing() {
         <a class="cover-entry" href="${topic.defaultHash ? topicRouteUrl(topic.defaultHash) : topic.path}" ${topic.language ? `hreflang="${topic.language}"` : ''} aria-label="开始阅读${topic.title}${topic.id === 'nadal' ? '专题' : ''}">开始阅读 <span aria-hidden="true">→</span></a>
       </div>
       <figure class="cover-art">
-        <img src="${topic.image}" alt="${topic.alt}" ${index === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>
+        <picture>
+          ${topic.mobileImage ? `<source media="(max-width: 700px)" srcset="${topic.mobileImage}">` : ''}
+          <img src="${topic.image}" alt="${topic.alt}" ${topic === initial ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>
+        </picture>
         <figcaption>${sourceNote(...topic.credit)}</figcaption>
       </figure>
     </section>`;
@@ -31,6 +35,7 @@ function mountLanding(guide, signal) {
       preview.decode().then(() => {
         if (signal.aborted) return;
         const image = cover.querySelector('.cover-art img');
+        image.parentElement.querySelector('source')?.remove();
         image.src = preview.src;
         image.alt = localCover.alt;
         cover.classList.add('cover-' + id + '-local');
@@ -173,7 +178,8 @@ function mountLanding(guide, signal) {
   },{signal});
   trigger.addEventListener('click',() => {
     buttons.forEach((button,index) => {
-      button.querySelector('img').src = covers[index].querySelector('.cover-art img').src;
+      const image = covers[index].querySelector('.cover-art img');
+      button.querySelector('img').src = image.currentSrc || omnibusTopics[index].mobileImage || image.src;
     });
     sheet.showModal();
     revealCurrentInMenu();

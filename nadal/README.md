@@ -49,7 +49,7 @@ The local Rivalries preview can use the [2022 Laver Cup group photograph](https:
 - [Norman Brookes Challenge Cup](https://commons.wikimedia.org/wiki/File:Norman_Brookes_Challenge_Cup_(Australian_Open_-_Gentlemen%27s_single).svg) by Leovilok, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Wimbledon men's singles trophy](https://commons.wikimedia.org/wiki/File:Wimbledon_Trophy_(Wimbledon_-_Gentlemen%27s_single).svg) and [US Open men's singles trophy](https://commons.wikimedia.org/wiki/File:US_Open_Trophy_(US_Open_-_Gentlemen%27s_single).svg) by Flappiefh, both [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
-The photographs distributed with the championship gallery are available under their individual Creative Commons licenses. Each viewer caption displays the photographer, source and license. The offline files have been resized and the wall uses a cropped viewport. The viewer shows the full stored frame.
+The photographs distributed with the championship gallery are available under their individual Creative Commons licenses. Each viewer caption displays the photographer, source and license. The wall loads smaller WebP thumbnails in a cropped viewport. The viewer shows the full stored frame.
 
 Local previews may also show Roland-Garros / FFT photographs from 2014, 2019, and 2022. The files in `assets/local-preview/` are excluded from Git and require separate permission for redistribution. The public homepage uses the licensed 2006 photograph.
 

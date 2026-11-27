@@ -417,8 +417,7 @@ function render() {
     if (changedView) window.scrollTo(0,0);
     mountedRelations.update(route.id,route.figure);
   } else if (route.view === 'landing' && changedView) {
-    const selected = new URLSearchParams(location.search).get('topic');
-    const topic = omnibusTopics.find(entry => entry.id === selected);
+    const topic = landingTopic();
     const title = topic && document.getElementById(topic.titleId);
     if (title) {
       title.focus({preventScroll:true});
