@@ -384,7 +384,7 @@ main:has(> .grounds){background:linear-gradient(136deg,#3e211c,#51271c 48%,#2219
 @media(max-width:740px){
   html{scroll-padding-top:70px}
   .topic-header.mast{min-height:58px;gap:0 10px;padding-block:6px}
-  .topic-header .topic-home-link{min-height:44px;grid-column:1;grid-row:1}
+  .topic-header .topic-home-link{min-height:44px}
   .topic-header.mast nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px;min-width:0}
   .topic-header.mast nav a{display:flex;align-items:center;min-height:44px;padding:4px 6px;white-space:normal;font-size:13px}
   .filters button,.year-grid a{min-height:44px}

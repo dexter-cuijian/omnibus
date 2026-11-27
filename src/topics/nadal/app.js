@@ -307,15 +307,6 @@ if (get("vault")) {
 
 function showHash() {
   const hash = location.hash.slice(1);
-  if (document.querySelector(".hero")) {
-    const page = /^(vault|title\/|event\/|photos?$|photo\/)/.test(hash) ? "gallery/" :
-      /^(career$|match\/)/.test(hash) ? "career/" :
-      hash === "paris" ? "paris/" :
-      hash === "clay" ? "clay/" :
-      hash === "rivals" ? "rivals/" : "";
-    if (page) location.replace(new URL(page + location.hash, document.baseURI));
-    return;
-  }
   if (get("career") && /^(match|milestone)\//.test(hash)) {
     const id = hash.split("/")[1];
     if (!matchesForPage.some(m => m.id === id)) return;

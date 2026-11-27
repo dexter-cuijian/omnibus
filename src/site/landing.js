@@ -109,6 +109,8 @@ function mountLanding(guide, signal) {
   let focusIndex = -1;
   let pointerY;
   let frame = 0;
+  let prefetchTimer;
+  const prefetched = new Set();
   function layoutTopicArc() {
     if (compact.matches) return;
     const middle = list.scrollTop + list.clientHeight/2;
@@ -170,6 +172,18 @@ function mountLanding(guide, signal) {
     current = index;
     emphasizeTopics();
     revealCurrentInMenu();
+    clearTimeout(prefetchTimer);
+    const url = covers[index].querySelector('.cover-entry').href;
+    if (!prefetched.has(url) && !navigator.connection?.saveData) {
+      // Only warm the topic the reader has stopped on.
+      prefetchTimer = setTimeout(() => {
+        const link = document.createElement('link');
+        link.rel = 'prefetch';
+        link.href = url;
+        document.head.append(link);
+        prefetched.add(url);
+      },250);
+    }
   }
   const scheduleUpdate = () => { if (!frame) frame = requestAnimationFrame(markCurrentCover); };
   window.addEventListener('scroll',scheduleUpdate,{passive:true,signal});
@@ -257,6 +271,7 @@ function mountLanding(guide, signal) {
   signal.addEventListener('abort',() => {
     cancelAnimationFrame(frame);
     clearTimeout(wheelTimer);
+    clearTimeout(prefetchTimer);
   },{once:true});
   guide.addEventListener('click',event => {
     const button = event.target.closest('[data-cover-target]');

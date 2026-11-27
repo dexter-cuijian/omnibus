@@ -6,8 +6,6 @@
     const topicRoot = new URL(topic.path, siteRoot);
     const brand = document.createElement('a');
     brand.className = 'brand topic-home-link';
-    brand.href = siteRoot.href;
-    brand.setAttribute('aria-label','返回万象志首页');
     if (topic.icon) {
       const image = document.createElement('img');
       image.src = new URL(topic.icon, siteRoot).href;
@@ -32,21 +30,20 @@
     const row = header.querySelector('.top-inner') || header;
     const topic = header.dataset.topicHeader || (header.classList.contains('macondo-top') ? 'macondo' : 'chronicle');
     const brand = row.querySelector('.topic-home-link');
-    brand.href = siteRoot.href;
-    const siteName = document.createElement('span');
-    siteName.className = 'topic-site-name';
-    siteName.textContent = '万象志';
-    const royalLabel = header.classList.contains('royal-top') && brand.querySelector('span');
-    if (royalLabel) royalLabel.insertBefore(siteName,royalLabel.querySelector('small'));
-    else brand.append(siteName);
-    const actions = document.createElement('div');
-    actions.className = 'topic-header-actions';
-    const cover = document.createElement('a');
     const coverUrl = new URL(siteRoot);
     coverUrl.searchParams.set('topic',topic);
-    cover.href = coverUrl.href;
-    cover.className = 'topic-cover-link';
-    cover.textContent = '专题封面';
+    brand.href = coverUrl.href;
+    brand.setAttribute('aria-label','返回专题封面');
+    const siteName = document.createElement('a');
+    siteName.className = 'topic-site-name';
+    siteName.href = siteRoot.href;
+    siteName.textContent = '万象志';
+    const identity = document.createElement('div');
+    identity.className = 'topic-identity';
+    brand.replaceWith(identity);
+    identity.append(brand,siteName);
+    const actions = document.createElement('div');
+    actions.className = 'topic-header-actions';
 
     const panels = [...header.querySelectorAll('.tabs, .searchbox, .royal-sections, .macondo-top nav, .mast nav')];
     if (!panels.length) return;
@@ -59,7 +56,7 @@
       panel.dataset.topicMenuPanel = '';
     });
     toggle.setAttribute('aria-controls',panels.map(panel => panel.id).join(' '));
-    actions.append(toggle,cover);
+    actions.append(toggle);
     row.append(actions);
     function setOpen(open) {
       header.toggleAttribute('data-topic-compact',compact.matches);
