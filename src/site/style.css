@@ -661,6 +661,8 @@ body[data-page="map-story"]>main{display:flex;flex:1}
 .map-summit{color:#fcdfaa;text-shadow:0 1px 3px #18211b,0 0 4px #18211b;pointer-events:none}
 .map-summit .map-symbol{width:16px;height:16px;filter:drop-shadow(0 1px 1px #152019)}
 .map-summit span{position:absolute;right:20px;top:0;white-space:nowrap;font-size:11px;font-weight:650}
+.map-summit-right span{left:20px;right:auto;top:-12px}
+.map-summit-lower span{top:11px}
 .map-summit small{margin-left:2px;color:#f6e8d2;font-size:10px;font-weight:400}
 .map-event-type[data-kind],.map-symbol-key li,.map-cluster-events button{display:flex;align-items:center;gap:6px}
 .map-event-type[data-kind] .map-symbol,.map-symbol-key .map-symbol,.map-cluster-events .map-symbol,.map-axis-events .map-symbol{color:var(--map-symbol-color)}

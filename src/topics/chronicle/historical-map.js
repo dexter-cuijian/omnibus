@@ -63,8 +63,8 @@ function mapSymbol(kind) {
 const mapTerrainSource = 'https://www.naturalearthdata.com/downloads/10m-raster-data/10m-shaded-relief/';
 const mapSummits = [
   ['本尼维斯山','Ben Nevis',1345,56.797,-5.004],
-  ['斯科费尔峰','Scafell Pike',978,54.454,-3.212],
-  ['斯诺登山','Yr Wyddfa',1085,53.068,-4.076],
+  ['斯科费尔峰','Scafell Pike',978,54.454,-3.212,'map-summit-right'],
+  ['斯诺登山','Yr Wyddfa',1085,53.068,-4.076,'map-summit-lower'],
   ['卡朗图厄尔山','Carrauntoohil',1038,51.999,-9.742]
 ];
 
@@ -74,9 +74,9 @@ function mapTerrainLayer(L, map) {
   const relief = L.imageOverlay('assets/britain-relief.webp',[[43,-13],[62,11]],{
     pane:'terrain-shading', className:'map-terrain-relief', interactive:false, alt:''
   });
-  const summits = mapSummits.map(([name,en,elevation,lat,lng]) => L.marker([lat,lng],{
+  const summits = mapSummits.map(([name,en,elevation,lat,lng,labelClass = '']) => L.marker([lat,lng],{
     pane:'terrain-labels', interactive:false, keyboard:false,
-    icon:L.divIcon({className:'map-summit',iconSize:[17,17],iconAnchor:[8,8],
+    icon:L.divIcon({className:`map-summit ${labelClass}`,iconSize:[17,17],iconAnchor:[8,8],
       html:`${mapSymbol('summit')}<span>${siteLanguage === 'en' ? en : name} <small>${elevation} m</small></span>`})
   }));
   return L.layerGroup([relief,...summits]);
