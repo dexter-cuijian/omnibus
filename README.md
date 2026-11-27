@@ -39,3 +39,5 @@ Run `python3 scripts/check.py` from the root with Python 3.9 or newer and Node.j
 The original code and project documentation are licensed under [MIT](LICENSE). Images, map datasets, and bundled libraries retain their respective licenses. See the [third-party notices](THIRD_PARTY_NOTICES.md).
 
 See [Adding a topic](docs/adding-topics.md) for directory routes, the shared header and the homepage catalogue.
+
+See the [topic research roadmap](docs/topic-research-roadmap.md) for content and interaction improvements, and the [France and Germany plan](docs/france-germany-topics-plan.md) for the next history topics.

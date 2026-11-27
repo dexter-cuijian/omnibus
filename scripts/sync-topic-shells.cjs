@@ -18,6 +18,7 @@ for (const topic of topics) {
   claim('id', topic.id, topic);
   claim('titleId', topic.titleId, topic);
   claim('path', topic.path, topic);
+  if (!topic.icon) throw new Error(`${topic.id}: missing topic icon`);
   if (!directory.test(topic.path)) throw new Error(`${topic.id}: invalid directory route ${topic.path}`);
   for (const asset of [topic.image, topic.mobileImage, topic.icon].filter(Boolean)) {
     const file = resolve(root, asset);

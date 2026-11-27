@@ -4,9 +4,9 @@ Use directory URLs such as `/chronicle/map/`, `/macondo/stories/`, or `/nadal/pa
 
 ## Standalone topic
 
-1. Add an entry to [the topic catalogue](../src/site/topic-catalog.js) with an ID, directory path, title, unique title element ID, summary, cover image, alternative text and attribution. List the section directory paths and labels in `navigation`. Use an empty section path for the overview.
+1. Add an entry to [the topic catalogue](../src/site/topic-catalog.js) with an ID, directory path, title, unique title element ID, summary, topic icon, cover image, alternative text and attribution. List the section directory paths and labels in `navigation`. Use an empty section path for the overview.
 2. Use [the Nadal overview](../nadal/index.html) and [the Roland-Garros page](../nadal/paris/index.html) as examples for the directory markup. The section page sets `<base href="../">` so its relative assets and links resolve from the topic root. Link to directories and use fragments for state within a page, such as `nadal/paris/#path/2022`.
-3. Load the catalogue and the shared files in [`src/shared/`](../src/shared/). Set `data-topic-header` to the catalogue ID on `<header class="mast topic-header">`. Use `<footer class="topic-footer" data-topic-footer></footer>` for the shared footer. The header and footer use the catalogue for navigation and cross-topic links.
+3. Load the catalogue and the shared files in [`src/shared/`](../src/shared/). Set `data-topic-header` to the catalogue ID on `<header class="mast topic-header">`. The shared header wraps the topic icon and title in a single link to its cover. The adjacent Omnibus link goes to the first cover. Use `<footer class="topic-footer" data-topic-footer></footer>` for the shared footer.
 4. Put redistributable topic media under `<topic>/assets/` and record their sources and licenses. Keep local preview media out of Git. The homepage, menu, and other-topic links will pick up the new catalogue entry. Set `mobileImage` for a lighter mobile cover and run `node scripts/sync-topic-shells.cjs` to update the homepage image preload.
 
 ## Shared application shell

@@ -491,7 +491,8 @@ body[data-page="macondo"] .macondo-top{display:block;background:#202117;border-c
 .macondo-top .top-inner{gap:12px 24px}
 .macondo-top a{display:flex;align-items:center;min-height:44px;white-space:nowrap}
 .macondo-top a:hover{color:#edcb96}
-.macondo-top .macondo-masthead{position:relative;flex-direction:column;align-items:flex-start;justify-content:center;justify-self:start;font:700 22px/1.1 var(--serif)}
+.macondo-top .macondo-masthead{position:relative;flex-direction:column;align-items:flex-start;justify-content:center;justify-self:start;padding-inline-start:43px;font:700 22px/1.1 var(--serif)}
+.macondo-masthead img{position:absolute;inset-inline-start:0;top:50%;width:36px;height:36px;transform:translateY(-50%)}
 .macondo-masthead small{margin-top:5px;color:#d5b17a;font:italic 12px/1.2 var(--latin)}
 .macondo-top nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,36px);height:100%}
 .macondo-top nav a{font-size:14px}

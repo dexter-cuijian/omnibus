@@ -1,37 +1,39 @@
 (() => {
   const siteRoot = new URL('../../', document.currentScript.src);
-  for (const header of document.querySelectorAll('[data-topic-header]')) {
-    const topic = omnibusTopics.find(entry => entry.id === header.dataset.topicHeader);
-    if (!topic?.navigation) continue;
-    const topicRoot = new URL(topic.path, siteRoot);
-    const brand = document.createElement('a');
-    brand.className = 'brand topic-home-link';
-    if (topic.icon) {
-      const image = document.createElement('img');
-      image.src = new URL(topic.icon, siteRoot).href;
-      image.alt = '';
-      brand.append(image);
-    }
-    brand.append(topic.title);
-
-    const nav = document.createElement('nav');
-    nav.setAttribute('aria-label','专题导览');
-    for (const [path, title] of topic.navigation) {
-      const link = document.createElement('a');
-      link.href = new URL(path, topicRoot).href;
-      link.textContent = title;
-      if (link.pathname === location.pathname) link.setAttribute('aria-current','page');
-      nav.append(link);
-    }
-    header.replaceChildren(brand,nav);
-  }
   document.querySelectorAll('.topic-header').forEach((header,index) => {
     const compact = matchMedia(header.classList.contains('macondo-top') ? '(max-width: 1100px)' : '(max-width: 740px)');
     const row = header.querySelector('.top-inner') || header;
-    const topic = header.dataset.topicHeader || (header.classList.contains('macondo-top') ? 'macondo' : 'chronicle');
-    const brand = row.querySelector('.topic-home-link');
+    const topicId = header.dataset.topicHeader || (header.classList.contains('macondo-top') ? 'macondo' : 'chronicle');
+    const topic = omnibusTopics.find(entry => entry.id === topicId);
+    if (!topic) return;
+    let brand = row.querySelector('.topic-home-link');
+    if (!brand && topic.navigation) {
+      brand = document.createElement('a');
+      brand.className = 'brand topic-home-link';
+      brand.textContent = topic.title;
+      const nav = document.createElement('nav');
+      nav.setAttribute('aria-label','专题导览');
+      const topicRoot = new URL(topic.path, siteRoot);
+      for (const [path, title] of topic.navigation) {
+        const link = document.createElement('a');
+        link.href = new URL(path, topicRoot).href;
+        link.textContent = title;
+        if (link.pathname === location.pathname) link.setAttribute('aria-current','page');
+        nav.append(link);
+      }
+      row.replaceChildren(brand,nav);
+    }
+    if (!brand) return;
+    if (!brand.querySelector('img') && topic.icon) {
+      const image = document.createElement('img');
+      image.src = new URL(topic.icon, siteRoot).href;
+      image.alt = '';
+      image.width = 36;
+      image.height = 36;
+      brand.prepend(image);
+    }
     const coverUrl = new URL(siteRoot);
-    coverUrl.searchParams.set('topic',topic);
+    coverUrl.searchParams.set('topic',topic.id);
     brand.href = coverUrl.href;
     brand.setAttribute('aria-label','返回专题封面');
     const siteName = document.createElement('a');
