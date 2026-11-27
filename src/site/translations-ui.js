@@ -190,6 +190,6 @@ registerSiteTranslations({
 });
 
 registerSiteTranslations({
-  '哥伦比亚阿拉卡塔卡火车站':'Aracataca railway station, Colombia',
-  '阿拉卡塔卡火车站 · Daniel Mendez Moran · CC BY-SA 4.0 · 缩放':'Aracataca railway station · Daniel Mendez Moran · CC BY-SA 4.0 · resized'
+  '俯瞰哥伦比亚托利马省翁达的屋顶、群山和马格达莱纳河':'A view over Honda, Tolima, Colombia, with rooftops, mountains, and the Magdalena River',
+  '翁达全景 · Philipp Weigell · CC BY 3.0 · 裁切与缩放':'Honda panorama · Philipp Weigell · CC BY 3.0 · cropped and resized'
 });

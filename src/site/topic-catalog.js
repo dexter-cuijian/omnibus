@@ -29,10 +29,10 @@ const omnibusTopics = [
       background: ['#/macondo/section/background']
     },
     title: '百年孤独', titleId: 'cover-macondo-title', original: 'Cien años de soledad', originalLanguage: 'es',
-    copy: '从马孔多的建立，读到布恩迪亚家族第七代。', image: 'assets/aracataca-station.jpg',
-    mobileImage: 'assets/aracataca-cover-mobile.webp',
-    alt: '哥伦比亚阿拉卡塔卡火车站',
-    credit: ['阿拉卡塔卡火车站 · Daniel Mendez Moran · CC BY-SA 4.0 · 缩放','https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg','https://creativecommons.org/licenses/by-sa/4.0/'],
+    copy: '从马孔多的建立，读到布恩迪亚家族第七代。', image: 'assets/honda-panorama-cover.webp',
+    mobileImage: 'assets/honda-panorama-cover-mobile.webp',
+    alt: '俯瞰哥伦比亚托利马省翁达的屋顶、群山和马格达莱纳河',
+    credit: ['翁达全景 · Philipp Weigell · CC BY 3.0 · 裁切与缩放','https://commons.wikimedia.org/wiki/File:Honda_(Panorama).jpg','https://creativecommons.org/licenses/by/3.0/'],
     localCover: {
       image: 'assets/macondo-local/macondo-town.webp',
       alt: '哥伦比亚剧集搭建的马孔多街道、广场与树木',

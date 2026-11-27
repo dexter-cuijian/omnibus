@@ -24,6 +24,7 @@
 | --- | --- | --- |
 | `assets/westminster-photochrom.webp` | [Houses of Parliament, London, England](https://commons.wikimedia.org/wiki/File:Houses_of_Parliament,_London,_England_LCCN92518894.jpg), Detroit Publishing Company photochrom, Library of Congress collection. Resized and converted to WebP. | Public domain status noted in the linked record |
 | `assets/aracataca-station.jpg` | [Aracataca train station](https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg), Daniel Mendez Moran. Resized. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/honda-panorama-cover.webp`, `assets/honda-panorama-cover-mobile.webp` | [Honda (Panorama)](https://commons.wikimedia.org/wiki/File:Honda_(Panorama).jpg), Philipp Weigell. Cropped and resized separately for desktop and mobile, then converted to WebP. | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 
 The Nadal carousel cover uses the resized [2006 Roland-Garros trophy photograph](https://commons.wikimedia.org/wiki/File:Nadal_photographi%C3%A9.jpg) by Sylvain Weber under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The Raging Bull mark and other Nadal materials are credited in the [topic's source notes](nadal/README.md).
 

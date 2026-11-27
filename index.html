@@ -10,7 +10,7 @@
 <script>
 (() => {
   if (location.hash && location.hash !== '#/') return;
-  const images = [["chronicle","assets/westminster-photochrom.webp","assets/westminster-cover-mobile.webp"],["macondo","assets/aracataca-station.jpg","assets/aracataca-cover-mobile.webp"],["nadal","nadal/assets/nadal-paris-2006-cover.jpg","nadal/assets/nadal-cover-mobile.webp"]];
+  const images = [["chronicle","assets/westminster-photochrom.webp","assets/westminster-cover-mobile.webp"],["macondo","assets/honda-panorama-cover.webp","assets/honda-panorama-cover-mobile.webp"],["nadal","nadal/assets/nadal-paris-2006-cover.jpg","nadal/assets/nadal-cover-mobile.webp"]];
   const id = new URLSearchParams(location.search).get('topic');
   const [, desktop, mobile] = images.find(cover => cover[0] === id) || images[0];
   const link = document.createElement('link');
