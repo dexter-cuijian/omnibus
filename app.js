@@ -334,6 +334,7 @@ function render() {
     view = key;
     const isMacondo = route.view === 'macondo' || route.view === 'macondo-profile';
     document.body.dataset.page = isMacondo ? 'macondo' : route.view;
+    document.body.dataset.activeTopic = route.view === 'landing' ? '' : isMacondo ? 'macondo' : 'chronicle';
     if (route.view === 'landing') document.body.style.removeProperty('--interior-palette');
     else document.body.style.setProperty('--interior-palette', carouselPalettes[isMacondo ? 1 : 0]);
     document.title = route.view === 'landing' ? '万象志' : isMacondo ? '百年孤独 · 马孔多' : '王冠纪年 · 英国君王图谱';

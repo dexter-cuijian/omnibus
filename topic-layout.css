@@ -33,3 +33,102 @@
   }
   .topic-menu-toggle[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
 }
+
+.topic-footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.topic-footer-inner {
+  width: var(--topic-width);
+  min-height: 64px;
+  margin-inline: auto;
+  padding-block: 8px;
+  font-size: 13px;
+}
+
+.topic-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+}
+
+.topic-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+
+.topic-footer-discovery {
+  position: relative;
+  width: fit-content;
+  margin-top: 1px;
+}
+
+.topic-footer-discovery button span {
+  width: 7px;
+  height: 7px;
+  margin-inline: 3px;
+  border: solid currentColor;
+  border-width: 1px 0 0 1px;
+  transform: translateY(2px) rotate(45deg);
+}
+
+.topic-footer-discovery button[aria-expanded=true] span {
+  transform: translateY(-2px) rotate(225deg);
+}
+
+.topic-footer-discovery nav {
+  position: absolute;
+  z-index: 2;
+  inset: auto auto 100% 0;
+  width: max-content;
+  max-width: min(480px, calc(100vw - 2 * var(--topic-gutter)));
+  max-height: 35dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 2px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel, var(--ink));
+  color: var(--gold, var(--bright));
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
+}
+
+.topic-footer-discovery button[aria-expanded=true] + nav {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topic-footer-discovery nav { transition: none; }
+}
+
+.topic-footer :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+
+.topic-footer button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--gold, var(--bright));
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.topic-footer :is(a, button):hover {
+  color: var(--gold, var(--bright));
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

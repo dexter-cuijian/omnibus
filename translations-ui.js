@@ -1,5 +1,7 @@
 registerSiteTranslations({
   '项目与许可':'Project and licensing',
+  '回到顶部':'Back to top',
+  '其他专题':'Other topics',
   '栏目':'Sections',
   '源代码':'Source code',
   '素材与许可':'Credits and licenses',
@@ -28,6 +30,7 @@ registerSiteTranslations({
   '开始阅读':'Start reading',
   '专题目录':'Topics',
   '首页专题目录':'Home topics',
+  '关闭专题目录':'Close topics',
   '语言':'Language',
   '约 1890 年的伦敦威斯敏斯特宫与街景':'The Palace of Westminster and surrounding streets, London, c. 1890',
   '威斯敏斯特宫 · 约 1890 年 · 美国国会图书馆':'Palace of Westminster · c. 1890 · Library of Congress',

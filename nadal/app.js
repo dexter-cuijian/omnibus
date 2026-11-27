@@ -3,13 +3,41 @@ const get = id => document.getElementById(id);
 const link = ([name, url]) => `<a class="source" href="${url}">${name} ↗</a>`;
 const pageWithArt = document.querySelector("[data-page-art]");
 if (pageWithArt) {
+  const pagePhotos = {
+    "paris-2017-action": {
+      title:"2017 年法网 · 纳达尔对阵巴西拉什维利", credit:"François GOGLINS", licenseName:"CC BY-SA 4.0",
+      source:"https://commons.wikimedia.org/wiki/File:Paris-FR-75-open_de_tennis-2-6--17-Roland_Garros-Rafael_Nadal-11.jpg"
+    },
+    "montecarlo-2007": {
+      title:"2007 年蒙特卡洛大师赛", credit:"Lijian Zhang", licenseName:"CC BY-SA 2.0",
+      source:"https://commons.wikimedia.org/wiki/File:Nadal_1_Monte_Carlo_2007.jpg"
+    },
+    "big-three": {
+      title:"网坛三巨头 · 档案照片组图", credit:"si.robi、Christian Mesiano（Meganenohito 合成）", licenseName:"CC BY-SA 2.0",
+      source:"https://commons.wikimedia.org/wiki/File:Big_Three_(tennis).jpg"
+    }
+  };
   const artId = pageWithArt.dataset.pageArt;
-  const photo = artId === "nadal-2014" ? {
-    image:"assets/nadal.jpg", credit:"Fred Romero", licenseName:"CC BY 2.0",
-    source:"https://commons.wikimedia.org/wiki/File:Roland_Garros_2014_-_Rafael_Nadal_(15182865994).jpg"
-  } : data.photos.find(item => item.id === artId);
-  if (photo) pageWithArt.insertAdjacentHTML("afterbegin", `<div class="page-art" aria-hidden="true"><img src="${photo.image}" alt=""></div>
-    <a class="page-art-credit" href="${photo.source}" aria-label="背景照片 · ${photo.credit} · ${photo.licenseName}">照片来源 ↗</a>`);
+  const photo = pagePhotos[artId] || data.photos.find(item => item.id === artId);
+  if (photo) {
+    const image = photo.image || `assets/page-art/${artId}.jpg`;
+    const credit = `${photo.title} · ${photo.credit} · ${photo.licenseName}`;
+    pageWithArt.insertAdjacentHTML("afterbegin", `<div class="page-art" aria-hidden="true"><img src="${image}" alt=""></div>
+      <a class="page-art-credit" href="${photo.source}" title="${credit}" aria-label="背景照片 · ${credit}">照片来源 ↗</a>`);
+    if (artId === "big-three" && ["localhost","127.0.0.1","[::1]"].includes(location.hostname)) {
+      const preview = new Image();
+      preview.src = "assets/local-preview/laver-cup-big-three.jpg";
+      preview.decode().then(() => {
+        pageWithArt.querySelector(".page-art img").src = preview.src;
+        const attribution = pageWithArt.querySelector(".page-art-credit");
+        const title = "2022 年拉沃尔杯 · 费德勒、纳达尔和德约科维奇 · Laver Cup 官方图集";
+        attribution.href = "https://lavercup.com/photos/2022/09/24/hello-goodbye-gallery";
+        attribution.title = title;
+        attribution.setAttribute("aria-label", "背景照片 · " + title);
+        pageWithArt.classList.add("big-three-local");
+      }, () => {});
+    }
+  }
 }
 const matchLink = (id, label) => {
   const match = data.matches.find(item => item.id === id);

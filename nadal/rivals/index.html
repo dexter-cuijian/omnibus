@@ -12,6 +12,7 @@
 <script defer src="../route-path.js"></script>
 <script defer src="../topic-catalog.js"></script>
 <script defer src="../topic-header.js"></script>
+<script defer src="../topic-footer.js"></script>
 <script defer src="data.js"></script>
 <script defer src="titles.js"></script>
 <script defer src="trophy-art.js"></script>
@@ -24,10 +25,17 @@
 </head>
 <body>
 <header class="mast topic-header" data-topic-header="nadal"></header>
-<main id="top" data-page-art="paris-2006-final">
+<main id="top" data-page-art="big-three">
   <section class="section frame" id="rivals">
-    <div class="eyebrow">HEAD TO HEAD</div><h2>两位宿敌</h2>
-    <p class="sub">巡回赛级单打交手，比分左侧为纳达尔胜场。</p>
+    <header class="rival-intro">
+      <div>
+        <div class="eyebrow">HEAD TO HEAD</div>
+        <h1>两位宿敌</h1>
+        <p class="sub">2008 年温网决赛，纳达尔与费德勒打到决胜盘 9 比 7。2012 年澳网决赛，他和德约科维奇鏖战近六小时。</p>
+        <p class="sub">从草地到硬地，再回到纳达尔的红土主场。展开交手记录，可以按场地、年份和赛果查看双方的每场较量。</p>
+      </div>
+    </header>
+    <p class="sub rival-record-note">巡回赛级单打交手，比分左侧为纳达尔胜场。</p>
     <div class="rivals" id="rival-cards"></div>
     <section id="rival-archive" class="rival-archive" aria-labelledby="rival-archive-heading" hidden>
       <div class="rival-archive-head">
@@ -50,6 +58,6 @@
     </section>
   </section>
 </main>
-<footer class="frame footer"><span><a href="../">万象志</a> / 纳达尔专题</span><a href="rivals/#top">回到顶部 ↑</a></footer>
+<footer class="topic-footer" data-topic-footer></footer>
 </body>
 </html>

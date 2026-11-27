@@ -31,6 +31,18 @@ Use `data.json` for reuse. `data.js`, `titles.js`, `trophy-art.js`, `photos.js`,
 [Roland Garros 2014 – Rafael Nadal](https://commons.wikimedia.org/wiki/File:Roland_Garros_2014_-_Rafael_Nadal_(15182865994).jpg) by Fred Romero, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized, cropped and colour-graded for this design.
 
 
+### Page backgrounds
+
+The topic uses a different archival photo on each page. Five images are shared with the championship gallery and carry the same attribution. The three background-only files are resized for the web and cropped in the layout.
+
+| Page | Photograph | License |
+| --- | --- | --- |
+| Roland-Garros | [Nadal against Basilashvili at the 2017 French Open by François GOGLINS](https://commons.wikimedia.org/wiki/File:Paris-FR-75-open_de_tennis-2-6--17-Roland_Garros-Rafael_Nadal-11.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Clay | [Nadal at the 2007 Monte-Carlo Masters by Lijian Zhang](https://commons.wikimedia.org/wiki/File:Nadal_1_Monte_Carlo_2007.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| Rivalries | [Big Three montage by Meganenohito, from photographs by si.robi and Christian Mesiano](https://commons.wikimedia.org/wiki/File:Big_Three_(tennis).jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+
+The local Rivalries preview can use the [2022 Laver Cup group photograph](https://lavercup.com/photos/2022/09/24/hello-goodbye-gallery) in place of the published montage. The local file is excluded from Git.
+
 ### Trophy illustrations
 
 - [Coupe des Mousquetaires](https://commons.wikimedia.org/wiki/File:Coupe_des_Mousquetaires_(French_Open_-_Gentlemen%27s_single).svg) by Leovilok, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).

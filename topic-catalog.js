@@ -30,7 +30,12 @@ const omnibusTopics = [
     title: '百年孤独', titleId: 'cover-macondo-title', original: 'Cien años de soledad', originalLanguage: 'es',
     copy: '从马孔多的建立，读到布恩迪亚家族第七代。', image: 'assets/aracataca-station.jpg',
     alt: '哥伦比亚阿拉卡塔卡火车站',
-    credit: ['阿拉卡塔卡火车站 · Daniel Mendez Moran · CC BY-SA 4.0 · 缩放','https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg','https://creativecommons.org/licenses/by-sa/4.0/']
+    credit: ['阿拉卡塔卡火车站 · Daniel Mendez Moran · CC BY-SA 4.0 · 缩放','https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg','https://creativecommons.org/licenses/by-sa/4.0/'],
+    localCover: {
+      image: 'assets/macondo-local/macondo-town.webp',
+      alt: '哥伦比亚剧集搭建的马孔多街道、广场与树木',
+      credit: ['马孔多布景 · Vogue Taiwan 刊载','https://www.vogue.com.tw/article/lugares-donde-se-grabo-cien-anos-de-soledad-netflix']
+    }
   },
   {
     id: 'nadal', path: 'nadal/',
@@ -42,7 +47,12 @@ const omnibusTopics = [
     copy: '红土之王 <span aria-hidden="true">·</span> 生涯时间线、经典对决与冠军展馆',
     icon: 'nadal/assets/nadal-bull.png', image: 'nadal/assets/nadal-paris-2006-cover.jpg',
     alt: '纳达尔捧着 2006 年法网冠军奖杯',
-    credit: ['法网 2006 · Sylvain Weber · CC BY-SA 2.0','https://commons.wikimedia.org/wiki/File:Nadal_photographi%C3%A9.jpg','https://creativecommons.org/licenses/by-sa/2.0/']
+    credit: ['法网 2006 · Sylvain Weber · CC BY-SA 2.0','https://commons.wikimedia.org/wiki/File:Nadal_photographi%C3%A9.jpg','https://creativecommons.org/licenses/by-sa/2.0/'],
+    localCover: {
+      image: 'nadal/assets/local-preview/paris-2019-trophy.jpg?v=2',
+      alt: '纳达尔捧着 2019 年法网冠军奖杯竖起拇指',
+      credit: ['法网 2019 · Corinne Dubreuil / FFT','https://www.rolandgarros.com/en-us/photo-gallery/gallery-12-years-of-rafa-nadal-rg-wins']
+    }
   }
 ];
 
@@ -50,8 +60,8 @@ const topicSections = omnibusTopics.flatMap(topic => Object.entries(topic.sectio
   ([slug, routes]) => ({path: topic.path + slug + '/', routes})
 ));
 
-function topicRouteUrl(hash) {
-  if (hash === '#/') return new URL('./', document.baseURI).href;
+function topicRouteUrl(hash, base = document.baseURI) {
+  if (hash === '#/') return new URL('./', base).href;
   let section;
   let matchedRoute = '';
   for (const candidate of topicSections) {
@@ -62,8 +72,8 @@ function topicRouteUrl(hash) {
       }
     }
   }
-  if (!section) return new URL(hash, document.baseURI).href;
-  const url = new URL(section.path, document.baseURI);
+  if (!section) return new URL(hash, base).href;
+  const url = new URL(section.path, base);
   if (hash !== section.routes[0] && hash !== '#/macondo/section/tree') url.hash = hash;
   return url.href;
 }

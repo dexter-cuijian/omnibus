@@ -131,8 +131,6 @@ nav{display:flex;align-items:center;gap:clamp(12px,3vw,37px);white-space:nowrap;
 .other-honours article{padding:12px 0}
 .other-honours h3{font-size:27px;margin-bottom:6px}
 .inline{background:none;border:0;color:var(--bright);text-decoration:underline;font-size:inherit;padding:0}
-.footer{padding:18px 0;color:var(--muted);font-size:12px;display:flex;gap:14px;flex-wrap:wrap}
-.footer span{margin-right:auto}
 @media(max-width:900px){.stat-grid a{flex-direction:column;align-items:start;gap:4px}.year-grid{grid-template-columns:repeat(5,1fr)}}
 @media(max-width:740px){
   html{scroll-padding-top:88px}.mast{height:auto;padding-block:7px 6px;display:grid;gap:3px}.brand{font-size:18px}.brand img{width:19px;height:19px}nav{gap:17px;font-size:12px}
@@ -350,18 +348,37 @@ main:has(> .grounds){background:linear-gradient(136deg,#3e211c,#51271c 48%,#2219
 .page-art img{position:absolute;inset:0 0 0 auto;width:76%;height:100%;object-fit:cover;object-position:var(--page-art-position,55% 45%);filter:saturate(.7) brightness(.72);mask-image:linear-gradient(90deg,transparent 0%,#000 45%)}
 .page-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#2619153d 0%,#1b171565 54%,var(--page-art-base,var(--ink)) 100%);pointer-events:none}
 .page-art-credit{position:absolute;z-index:1;top:10px;right:max(var(--topic-gutter),calc((100% - var(--topic-max-width))/2));padding:3px 6px;color:#f4dbc6;background:#211714c7;border-radius:4px;font-size:11px}
-[data-page-art=rio-2016]{--page-art-position:52% 31%}
-[data-page-art=wimbledon-2008-final]{--page-art-position:50% 62%}
-[data-page-art=paris-2006]{--page-art-position:57% 56%;--page-art-base:#46271f}
-[data-page-art=nadal-2014]{--page-art-position:50% 57%;--page-art-base:#43261e}
+[data-page-art=us-open-2010-trophy]{--page-art-position:59% 61%}
 [data-page-art=paris-2006-final]{--page-art-position:53% 60%}
-[data-page-art=tokyo-2010-win]{--page-art-position:54% 32%}
-[data-page-art=madrid-2017-podium]{--page-art-position:62% 43%;--page-art-base:#261b15}
+[data-page-art=paris-2017-action]{--page-art-position:56% 57%;--page-art-base:#46271f}
+[data-page-art=montecarlo-2007]{--page-art-position:57% 52%;--page-art-base:#43261e}
+[data-page-art=big-three]{
+  --rival-photo-height:clamp(390px,35vw,525px);
+}
+[data-page-art=big-three] #rivals{padding-top:0}
+[data-page-art=big-three] .page-art{height:var(--rival-photo-height)}
+[data-page-art=big-three] .page-art img{object-fit:contain;object-position:right center;filter:saturate(.86) brightness(.88);mask-image:linear-gradient(90deg,transparent,#000 33%)}
+[data-page-art=big-three] .page-art::after{background:linear-gradient(0deg,var(--ink),transparent 36%)}
+[data-page-art=big-three].big-three-local .page-art img{width:68%;object-fit:cover;object-position:center top}
+.rival-intro{display:grid;align-items:center;min-height:var(--rival-photo-height);padding-block:36px}
+.rival-intro>div{max-width:min(43%,390px)}
+.rival-intro h1{font-size:clamp(40px,5vw,72px);letter-spacing:-.035em}
+.rival-intro .sub{margin-top:16px}
+.rival-record-note{margin-top:0}
+[data-page-art=rio-2016]{--page-art-position:58% 34%}
+[data-page-art=toronto-2008]{--page-art-position:50% 18%;--page-art-base:#261b15}
 @media(max-width:740px){
   .career-phase-links a{min-width:min(132px,100%)}
   #career:not([data-classics]) .match-list{max-height:224px}
   .page-art{height:300px}
   .page-art img{width:100%;mask-image:linear-gradient(90deg,transparent -14%,#000 80%)}
+  [data-page-art=toronto-2008]{--page-art-position:50% 30%}
+  [data-page-art=big-three]{--rival-photo-height:37vw}
+  [data-page-art=big-three].big-three-local{--rival-photo-height:min(65vw,365px)}
+  [data-page-art=big-three] .page-art img,[data-page-art=big-three].big-three-local .page-art img{width:100%;object-position:center top;mask-image:none}
+  [data-page-art=big-three] .page-art-credit{top:calc(var(--rival-photo-height) - 32px)}
+  .rival-intro{min-height:0;padding-block:calc(var(--rival-photo-height) + 12px) 24px}
+  .rival-intro>div{max-width:560px}
 }
 
 @media(max-width:740px){

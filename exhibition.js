@@ -96,20 +96,20 @@ function landing() {
 function mountLanding(guide, signal) {
   const covers = [...guide.querySelectorAll('.cover')];
   if (location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname)) {
-    const cover = guide.querySelector('.cover-nadal');
-    const preview = new Image();
-    preview.src = 'nadal/assets/local-preview/paris-2019-trophy.jpg?v=2';
-    preview.decode().then(() => {
-      if (signal.aborted) return;
-      const image = cover.querySelector('.cover-art img');
-      image.src = preview.src;
-      image.alt = '纳达尔捧着 2019 年法网冠军奖杯竖起拇指';
-      cover.classList.add('cover-nadal-local');
-      cover.querySelector('figcaption').innerHTML = sourceNote(
-        '法网 2019 · Corinne Dubreuil / FFT',
-        'https://www.rolandgarros.com/en-us/photo-gallery/gallery-12-years-of-rafa-nadal-rg-wins'
-      );
-    }, () => {});
+    for (const {id,localCover} of omnibusTopics) {
+      if (!localCover) continue;
+      const cover = guide.querySelector('.cover-' + id);
+      const preview = new Image();
+      preview.src = localCover.image;
+      preview.decode().then(() => {
+        if (signal.aborted) return;
+        const image = cover.querySelector('.cover-art img');
+        image.src = preview.src;
+        image.alt = localCover.alt;
+        cover.classList.add('cover-' + id + '-local');
+        cover.querySelector('figcaption').innerHTML = sourceNote(...localCover.credit);
+      }, () => {});
+    }
   }
 
   covers.forEach((cover,index) => {
@@ -121,10 +121,21 @@ function mountLanding(guide, signal) {
   const nav = document.createElement('nav');
   nav.className = 'cover-nav';
   nav.setAttribute('aria-label','首页专题目录');
-  nav.innerHTML = '<details><summary>专题目录</summary><ol></ol></details>';
-  const menu = nav.querySelector('details');
-  const list = menu.querySelector('ol');
-  const summary = menu.querySelector('summary');
+  const list = document.createElement('ol');
+  const trigger = document.createElement('button');
+  trigger.type = 'button';
+  trigger.className = 'cover-topic-trigger';
+  trigger.setAttribute('aria-haspopup','dialog');
+  trigger.setAttribute('aria-controls','cover-topic-sheet');
+  trigger.innerHTML = '<span class="cover-topic-list-icon" aria-hidden="true"></span>专题目录';
+  const sheet = document.createElement('dialog');
+  sheet.id = 'cover-topic-sheet';
+  sheet.className = 'cover-topic-sheet';
+  sheet.setAttribute('aria-labelledby','cover-topic-title');
+  sheet.innerHTML = `<div class="cover-topic-sheet-content">
+    <header><h2 id="cover-topic-title">专题目录</h2><button type="button" class="cover-topic-close" aria-label="关闭专题目录" autofocus>×</button></header>
+  </div>`;
+  const sheetContent = sheet.firstElementChild;
   const buttons = titles.map((title,index) => {
     const item = document.createElement('li');
     const button = document.createElement('button');
@@ -136,7 +147,10 @@ function mountLanding(guide, signal) {
     const dot = document.createElement('span');
     dot.className = 'cover-nav-dot';
     dot.setAttribute('aria-hidden','true');
-    button.append(name,dot);
+    const thumbnail = document.createElement('img');
+    thumbnail.className = 'cover-topic-thumbnail';
+    thumbnail.alt = '';
+    button.append(thumbnail,name,dot);
     item.append(button);
     list.append(item);
 
@@ -154,7 +168,7 @@ function mountLanding(guide, signal) {
     covers[index].querySelector('.cover-copy').append(step);
     return button;
   });
-  guide.prepend(nav);
+  guide.prepend(nav,trigger,sheet);
 
   let current = -1;
   let focusIndex = -1;
@@ -196,13 +210,16 @@ function mountLanding(guide, signal) {
     emphasizeTopics();
   }
   const syncMenu = () => {
-    menu.open = !compact.matches;
+    if (sheet.open) sheet.close();
+    nav.hidden = compact.matches;
+    (compact.matches ? sheetContent : nav).append(list);
     updateTopicArc();
+    revealCurrentInMenu();
   };
   syncMenu();
   compact.addEventListener('change',syncMenu,{signal});
   function revealCurrentInMenu() {
-    if (current < 0 || !menu.open) return;
+    if (current < 0 || (compact.matches && !sheet.open)) return;
     const item = buttons[current].getBoundingClientRect();
     const bounds = list.getBoundingClientRect();
     if (item.top < bounds.top) list.scrollTop += item.top-bounds.top;
@@ -225,7 +242,16 @@ function mountLanding(guide, signal) {
     updateTopicArc();
     scheduleUpdate();
   },{signal});
-  menu.addEventListener('toggle',revealCurrentInMenu,{signal});
+  trigger.addEventListener('click',() => {
+    buttons.forEach((button,index) => {
+      button.querySelector('img').src = covers[index].querySelector('.cover-art img').src;
+    });
+    sheet.showModal();
+    revealCurrentInMenu();
+  },{signal});
+  sheet.addEventListener('click',event => {
+    if (event.target === sheet || event.target.closest('.cover-topic-close')) sheet.close();
+  },{signal});
   list.addEventListener('pointermove',event => {
     if (event.pointerType === 'touch') return;
     pointerY = event.clientY;
@@ -257,6 +283,10 @@ function mountLanding(guide, signal) {
   }
   window.addEventListener('wheel',event => {
     if (event.ctrlKey || Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+    if (sheet.open) {
+      if (!event.composedPath().includes(list)) event.preventDefault();
+      return;
+    }
     if (list.scrollHeight > list.clientHeight && event.composedPath().includes(list)) return;
     event.preventDefault();
 
@@ -291,15 +321,9 @@ function mountLanding(guide, signal) {
     const button = event.target.closest('[data-cover-target]');
     if (!button) return;
     const title = document.getElementById(button.dataset.coverTarget);
+    if (sheet.open) sheet.close();
     title.focus({preventScroll:true});
-    if (compact.matches) menu.open = false;
     showCover(title.closest('.cover'));
-  },{signal});
-  nav.addEventListener('keydown',event => {
-    if (event.key === 'Escape' && compact.matches && menu.open) {
-      menu.open = false;
-      summary.focus();
-    }
   },{signal});
 }
 
