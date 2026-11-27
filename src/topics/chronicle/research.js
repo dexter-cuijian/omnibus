@@ -1,6 +1,6 @@
 const eventTypes = [
   ['war','战争与战役','conquest bannockburn hundred-years agincourt roses bosworth armada civil-war waterloo world-war-i world-war-ii ve-day'],
-  ['law','法案与条约','magna-carta model-parliament union-1707 union-1801 bill-rights reform-act'],
+  ['law','法案与条约','magna-carta model-parliament union-1707 union-1801 bill-rights reform-act troyes act-settlement parliament-act-1911 representation-1918 equal-franchise-1928 parliament-act-1949'],
   ['crown','王位与制度','henry-vi-return crowns republic restoration revolution windsor elizabeth-coronation charles-coronation'],
   ['society','宗教与社会','domesday becket black-death peasants reformation great-fire american-independence']
 ];
@@ -9,6 +9,8 @@ const eventTypeById = new Map(eventTypes.flatMap(([type,label,ids]) => [...ids.s
 const exactEventDates = {
   ...Object.fromEntries(earlyEvents.filter(event => event.date).map(({id,date}) => [id,date])),
   'magna-carta':'1215 年 6 月 15 日',
+  'equal-franchise-1928':'1928 年 7 月 2 日',
+  troyes:'1420 年 5 月 21 日',
   bosworth:'1485 年 8 月 22 日',
   've-day':'1945 年 5 月 8 日',
   'elizabeth-coronation':'1953 年 6 月 2 日',
@@ -24,7 +26,10 @@ const portraitRecords = {
 
 const extraReferences = {
   'richard-iii':[['莱斯特大学 · 理查三世生平','https://le.ac.uk/richard-iii/richard-iii-and-leicester/who-was-richard-iii']],
-  'magna-carta':[['英国国家档案馆 · 《大宪章》','https://www.nationalarchives.gov.uk/education/resources/magna-carta/']]
+  'magna-carta':[['英国国家档案馆 · 《大宪章》','https://www.nationalarchives.gov.uk/education/resources/magna-carta/']],
+  'act-settlement':[['英国成文法档案 · 第 1 条','https://www.legislation.gov.uk/aep/Will3/12-13/2/section/I?timeline=false']],
+  'parliament-act-1911':[['英国议会 · 两部议会法的程序','https://www.parliament.uk/about/how/laws/parliamentacts/']],
+  'equal-franchise-1928':[['英国下议院图书馆 · 1918 与 1928 年制度对照','https://commonslibrary.parliament.uk/research-briefings/cbp-8361/']]
 };
 
 const glossaryEvents = {

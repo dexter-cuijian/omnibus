@@ -1,4 +1,84 @@
 window.nadalData.matchStories = {
+  "ao-sf-2009": {
+    context:"纳达尔在前五轮未失一盘，半决赛遇上同为左手持拍的西班牙球员沃达斯科。沃达斯科此前已淘汰穆雷和特松加。",
+    moments:[
+      ["第 1、2 盘 · 6–7 (4)、6–4","首次丢盘，第二盘反扑","沃达斯科先赢抢七，纳达尔以 6–4 扳平盘分。"],
+      ["第 3、4 盘","双方各赢一次抢七","第三盘纳达尔只让对手在抢七拿 2 分。第四盘沃达斯科在抢七只丢 1 分，把比赛拉进第五盘。"],
+      ["决胜盘 · 6–4","第十局分出胜负","沃达斯科在最后一个发球局出现两次双误，纳达尔赢得这场 5 小时 14 分钟的半决赛。"]
+    ],
+    impact:"纳达尔首次闯进澳网决赛。两天后，他在又一场五盘大战中击败费德勒，拿下个人首座澳网冠军。",
+    sources:[["澳网 · 赛况与比分","https://ausopen.com/articles/features/ao-flashback-nadals-2009-title-winning-heroics"]]
+  },
+  "wimbledon-2010": {
+    context:"纳达尔在 2009 年缺席温网。2010 年回归时，他在第二、第三轮连续两次打满五盘，决赛对手伯蒂奇则接连击败了费德勒和德约科维奇。",
+    moments:[
+      ["第 1 盘 · 6–3","纳达尔先下一盘","他拿下开局一盘，伯蒂奇在第二盘将比分缠到 5–5。"],
+      ["第 2 盘 · 7–5","末段拉开两局","纳达尔赢下这一盘最后两局，把盘分扩大到 2–0。"],
+      ["第 3 盘 · 6–4","直落三盘夺冠","纳达尔守住领先，三盘结束决赛。"]
+    ],
+    impact:"这是纳达尔第二座温网奖杯，也是他 2010 年继法网之后赢下的第二座大满贯。两个月后，他在美网补齐生涯全满贯。",
+    sources:[["温网 · 官方男单签表与盘分","https://assets.wimbledon.com/archive/draws/pdfs/draws/2010_MS_A4.pdf"]]
+  },
+  "rg-sf-2013": {
+    context:"纳达尔年初刚结束长期休战，德约科维奇则试图夺取个人首座法网冠军。两人在半决赛提前碰面。",
+    moments:[
+      ["前三盘 · 6–4、3–6、6–1","三盘后纳达尔领先","两人各取一盘，纳达尔随后以 6–1 赢下第三盘。"],
+      ["第 4 盘 · 6–7 (3)","德约科维奇逼出决胜盘","德约科维奇拿下第四盘抢七，并在第五盘率先破发。"],
+      ["决胜盘 · 3–4 平分","触网改变一个关键分","德约科维奇在自己的发球局完成高压击球后触网失分。纳达尔追平比分，最后以 9–7 取胜。"]
+    ],
+    impact:"比赛历时 4 小时 37 分钟。纳达尔随后在决赛击败费雷尔，夺得第八座法网冠军。",
+    sources:[["法网 · 官方逐盘回顾","https://www.rolandgarros.com/en-us/article/rg-archives-epic-match-nadal-djokovic-2013-semi-final"]]
+  },
+  "us-open-2017": {
+    context:"纳达尔已经赢下当年的法网。美网半决赛面对德尔波特罗，他先丢一盘再连赢三盘，与首次打进大满贯决赛的安德森相遇。",
+    moments:[
+      ["第 1 盘 · 6–3","先从安德森的发球局找机会","面对以发球见长的对手，纳达尔先拿下第一盘。"],
+      ["第 2 盘 · 6–3","优势扩大到两盘","连续两个 6–3 过后，纳达尔距离冠军只差一盘。"],
+      ["第 3 盘 · 6–4","拿下第三座美网","安德森在第三盘多拿到一局。纳达尔以 6–4 收尾。"]
+    ],
+    impact:"纳达尔自 2013 年后首次在纽约捧杯，把个人大满贯男单冠军数提高到 16 座。",
+    sources:[["美网 · 赛事回顾","https://www.usopen.org/en_US/news/articles/2017-09-10/2017-09-10_2017_us_open_recap_rafa_reigns_sloane_surprises.html"]]
+  },
+  "us-open-2019": {
+    context:"梅德韦杰夫首次打进大满贯决赛。纳达尔此前已在纽约三次夺冠，双方在同年加拿大公开赛的决赛中也交过手。",
+    moments:[
+      ["前两盘 · 7–5、6–3","纳达尔抢下两盘优势","首盘打到 7–5，第二盘纳达尔以 6–3 扩大领先。"],
+      ["第 3、4 盘 · 5–7、4–6","梅德韦杰夫将盘分追平","纳达尔第三盘曾握有破发优势。梅德韦杰夫追回这一盘，又以 6–4 拿下第四盘。"],
+      ["决胜盘 · 6–4","纳达尔守住第十九冠","决胜盘以 6–4 收尾。整场耗时 4 小时 49 分钟。"]
+    ],
+    impact:"纳达尔夺得第四座美网冠军。两位球员在 2022 年澳网决赛再次打满五盘。",
+    sources:[["国际网联 · 决赛战报","https://www.itftennis.com/en/news-and-media/articles/nadal-denies-medvedev-for-fourth-us-open-title/"]]
+  },
+  "rg-sf-2021": {
+    context:"这是一年前法网决赛的重赛。纳达尔以卫冕冠军身份出战，德约科维奇还在争取个人第二座法网冠军。",
+    moments:[
+      ["第 1 盘 · 6–3","纳达尔先赢一盘","德约科维奇在第二盘以 6–3 回敬，把盘分追成 1–1。"],
+      ["第 3 盘 · 6–7 (4)","抢七改变比赛方向","前十二局未分胜负。德约科维奇以 7–4 赢下抢七。"],
+      ["第 4 盘 · 2–6","卫冕之路止步半决赛","德约科维奇拿下第四盘，首次在法网半决赛击败纳达尔。"]
+    ],
+    impact:"德约科维奇随后夺冠。次年两人在四分之一决赛再次相遇，纳达尔取得胜利。",
+    sources:[["法网 · 半决赛战报","https://www.rolandgarros.com/en-us/article/djokovic-climbs-tennis-everest-to-defeat-nadal"]]
+  },
+  "madrid-2005": {
+    context: "2005 年的马德里大师赛设在室内硬地。纳达尔对上发球强劲的柳比契奇，后者在这场决赛打出 32 记 ACE。",
+    moments: [
+      ["前两盘 · 3–6、2–6", "柳比契奇拿到两盘优势", "前两盘对手共只丢五局。第三盘开局，纳达尔的发球局一度以 0–30 落后。"],
+      ["第 3、4 盘 · 6–3、6–4", "连扳两盘", "纳达尔拿下第三盘，并把比赛带进决胜盘。双方最后一盘打到 6–6。"],
+      ["决胜盘 · 7–6 (3)", "在抢七结束比赛", "纳达尔以 7–3 赢下抢七，完成从先失两盘到夺冠的逆转。"]
+    ],
+    impact: "这座冠军是纳达尔 2005 赛季的第十一座巡回赛单打冠军。读马德里的夺冠记录时，可把这一站的室内硬地和后来举办的红土站分开。",
+    sources: [["马德里公开赛 · 官方签表","https://mutuamadridopen.com/wp-content/uploads/palmares/2005/ATP/MDS.pdf"],["ATP · 二十周年赛况回顾","https://www.atptour.com/en/news/nadal-madrid-2005-title-20-years-on"]]
+  },
+  "rome-2006": {
+    context: "纳达尔刚在蒙特卡洛决赛击败费德勒，又赢得巴塞罗那冠军。费德勒在罗马增加上网进攻，两人分别赢下一次抢七，直到决胜盘抢七才分出冠军。",
+    moments: [
+      ["前三盘 · 6–7 (0)、7–6 (5)、6–4", "从首盘抢七失利到领先", "费德勒在首盘抢七没有丢分。纳达尔在第二盘抢七追回一盘，再以 6–4 赢下第三盘。"],
+      ["第 4 盘 · 2–6", "费德勒把比赛送进决胜盘", "世界第一以 6–2 扳平盘分，并在第五盘率先把比分拉到 4–1。"],
+      ["决胜盘 · 5–6，15–40", "救回两个冠军点", "纳达尔在自己的发球局救回两分。随后在决胜抢七以 3–5 落后时，他连下四分夺冠。"]
+    ],
+    impact: "纳达尔把红土连胜提高到 53 场，追平吉列尔莫·维拉斯的纪录。连胜后来延续到 81 场，最终也是由费德勒终结。",
+    sources: [["ATP · 罗马决赛回顾","https://www.atptour.com/en/news/nadal-federer-rome-2006"],["ATP · 逐盘比分与交手背景","https://www.atptour.com/en/news/federer-nadal-top-5-matches-january-2017"]]
+  },
   "rg-2006": {
     context: "20 岁的卫冕冠军纳达尔，遇上了已经连赢前三项大满贯的世界第一费德勒。两人当年已在蒙特卡洛和罗马的决赛交手，两次都由纳达尔取胜。",
     moments: [
@@ -104,6 +184,33 @@ window.nadalData.matchStories = {
 };
 
 const officialMatchVideos = {
+  "rg-sf-2013": [{kind:"官方比赛回顾",publisher:"法网",url:"https://www.rolandgarros.com/en-us/video/archives-rg-classic-match-nadal-djokovic-semi-final-2013"}],
+  "us-open-2017": [{kind:"决赛全场回放",publisher:"美网",url:"https://www.usopen.org/en_US/news/articles/2020-04-09/full_match_video_rafael_nadal_vs_kevin_anderson_2017_us_open_mens_singles_final.html"}],
+  "ao-sf-2009": [
+    {kind:"半决赛加长集锦", publisher:"澳网", youtube:"1tdcwgfNZA0"}
+  ],
+  "wimbledon-sf-2018": [
+    {kind:"半决赛官方集锦", publisher:"温网", youtube:"SSrHvF9hnV0"}
+  ],
+  "us-open-2019": [
+    {kind:"决赛全场回放", publisher:"美网", url:"https://www.usopen.org/en_US/news/articles/2020-03-20/full_match_video_nadal_vs_medvedev_2019_us_open_mens_singles_final.html"}
+  ],
+  "rg-2020": [
+    {kind:"决赛官方集锦", publisher:"法网", youtube:"gkIsvlZDG-Y"}
+  ],
+  "rg-sf-2021": [
+    {kind:"官方比赛回顾", publisher:"法网", url:"https://www.rolandgarros.com/en-us/video/classic-match-novak-djokovic-rafael-nadal-semi-final-2021"}
+  ],
+  "rg-2024-loss": [
+    {kind:"首轮官方集锦", publisher:"法网", youtube:"LF-6-TfEOu0"}
+  ],
+  "madrid-2005": [
+    {kind:"官方集锦", publisher:"Tennis TV", youtube:"0CDmyTZa7ec"},
+    {kind:"全场回放", publisher:"Tennis TV", access:"需订阅", url:"https://www.tennistv.com/videos/2381522/madrid-2005-final-replay-nadal-ljubicic"}
+  ],
+  "rome-2006": [
+    {kind:"加长集锦", publisher:"Tennis TV", youtube:"NUmnuhCnfG4"}
+  ],
   "rg-2006": [
     {kind:"官方集锦", publisher:"法网", url:"https://www.rolandgarros.com/en-us/video/2006-first-nadal-federer-final-at-roland-garros"}
   ],
@@ -138,9 +245,9 @@ const officialMatchVideos = {
   ]
 };
 
-for (const [id, videos] of Object.entries(officialMatchVideos)) {
-  window.nadalData.matchStories[id].videos = videos.map(video => ({
-    ...video,
-    url: video.url || "https://www.youtube.com/watch?v=" + video.youtube
-  }));
+window.nadalData.matchVideos = Object.fromEntries(Object.entries(officialMatchVideos).map(([id,videos]) => [
+  id, videos.map(video => ({...video,url:video.url || "https://www.youtube.com/watch?v=" + video.youtube}))
+]));
+for (const [id, story] of Object.entries(window.nadalData.matchStories)) {
+  if (window.nadalData.matchVideos[id]) story.videos = window.nadalData.matchVideos[id];
 }

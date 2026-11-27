@@ -119,6 +119,9 @@ const macondoEvents = [
   ['war','内战蔓延到马孔多',6,'争议选举和保守派的压迫使马孔多走向反抗。奥雷里亚诺投身自由派，开始了他的军事生涯。',['colonel','gerineldo','ursula']],
   ['pietro-rejection','皮埃特罗向阿玛兰妲求婚',7,'婚约解除后，皮埃特罗转而追求阿玛兰妲。她拒绝求婚，皮埃特罗随后自尽。剧集保留了这条情节，也省略了乌尔苏拉为葬礼与神父争论的段落。',['pietro','amaranta','ursula'],'https://centrogabo.org/gabo/contemos-gabo/cien-anos-de-soledad-episodio-7-la-dictadura-de-un-liberal'],
   ['capture','奥雷里亚诺被俘',8,'阿尔卡蒂奥被处决数月后，奥雷里亚诺也被保守派俘获。格里内尔多跟随他走到被捕之时。',['colonel','gerineldo','arcadio'],'https://centrogabo.org/gabo/contemos-gabo/cien-anos-de-soledad-episodio-8-un-corazon-endurecido-por-la-guerra'],
+  ['arcadio-execution', '阿尔卡蒂奥被处决',null,'保守派夺回马孔多。阿尔卡蒂奥在简短的军事审判后被处决。读这段可把暂掌镇务的阿尔卡蒂奥与在外作战的奥雷里亚诺上校分开。',['arcadio', 'colonel', 'sofia'],macondoNovelChapter('06'),'小说 · 第 6 章'],
+  ['colonel-rescue', '何塞救下被俘的弟弟',null,'在小说中，上校面临行刑时，哥哥何塞·阿尔卡蒂奥持枪现身。兄弟由此重聚，何塞仍没有走上弟弟的军事道路。',['colonel', 'jose-son'],macondoNovelChapter('07'),'小说 · 第 7 章'],
+  ['jose-son-death', '从街上流回祖宅的血迹',null,'枪响后，血迹从何塞·阿尔卡蒂奥家穿过街道，一路流到祖宅。乌尔苏拉循迹而去，发现儿子已经身亡。小说没有揭明开枪的人。',['jose-son', 'rebeca', 'ursula'],macondoNovelChapter('07'),'小说 · 第 7 章'],
   ['gerineldo-courtship','格里内尔多的长期求婚',null,'战事再紧，格里内尔多也常到家里看阿玛兰妲。这份陪伴持续多年，阿玛兰妲最终仍拒绝结婚。',['gerineldo','amaranta','colonel'],macondoNovelChapter('09'),'小说 · 第九章'],
   ['gerineldo-sentence','格里内尔多反对停战条件',null,'格里内尔多认为让自由派放弃原来主张的条件等同背叛。他因此被判死刑。乌尔苏拉出面质问儿子，奥雷里亚诺最后撤销了处决。',['gerineldo','colonel','ursula'],macondoNovelChapter('09'),'小说 · 第九章'],
   ['armistice','停战与战后生活',9,'停战为战争划下阶段性的句号，仍在马孔多的家人开始面对战后生活。',['colonel','gerineldo','ursula']],
@@ -127,12 +130,20 @@ const macondoEvents = [
   ['fernanda-arrival','费尔南达来到布恩迪亚家',11,'费尔南达与奥雷里亚诺第二结婚。他仍与佩特拉相伴。剧集安排乌尔苏拉劝费尔南达留下；小说里由奥雷里亚诺第二出面劝说。',['fernanda','aureliano-twin','petra','ursula'],'https://centrogabo.org/gabo/contemos-gabo/cien-anos-de-soledad-temporada-2-episodio-3-la-mujer-de-las-palmas-funebres'],
   ['rail','铁路进入马孔多',12,'铁路改变马孔多与外界的联系，也为香蕉公司的到来铺平道路。剧集凸显何塞·阿尔卡蒂奥第二推进铁路的角色，小说把引入铁路归于奥雷里亚诺·特里斯特。',['jose-twin'],'https://centrogabo.org/gabo/contemos-gabo/cien-anos-de-soledad-temporada-2-episodio-3-la-mujer-de-las-palmas-funebres'],
   ['butterflies','梅梅与黄色蝴蝶',13,'梅梅与香蕉公司的技工毛里西奥相恋。黄色蝴蝶反复出现在他的身边。两人的交往引来费尔南达的干预。',['meme','mauricio','fernanda']],
-  ['banana','香蕉工人事件',14,'工人和公司之间的冲突升级。何塞·阿尔卡蒂奥第二见证了镇上最关键的转折。',['jose-twin']],
+  ['meme-convent', '梅梅被送走，巴比伦来到祖宅',null,'费尔南达把梅梅送进她年轻时生活过的修道院。后来，一位修女提着篮子来到布恩迪亚家，把梅梅的孩子交到费尔南达手上。',['meme', 'fernanda', 'babilonia'],macondoNovelChapter('15'),'小说 · 第 15 章'],
+  ['banana','香蕉工人事件',14,'工人和公司之间的冲突升级。何塞·阿尔卡蒂奥第二见证了镇上最关键的转折。',['jose-twin'],'https://centrogabo.org/gabo/contemos-gabo/cien-anos-de-soledad-temporada-2-episodio-6-la-masacre-de-macondo'],
   ['sisters-memory','阿玛兰妲晚年的旧怨',null,'小说写她独处时总会想起丽贝卡，还试图把那些充满怨恨的回忆讲给美人儿蕾梅黛丝。皮埃特罗的故事早已结束，这段姐妹关系却一直困住她。重读婚事冲突时，也可对照小说中她一度打算毒害丽贝卡、最终没有下手的段落。',['amaranta','rebeca','pietro','remedios-beauty'],macondoNovelChapter('11'),'小说 · 姐妹旧怨'],
   ['rain','多年暴雨',15,'漫长的暴雨使镇上的繁荣退去，布恩迪亚家也逐渐衰落。',['ursula','aureliano-twin','fernanda','petra']],
   ['return','阿玛兰妲·乌尔苏拉重返祖宅',16,'阿玛兰妲·乌尔苏拉与加斯东从欧洲回来，想修整祖宅。此时的马孔多已失去铁路与香蕉公司到来时的繁荣。',['amaranta-ursula','gaston','babilonia']],
   ['parchments','解读羊皮卷',16,'奥雷里亚诺·巴比伦开始读懂梅尔基亚德斯留下的文字。最终命运可在人物档案里展开。',['babilonia','amaranta-ursula','melquiades']]
 ].map(([id,title,episode,note,people,source,novel]) => ({id,title,episode,note,people,source,novel}));
+
+const macondoEventContext = {
+  "insomnia": ["他们怎样抵抗遗忘", "奥雷里亚诺写下物品的名字，父亲先把办法用于家里，随后推广到镇上。给物品贴标签是保住日常生活的尝试，却只能在大家还记得如何读字、如何使用它们时起作用。", "03"],
+  "capture": ["区分两条战争线", "第三代的阿尔卡蒂奥曾暂管马孔多，在镇子失守后被处决。被俘的奥雷里亚诺是他的叔父，也就是早年当银匠的上校。两人的命运在小说第六、七章分别交代。", "07"],
+  "petra-twins": ["怎样区分双胞胎", "小说把兄弟的相似写成一连串误认。两人长大后的生活逐渐分开。何塞关注斗鸡，后来卷入香蕉工人的抗争。奥雷里亚诺第二则与佩特拉相伴，靠畜牧和抽奖维持生计。", "10"],
+  "banana": ["从事件读到历史背景", "何塞曾在香蕉公司任职，后来转而支持工人。小说让他成为镇压的见证者；哥伦比亚现实中的谢纳加事件可在「作品背景」对照阅读。", "15"],
+};
 
 function macondoEpisodeLabel(episode) {
   if (episode === 16) return '第二部 · 终章';
@@ -262,24 +273,38 @@ function macondoPersonLinks(ids) {
 }
 
 const macondoNameGroups = [
-  ['奥雷里亚诺',['colonel','aureliano-jose','seventeen','aureliano-twin','babilonia','last']],
-  ['何塞·阿尔卡蒂奥',['patriarch','jose-son','jose-twin','jose-young']],
-  ['蕾梅黛丝',['remedios-wife','remedios-beauty','meme']]
+  ['奥雷里亚诺','用上校、放牧的双胞胎和解读羊皮卷的后辈区分三条主线。',['colonel','aureliano-jose','seventeen','aureliano-twin','babilonia','last']],
+  ['何塞·阿尔卡蒂奥','对照创镇者、出走的长子、双胞胎中的何塞，以及赴罗马的后辈。',['patriarch','jose-son','jose-twin','jose-young']],
+  ['蕾梅黛丝','上校的妻子、双胞胎的姐姐和昵称为梅梅的姑娘分属三代。',['remedios-wife','remedios-beauty','meme']],
+  ['阿玛兰妲','创镇夫妇的女儿和从欧洲回来的阿玛兰妲·乌尔苏拉相隔三代。',['amaranta','amaranta-ursula']]
 ];
 
 function macondoNameCards(ids) {
   return ids.map(id => {
     const person = macondoPeople.get(id);
-    const parents = macondoFamilies.find(family => family.children.includes(id))?.parents
-      ?? macondoEdges.filter(edge => edge.to === id && ['父子','母子'].includes(edge.label)).map(edge => edge.from);
+    const family = macondoFamilies.find(entry => entry.children.includes(id));
+    const parents = family?.parents ?? macondoEdges.filter(edge => edge.to === id && ['父子','母子'].includes(edge.label)).map(edge => edge.from);
     const parentNames = parents.map(parent => macondoPeople.get(parent).cn).join('、');
-    return `<li><a href="${macondoHref(id)}">
-      <span class="macondo-name-portrait">${macondoGraphic(person)}</span>
-      <span>第 ${person.generation} 代<strong>${person.cn}</strong></span>
-      <p>${macondoBylines[id]}</p>
-      ${parentNames ? `<small>${parents.length === 2 ? '父母' : '父亲'} · ${parentNames}</small>` : ''}
-    </a></li>`;
+    const clues = macondoCharacterKeys[id].slice(0,2);
+    return `<li><article>
+      <header><span class="macondo-name-portrait">${macondoGraphic(person)}</span>
+        <div><small>第 ${person.generation} 代</small><h3>${person.cn}</h3><p>${person.reign}</p></div>
+      </header>
+      <p class="macondo-name-summary">${person.summary}</p>
+      ${parentNames ? `<p><strong>${parents.length === 2 ? '父母' : macondoMothers.has(parents[0]) ? '母亲' : '父亲'}</strong> · ${parentNames}</p>` : ''}
+      <ul class="macondo-clue-tags" aria-label="人物线索">${clues.map(([label]) => `<li>${label}</li>`).join('')}</ul>
+      <div class="macondo-name-links"><a href="${macondoProfileHref(id)}">读人物档案 ↗</a><a href="${macondoHref(id)}">在家谱中查看 ↗</a></div>
+    </article></li>`;
   }).join('');
+}
+
+function macondoNameSections(index) {
+  const groups = index === '' ? macondoNameGroups : [macondoNameGroups[Number(index)]];
+  return groups.map(([name,description,ids]) => `
+    <section class="macondo-name-group" aria-label="${name}">
+      <h2>${name}</h2><p>${description}</p>
+      <ul class="macondo-name-grid">${macondoNameCards(ids)}</ul>
+    </section>`).join('');
 }
 
 function macondoProfileHref(id) {
@@ -341,15 +366,24 @@ function macondoProfilePage(person) {
   </article>`;
 }
 
-function macondoPage(tree) {
-  return `<section class="shell relation-page macondo-page" aria-labelledby="macondo-title">
+const macondoModules = [
+  ['tree','人物家谱','浏览七代人物，查看亲属和人物档案。'],
+  ['names','同名速查','对照历代同名人物的身份和关系。'],
+  ['events','马孔多大事','按已看集数浏览剧情和关键转折。'],
+  ['generations','七代导读','按世代阅读布恩迪亚家族的故事。'],
+  ['background','作品背景','对照小说、剧集与哥伦比亚的历史背景。']
+];
+
+function macondoEpisodePicker() {
+  return `<label>看到第几集 <select data-macondo-episode aria-describedby="macondo-episode-note">
+    <option value="">全部剧情</option>${Array.from({length:16},(_,i)=>`<option value="${i+1}">${macondoEpisodeLabel(i+1)}</option>`).join('')}
+  </select></label>`;
+}
+
+function macondoPage(section, tree) {
+  const treeBody = heading => `
     <header class="relation-header">
-      <h1 id="macondo-title" tabindex="-1">百年孤独</h1>
-      <p class="guide-english" lang="es">Cien años de soledad</p>
-      <div class="macondo-intro">
-        <p>哥伦比亚作家加夫列尔·加西亚·马尔克斯的长篇小说，1967 年首次出版。故事从一对表亲在河边建立马孔多写起，沿布恩迪亚家族七代人的生活，经历内战、铁路通车和香蕉公司的兴衰。</p>
-      </div>
-      <h2 id="macondo-tree-title" tabindex="-1">人物家谱</h2>
+      <${heading} id="macondo-tree-title" tabindex="-1">人物家谱</${heading}>
       <p>父母之间的圆点连接共同子女。点击人物查看资料，再点一次收起。</p>
       <div class="relation-selectors">
         <label>查找人物 <select data-macondo-select aria-label="选择百年孤独人物"><option value="">未选中人物</option>${Array.from({length:7},(_,i) =>
@@ -359,26 +393,35 @@ function macondoPage(tree) {
               `<option value="${person.id}">${person.cn} · ${person.reign}</option>`).join('')}</optgroup></select></label>
       </div>
     </header>
-    ${macondoStoriesPanel()}
     <div class="relation-workspace">
       ${familyTree(tree)}
       ${familyInspector()}
     </div>
+  `;
+  const views = {
+    overview: () => `
+      <div class="topic-overview macondo-overview">
+        ${topicOverviewHero('macondo','哥伦比亚作家加夫列尔·加西亚·马尔克斯的长篇小说，1967 年首次出版。故事从一对表亲在河边建立马孔多写起，沿布恩迪亚家族七代人的生活，经历内战、铁路通车和香蕉公司的兴衰。','#/macondo/section/tree','打开人物家谱')}
+        ${topicOverviewModules(macondoModules.map(([id,title,summary]) => [`#/macondo/section/${id}`,title,summary]))}
+      </div>
+    `,
+    tree: () => treeBody('h1'),
+    names: () => `
     <section class="macondo-reader" aria-labelledby="macondo-names-title">
       <div class="macondo-section-controls">
-        <h2 id="macondo-names-title" tabindex="-1">同名人物速查</h2>
-        <label>按名字 <select data-macondo-name>${macondoNameGroups.map(([name],i) => `<option value="${i}">${name}</option>`).join('')}</select></label>
+        <h1 id="macondo-names-title" tabindex="-1">同名人物速查</h1>
+        <label>按名字 <select data-macondo-name><option value="">全部名字</option>${macondoNameGroups.map(([name],i) => `<option value="${i}">${name}</option>`).join('')}</select></label>
       </div>
-      <ul class="macondo-name-grid" data-macondo-name-grid>${macondoNameCards(macondoNameGroups[0][1])}</ul>
+      <div data-macondo-name-grid>${macondoNameSections('')}</div>
     </section>
+    `,
+    events: () => `
     <section class="macondo-events" aria-labelledby="macondo-events-title">
       <div class="macondo-section-controls">
-        <h2 id="macondo-events-title" tabindex="-1">马孔多大事</h2>
-        <label>看到第几集 <select data-macondo-episode aria-describedby="macondo-episode-note">
-          <option value="">全部剧情</option>${Array.from({length:16},(_,i)=>`<option value="${i+1}">${macondoEpisodeLabel(i+1)}</option>`).join('')}
-        </select></label>
+        <h1 id="macondo-events-title" tabindex="-1">马孔多大事</h1>
+        ${macondoEpisodePicker()}
       </div>
-      <p id="macondo-episode-note">已看集数保存在本机，并筛选剧情、关系导读和档案里的「相关大事」。</p>
+      <p id="macondo-episode-note">默认显示全部剧情。可按已看集数筛选事件和下方的人物线索。</p>
       <div class="macondo-event-carousel">
         <button class="macondo-event-arrow" type="button" data-macondo-scroll="-1" aria-label="向前翻事件" aria-controls="macondo-event-track">←</button>
         <ol id="macondo-event-track">${macondoEvents.map(({id,title,episode,novel}) => `<li><button type="button" data-macondo-event="${id}">
@@ -386,22 +429,43 @@ function macondoPage(tree) {
         <button class="macondo-event-arrow" type="button" data-macondo-scroll="1" aria-label="向后翻事件" aria-controls="macondo-event-track">→</button>
       </div>
       <div data-macondo-event-detail aria-live="polite"></div>
+      <section class="macondo-episode-index" aria-labelledby="macondo-episode-index-title">
+        <h2 id="macondo-episode-index-title">分阶段查找事件</h2>
+        <div data-macondo-index></div>
+      </section>
     </section>
+    ${macondoStoriesPanel()}
+    `,
+    generations: () => `
     <section class="macondo-reader" aria-labelledby="macondo-generations-title">
-      <h2 id="macondo-generations-title" tabindex="-1">七代导读</h2>
+      <h1 id="macondo-generations-title" tabindex="-1">七代导读</h1>
       <ol class="macondo-generations">${macondoGenerations.map(([title,note,ids],index) => `<li>
         <span>第 ${index+1} 代</span><div><h3>${title}</h3><p>${note}</p>${macondoPersonLinks(ids)}</div>
       </li>`).join('')}</ol>
     </section>
+    `,
+    background: () => `
     <section class="macondo-reader" aria-labelledby="macondo-background-title">
-      <h2 id="macondo-background-title" tabindex="-1">作品背景</h2>
+      <h1 id="macondo-background-title" tabindex="-1">作品背景</h1>
       <div class="macondo-background">
         <article><h3>马孔多与阿拉卡塔卡</h3><p>马孔多是虚构小镇，马尔克斯在哥伦比亚阿拉卡塔卡的童年为作品提供了素材。他曾提到，书中讲述离奇事物的方式与外祖母讲故事的口吻有关。失眠、遗忘和黄色蝴蝶，就这样与家庭、战争和生计写在一起。</p>
           ${sourceNote('出版方 · 马尔克斯传记导读','https://www.penguinrandomhouse.com/books/108374/gabriel-garcia-marquez-by-gerald-martin/9780307472281/readers-guide/')}</article>
-        <article><h3>香蕉工人事件的历史背景</h3><p>1928 年，哥伦比亚马格达莱纳地区的联合果品公司工人罢工，军队在谢纳加镇压罢工者。小说让双胞胎中的何塞·阿尔卡蒂奥第二见证了马孔多的相关事件，并借他的经历写集体记忆如何被抹去。</p>
-          ${sourceNote('哥伦比亚共和国银行 · 1928 年历史档案',macondoHistory)}</article>
         <article><h3>小说与哥伦比亚剧集</h3><p>Netflix 改编剧分两部，共 16 集。剧组在哥伦比亚搭建马孔多布景。站内家谱和人物结局以小说为依据，配图注明剧照、演员照或场景，事件栏注明剧集集数或小说中的阶段。</p>
           ${sourceNote('Netflix Tudum · 改编与分集',macondoAdaptation)}</article>
+        <article><h3>1928 年谢纳加：档案与小说</h3><p>哥伦比亚共和国银行的地区经济研究把罢工放在香蕉出口、铁路和港口劳动的背景中。小说把镇压写进虚构的马孔多，让幸存的何塞·阿尔卡蒂奥第二面对集体遗忘。小说中的伤亡数字属于叙事，历史统计应注明出处和口径。</p>
+          ${sourceNote('共和国银行 · 谢纳加经济研究','https://babel.banrepcultural.org/digital/api/collection/p17054coll18/id/107/download')}
+          ${sourceNote('哥伦比亚共和国银行 · 1928 年历史档案',macondoHistory)}
+          <a href="#/macondo/event/banana">查看小说与剧集的相关大事 ↗</a></article>
+        <article><h3>从打字稿到修订版</h3><p>哈里·兰塞姆中心保存两份带少量相同修订的打字稿，一份为复写件，一份为影印件。馆藏还包括作者修订过的 1987 年版，以及 2007 年纪念版的部分校样。对照这些材料时，可以用档案号和版本标识同一段文字。</p>
+          ${sourceNote('哈里·兰塞姆中心 · 马尔克斯档案目录','https://research.hrc.utexas.edu/fasearch/pdf/01083.pdf')}
+          ${sourceNote('哈里·兰塞姆中心 · 手稿馆藏条目','https://hrc.contentdm.oclc.org/digital/collection/p15878coll80/id/903/')}</article>
+        <article><h3>1967 年首版</h3><p>小说由南美出版社在布宜诺斯艾利斯出版。引用小说情节时，可以注明读的是西语原版、修订纪念版还是某一种译本。章节编号比跨版本沿用的页码更便于定位。</p>
+          ${sourceNote('加博中心 · 首版出版记录','https://centrogabo.org/cronologia/cien-anos-de-soledad?nid=209+')}</article>
+        <article><h3>作者怎样讲述「孤独」</h3><p>马尔克斯在 1982 年诺贝尔演讲《拉丁美洲的孤独》中，从大洲的历史与外界如何理解它谈起。回读小说时，可以把这种历史视角与布恩迪亚家族的孤独并读，留意家族记忆如何在七代人之间传递或中断。</p>
+          ${sourceNote('诺贝尔奖 · 1982 年演讲','https://www.nobelprize.org/prizes/literature/1982/marquez/lecture/')}</article>
+        <article><h3>马孔多怎样搬上银幕</h3><p>改编团队与马尔克斯家人确定用西班牙语在哥伦比亚制作。剧组在托利马省阿尔瓦拉多搭建实景。对照小说与剧集时，可以留意书中跨越数年的叙述，在剧中如何通过场景和人物动作呈现。</p>
+          ${sourceNote('Netflix · 编剧访谈与改编原则','https://about.netflix.com/en/news/one-hundred-years-of-solitude-flip')}
+          ${sourceNote('Netflix · 托利马布景制作记录','https://about.netflix.com/en/news/one-hundred-years-of-solitude-contributed-525-billion-cop-to-colombia-economy')}</article>
       </div>
     </section>
     <div class="relation-credit">家谱依据小说，章回参考哥伦比亚剧集。
@@ -411,21 +475,19 @@ function macondoPage(tree) {
       ${sourceNote('第二部与终章',macondoPress)}
       ${sourceNote('Centro Gabo · 第二部第 5 集与小说对照','https://centrogabo.org/gabo/contemos-gabo/cien-anos-de-soledad-temporada-2-episodio-5-el-origen-de-las-mariposas-amarillas')}
     </div>
+    `,
+  };
+  const render = Object.hasOwn(views,section) ? views[section] : views.overview;
+  return `<section class="shell relation-page macondo-page" aria-label="百年孤独">
+    ${render()}
   </section>`;
 }
 
 const macondoMothers = new Set(['ursula','pilar','sofia','fernanda','meme','amaranta-ursula']);
 const macondoSectionIds = {
   intro:'macondo-title', tree:'macondo-tree-title', names:'macondo-names-title',
-  stories:'macondo-stories-title', events:'macondo-events-title', generations:'macondo-generations-title', background:'macondo-background-title'
+  events:'macondo-events-title', generations:'macondo-generations-title', background:'macondo-background-title'
 };
-const macondoProgressKey = 'crown-chronicle-macondo-episode';
-let macondoEpisodeProgress = '';
-try {
-  const saved = localStorage.getItem(macondoProgressKey);
-  if (/^(?:[1-9]|1[0-6])$/.test(saved || '')) macondoEpisodeProgress = saved;
-} catch {}
-
 function macondoRelativeRole(edge, id) {
   if (edge.to !== id) return edge.label;
   if (edge.label === '养女') return edge.from === 'ursula' ? '养母' : '养父';
@@ -438,9 +500,11 @@ function macondoRelativeRole(edge, id) {
 
 function mountMacondo(panel, tree, signal) {
   const select = panel.querySelector('[data-macondo-select]');
-  const drawer = mountFamilyInspector(panel,select,signal);
-  const inspector = drawer.content;
+  const drawer = select && mountFamilyInspector(panel,select,signal);
+  const inspector = drawer?.content;
+  const hasStories = Boolean(panel.querySelector('[data-story-reader]'));
   const eventDetail = panel.querySelector('[data-macondo-event-detail]');
+  const eventIndex = panel.querySelector('[data-macondo-index]');
   const eventPicker = panel.querySelector('[data-macondo-episode]');
   const eventTrack = panel.querySelector('#macondo-event-track');
   const [previousEvents,nextEvents] = panel.querySelectorAll('[data-macondo-scroll]');
@@ -450,35 +514,33 @@ function mountMacondo(panel, tree, signal) {
   let current;
   let picked;
   let currentEvent;
-  let jumpToInspector = false;
-  const camera = mountFamilyTree(panel,signal,id => {
-    if (current?.id === id) {
-      goToTopicRoute(macondoHref());
-      return;
-    }
+  const camera = tree && mountFamilyTree(panel,signal,id => {
     picked = id;
-    goToTopicRoute(macondoHref(id));
+    const target = current?.id === id ? undefined : id;
+    goToTopicRoute(macondoHref(target));
   },tree);
-  camera.center(macondoCharacters[0].id);
-  const refreshStories = mountMacondoStories(panel,signal,camera,eventVisible);
+  camera?.center('patriarch',{top:0});
+  const refreshStories = hasStories ? mountMacondoStories(panel,signal,eventVisible) : null;
 
   function updateEventArrows() {
     previousEvents.disabled = eventTrack.scrollLeft <= 1;
     nextEvents.disabled = eventTrack.scrollLeft >= eventTrack.scrollWidth-eventTrack.clientWidth-1;
   }
 
-  for (const button of [previousEvents,nextEvents]) {
-    button.addEventListener('click',() => {
-      const cardWidth = eventTrack.querySelector('li:not([hidden])').getBoundingClientRect().width+5;
-      const step = Math.max(1,Math.floor(eventTrack.clientWidth/cardWidth)-1)*cardWidth;
-      eventTrack.scrollBy({left:Number(button.dataset.macondoScroll)*step,
-        behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
-    },{signal});
+  if (eventTrack) {
+    for (const button of [previousEvents,nextEvents]) {
+      button.addEventListener('click',() => {
+        const cardWidth = eventTrack.querySelector('li:not([hidden])').getBoundingClientRect().width+5;
+        const step = Math.max(1,Math.floor(eventTrack.clientWidth/cardWidth)-1)*cardWidth;
+        eventTrack.scrollBy({left:Number(button.dataset.macondoScroll)*step,
+          behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+      },{signal});
+    }
+    eventTrack.addEventListener('scroll',updateEventArrows,{signal,passive:true});
+    const eventResize = new ResizeObserver(updateEventArrows);
+    eventResize.observe(eventTrack);
+    signal.addEventListener('abort',() => eventResize.disconnect(),{once:true});
   }
-  eventTrack.addEventListener('scroll',updateEventArrows,{signal,passive:true});
-  const eventResize = new ResizeObserver(updateEventArrows);
-  eventResize.observe(eventTrack);
-  signal.addEventListener('abort',() => eventResize.disconnect(),{once:true});
 
   function showEvent(id) {
     const event = macondoEvents.find(item => item.id === id);
@@ -492,24 +554,31 @@ function mountMacondo(panel, tree, signal) {
         if (left < 0 || left+button.offsetWidth > eventTrack.clientWidth) eventTrack.scrollLeft += left-2;
       }
     });
+    eventIndex.querySelectorAll('[data-index-event]').forEach(button => {
+      button.setAttribute('aria-pressed',String(button.dataset.indexEvent === id));
+    });
+    const context = macondoEventContext[id];
     eventDetail.innerHTML = `<h3>${event.title}</h3><p>${event.note}</p>
       ${macondoPersonLinks(event.people)}
+      ${context ? `<div class="macondo-event-context"><h4>${context[0]}</h4><p>${context[1]}</p>
+        ${sourceNote('小说原文 · 第 ' + Number(context[2]) + ' 章',macondoNovelChapter(context[2]))}${id === 'banana' ? '<a href="#/macondo/section/background">阅读作品背景 ↗</a>' : ''}</div>` : ''}
       ${event.source ? sourceNote('小说或剧集出处',event.source) : ''}
       ${event.id === 'petra-twins' ? sourceNote('Centro Gabo · 剧集第二部第 1 集','https://centrogabo.org/index.php/gabo/contemos-gabo/cien-anos-de-soledad-temporada-2-episodio-1-la-deshumanizacion-de-la-guerra') : ''}
       ${event.id === 'sisters-memory' ? sourceNote('小说 · 第五章婚事冲突',macondoNovelChapter('05')) : ''}`;
   }
 
   function eventVisible(event) {
-    return !eventPicker.value || (event.episode !== null && event.episode <= Number(eventPicker.value));
+    const progress = eventPicker?.value;
+    return !progress || (event.episode !== null && event.episode <= Number(progress));
   }
 
   function personEvents() {
-    const holder = inspector.querySelector('.macondo-person-events');
+    const holder = inspector?.querySelector('.macondo-person-events');
     if (!holder || !current) return;
     const events = macondoEvents.filter(event => eventVisible(event) && event.people.includes(current.id));
     holder.hidden = !events.length;
     holder.querySelector('.macondo-event-people').innerHTML = events.map(event =>
-      `<button type="button" data-macondo-event-jump="${event.id}">${event.title} ↓</button>`).join('');
+      `<a href="#/macondo/event/${event.id}">${event.title} ↗</a>`).join('');
   }
 
   function filterEvents() {
@@ -517,17 +586,31 @@ function mountMacondo(panel, tree, signal) {
     const visibleIds = new Set(available.map(event => event.id));
     eventButtons.forEach(button => { button.parentElement.hidden = !visibleIds.has(button.dataset.macondoEvent); });
     const latest = available.find(event => event.episode === Number(eventPicker.value));
+    eventIndex.innerHTML = [
+      ['建镇与家族生活',available.filter(event => event.episode && event.episode <= 4)],
+      ['婚姻、内战与停战',available.filter(event => event.episode >= 5 && event.episode <= 9)],
+      ['狂欢、铁路与香蕉公司',available.filter(event => event.episode >= 10 && event.episode <= 14)],
+      ['暴雨与家族终章',available.filter(event => event.episode >= 15)],
+      ['小说补充',available.filter(event => event.episode === null)]
+    ].filter(([,events]) => events.length).map(([title,events]) =>
+      `<section><h3>${title}</h3><div>${events.map(event => `<button type="button" data-index-event="${event.id}">
+        <small>${event.novel || macondoEpisodeLabel(event.episode)}</small><span>${event.title}</span>
+      </button>`).join('')}</div></section>`
+    ).join('');
     showEvent((latest || (visibleIds.has(currentEvent?.id) ? currentEvent : available[0])).id);
     updateEventArrows();
-    personEvents();
-    refreshStories();
   }
+
+  eventIndex?.addEventListener('click',event => {
+    const button = event.target.closest('[data-index-event]');
+    if (button) jumpEvent(button.dataset.indexEvent);
+  },{signal});
 
   function jumpSection(section) {
     if (!Object.hasOwn(macondoSectionIds,section)) return;
     const heading = panel.querySelector('#'+macondoSectionIds[section]);
-    heading.focus({preventScroll:true});
-    heading.scrollIntoView({block:'start'});
+    heading?.focus({preventScroll:true});
+    heading?.scrollIntoView({block:'start'});
   }
 
   function jumpEvent(id) {
@@ -544,8 +627,6 @@ function mountMacondo(panel, tree, signal) {
   function update(id) {
     const person = macondoPeople.get(id);
     if (current === person) {
-      if (current && jumpToInspector) drawer.reveal();
-      jumpToInspector = false;
       picked = undefined;
       return;
     }
@@ -555,10 +636,7 @@ function mountMacondo(panel, tree, signal) {
     current = person;
     select.value = person?.id || '';
     drawer.setOpen(Boolean(person));
-    if (!person) {
-      jumpToInspector = false;
-      return;
-    }
+    if (!person) return;
     inspector.innerHTML = `<aside class="relation-profile" aria-labelledby="macondo-person-title">
       <p class="relation-profile-role">${person.generation ? '第 ' + person.generation + ' 代' : '同时代人物'} · ${person.reign}</p>
       <h2 id="macondo-person-title" tabindex="-1">${person.cn}</h2>
@@ -573,36 +651,26 @@ function mountMacondo(panel, tree, signal) {
       <details class="relation-text macondo-outcome"><summary>小说人物结局 · 含剧透</summary><p>${person.outcome}</p></details>
     </aside>`;
     personEvents();
-    if (jumpToInspector || (fromCanvas && inspector.getBoundingClientRect().top > innerHeight - 70)) {
+    if (fromCanvas && inspector.getBoundingClientRect().top > innerHeight - 70) {
       drawer.reveal();
     }
-    jumpToInspector = false;
   }
 
-  select.addEventListener('change', () => { goToTopicRoute(macondoHref(select.value)); },{signal});
+  select?.addEventListener('change', () => {
+    goToTopicRoute(macondoHref(select.value));
+  },{signal});
   eventButtons.forEach(button => button.addEventListener('click',() => showEvent(button.dataset.macondoEvent),{signal}));
-  eventPicker.addEventListener('change',() => {
-    macondoEpisodeProgress = eventPicker.value;
-    try { localStorage.setItem(macondoProgressKey,macondoEpisodeProgress); } catch {}
+  eventPicker?.addEventListener('change',() => {
     filterEvents();
+    refreshStories?.();
   },{signal});
-  namePicker.addEventListener('change',() => {
-    nameGrid.innerHTML = macondoNameCards(macondoNameGroups[Number(namePicker.value)][1]);
+  namePicker?.addEventListener('change',() => {
+    nameGrid.innerHTML = macondoNameSections(namePicker.value);
   },{signal});
-  panel.addEventListener('click',event => {
-    const link = event.target.closest('.macondo-reader .macondo-event-people a, [data-macondo-event-detail] a, .macondo-name-grid a');
-    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    jumpToInspector = true;
-    if (link.hash === location.hash) update(current.id);
-  },{signal});
-  inspector.addEventListener('click',event => {
-    const button = event.target.closest('[data-macondo-event-jump]');
-    if (!button) return;
-    showEvent(button.dataset.macondoEventJump);
-    eventButtons.find(item => item.dataset.macondoEvent === currentEvent.id).focus({preventScroll:true});
-    eventDetail.scrollIntoView({block:'center'});
-  },{signal});
-  eventPicker.value = macondoEpisodeProgress;
-  filterEvents();
+  if (eventPicker) {
+    eventPicker.value = '';
+    filterEvents();
+    refreshStories?.();
+  }
   return {update,jumpSection,jumpEvent};
 }

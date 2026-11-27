@@ -52,6 +52,7 @@ function relationProfile(ruler, figure, house) {
     <h2 id="relation-profile-title" tabindex="-1">${person.cn}</h2>
     <p class="guide-english">${person.en}</p>
     <p class="relation-profile-role">${figure ? `${figure.role} · ${figure.dates}` : ruler.reign}</p>
+    ${credits[person.id] ? `<div class="relation-profile-portrait">${portrait(person)}${source(person)}</div>` : ''}
     <p class="relation-profile-summary">${figure ? figure.summary : biographies[ruler.id][0]}</p>
     ${figure?.links.length ? `<ul class="relation-profile-links">${figure.links.map(([id,label]) =>
       `<li><a href="${relationHref(id)}">${people.get(id).cn} ↗</a><span>${label}</span></li>`).join('')}</ul>` : ''}
@@ -66,7 +67,7 @@ function relationshipPage(tree) {
   return `<section class="shell relation-page" aria-labelledby="relation-title">
     <header class="relation-header">
       <h1 id="relation-title">君主家谱</h1>
-      <p>点击人物查看资料，再点一次收起。父母之间的圆点连到共同子女，虚线标记王位交接。</p>
+      <p>君主按即位时的王朝分组。点击人物查看资料，再点一次收起。父母之间的圆点连到共同子女，虚线标记王位交接。</p>
       <div class="relation-selectors">
         <label>时期与王朝 <select aria-label="选择人物时期" data-relation-select>${houses.map(([id,name]) =>
           `<option value="${id}">${name}</option>`).join('')}</select></label>
@@ -141,7 +142,10 @@ function mountRelationshipPage(panel, tree, signal) {
     rulerSelect.value = selected && ruler ? ruler.id : '';
     drawer.setOpen(Boolean(selected));
     camera.setRuler(graphId,false);
-    if (ruler && recenter && !preserveCamera) camera.center(graphId || ruler.id);
+    if (ruler && recenter && !preserveCamera) {
+      const band = !selected && tree.bands.find(item => item.id === house[0]);
+      camera.center(graphId || ruler.id, band ? {top:band.y} : undefined);
+    }
     if (!selected && ruler) return;
 
     const {handoffs,kin,figures} = ruler ? relationshipEdges(ruler) : {handoffs:[],kin:[],figures:[]};

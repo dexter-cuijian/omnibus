@@ -39,6 +39,8 @@
   const majorCodes = ["ao","pa","wi","us"];
   const matches = {
     "2004-so":"sopot-2004", "2013-iw":"indian-wells-2013", "2005-pa":"rg-2005", "2006-pa":"rg-2006", "2008-wi":"wimbledon-2008", "2010-us":"us-open-2010", "2017-pa":"rg-2017",
+    "2010-wi":"wimbledon-2010", "2017-us":"us-open-2017",
+    "2005-d05":"madrid-2005", "2006-ro":"rome-2006",
     "2021-ba":"barcelona-2021", "2022-ao":"ao-2022", "2022-pa":"rg-2022"
   };
 

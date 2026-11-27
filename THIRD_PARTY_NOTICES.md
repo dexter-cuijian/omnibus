@@ -16,6 +16,7 @@
 | Files | Source and processing | License |
 | --- | --- | --- |
 | `assets/britain-base.geojson`, `assets/britain-union.geojson`, `assets/map-rivers.geojson` | [Natural Earth 1:50m v5.1.2](https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2). Regional extracts of modern geography, used as a basemap or to illustrate political affiliation. | [Public domain](https://www.naturalearthdata.com/about/terms-of-use/) |
+| `assets/britain-relief.webp` | [Natural Earth 1:10m Shaded Relief](https://www.naturalearthdata.com/downloads/10m-raster-data/10m-shaded-relief/), SR_LR v2.0.0. Regional crop reprojected to Web Mercator and tinted as a transparent shaded-relief overlay. Summit heights referenced against [Ordnance Survey](https://www.ordnancesurvey.co.uk/blog/britains-tallest-mountain-is-taller), [Lake District National Park](https://www.lakedistrict.gov.uk/learning/factsandfigures), [Eryri National Park](https://authority.eryri.gov.wales/wp-content/uploads/2025/07/Cynllun_Yr_Wyddfa_Saesneg_HR-1.pdf), and [Fáilte Ireland](https://www.discoverireland.ie/guides/best-hikes-ireland). | [Public domain](https://www.naturalearthdata.com/about/terms-of-use/) |
 | `assets/britain-medieval.geojson` | [Historical Basemaps](https://github.com/aourednik/historical-basemaps/tree/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson) by Alexandre Ourednik and contributors. Regional excerpts from the 100, 800, 1000, 1200, 1300 and 1500 CE snapshots, processed into one GeoJSON file with selected attributes on 2026-11-25. | [GPL-3.0](vendor/historical-basemaps/LICENSE) |
 
 ## Cover photographs
@@ -81,7 +82,38 @@ The portraits below were resized or converted to WebP. The source link for each 
 | `assets/william-ii.webp` | [Source image](https://commons.wikimedia.org/wiki/File:William_II_of_England.jpg) | Public domain (per source record) |
 | `assets/william-iii.webp` | [Source image](https://commons.wikimedia.org/wiki/File:William_III_of_England.jpg) | Public domain (per source record) |
 | `assets/william-iv.webp` | [Source image](https://commons.wikimedia.org/wiki/File:William_IV_in_1833_by_Shee_cropped.jpg) | Public domain (per source record) |
+| `assets/aethelberht.webp` | [Ethelbert, King of Kent from All Souls College Chapel detail.jpg](https://commons.wikimedia.org/wiki/File:Ethelbert%2C_King_of_Kent_from_All_Souls_College_Chapel_detail.jpg). | Public domain (per source record) |
+| `assets/alfred.webp` | [Alfred the Great in the Genealogical Chronicle of English kings.jpg](https://commons.wikimedia.org/wiki/File:Alfred_the_Great_in_the_Genealogical_Chronicle_of_English_kings.jpg). | Public domain (per source record) |
+| `assets/edward-elder.webp` | [Edward the Elder - MS Royal 14 B V.jpg](https://commons.wikimedia.org/wiki/File:Edward_the_Elder_-_MS_Royal_14_B_V.jpg). | Public domain (per source record) |
+| `assets/edgar.webp` | [Edgar - MS Royal 14 B VI.jpg](https://commons.wikimedia.org/wiki/File:Edgar_-_MS_Royal_14_B_VI.jpg). | Public domain (per source record) |
+| `assets/aethelred-ii.webp` | [Æthelred the Unready - MS Royal 14 B V.jpg](https://commons.wikimedia.org/wiki/File:%C3%86thelred_the_Unready_-_MS_Royal_14_B_V.jpg). | Public domain (per source record) |
+| `assets/edmund-ironside.webp` | [Edmund Ironside - MS Royal 14 B V.jpg](https://commons.wikimedia.org/wiki/File:Edmund_Ironside_-_MS_Royal_14_B_V.jpg). | Public domain (per source record) |
+| `assets/cnut.webp` | [Canute and Ælfgifu.png](https://commons.wikimedia.org/wiki/File:Canute_and_%C3%86lfgifu.png), Stowe MS 944, f. 6r. Cropped to show Cnut. | Public domain (per source record) |
+| `assets/eleanor-aquitaine.webp` | [Enameled stone effigy of Eleanor of Aquitane from her tomb in the Abbey of Fontevrand, France LCCN98508792.jpg](https://commons.wikimedia.org/wiki/File:Enameled_stone_effigy_of_Eleanor_of_Aquitane_from_her_tomb_in_the_Abbey_of_Fontevrand%2C_France_LCCN98508792.jpg), Library of Congress. Cropped to show the upper effigy. | Public domain (per source record) |
+| `assets/catherine-valois.webp` | [Undressed funernal effigy of Catherine de Valois, Queen of England.jpg](https://commons.wikimedia.org/wiki/File:Undressed_funernal_effigy_of_Catherine_de_Valois%2C_Queen_of_England.jpg), Ann Longmore-Etheridge. | Public domain (per source record) |
+| `assets/elizabeth-york.webp` | [Elizabeth of York from Kings and Queens of England.jpg](https://commons.wikimedia.org/wiki/File:Elizabeth_of_York_from_Kings_and_Queens_of_England.jpg). | Public domain (per source record) |
+| `assets/jane-seymour.webp` | [Hans Holbein the Younger - Jane Seymour, Queen of England - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_Jane_Seymour%2C_Queen_of_England_-_Google_Art_Project.jpg). | Public domain (per source record) |
+| `assets/catherine-aragon.webp` | [Catherine of Aragon.jpg](https://commons.wikimedia.org/wiki/File:Catherine_of_Aragon.jpg). | Public domain (per source record) |
+| `assets/anne-boleyn.webp` | [Anne boleyn large.jpg](https://commons.wikimedia.org/wiki/File:Anne_boleyn_large.jpg). | Public domain (per source record) |
+| `assets/prince-albert.webp` | [Prince Albert - Franz Xaver Winterhalter 1842.jpg](https://commons.wikimedia.org/wiki/File:Prince_Albert_-_Franz_Xaver_Winterhalter_1842.jpg). | Public domain (per source record) |
+| `assets/prince-philip.webp` | [Prince Philip by Allan Warren 1992.jpg](https://commons.wikimedia.org/wiki/File:Prince_Philip_by_Allan_Warren_1992.jpg), Allan Warren. Resized and converted to WebP. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 
 ## Editorial context
 
 The published edition includes original summaries and citations. Macondo character illustrations in `assets/macondo-portraits/` are AI-generated interpretations of the novel. The optional local-only stills and actor photographs retain their original rights and are excluded from the public repository. External works referred to by title, citation, or link retain their original rights. The Richard III reconstruction is an illustration associated with the project. Historical names and heraldic references are used in an editorial context.
+
+### Nadal match portraits
+
+The following images were cropped, resized, and converted to WebP. The photo credits and license links also appear under the relevant match scores.
+
+| Local file | Source and creator | License |
+| --- | --- | --- |
+| `nadal/assets/players/ljubicic.webp` | [Ivan Ljubicic at the 2007 Australian Open](https://commons.wikimedia.org/wiki/File:Ivan_Ljubicic_2007_Australian_Open_R1.jpg), pfctdayelise | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
+| `nadal/assets/players/zverev.webp` | [Alexander Zverev at Roland-Garros in 2019](https://commons.wikimedia.org/wiki/File:Paris-FR-75-open_de_tennis-2019-Roland_Garros-court_Chatrier-28_mai-Zverev-01_%28cropped%29.jpg), François GOGLINS | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `nadal/assets/players/borges.webp` | [Nuno Borges in 2022](https://commons.wikimedia.org/wiki/File:Borges_BOR22_%2852082935912%29.jpg), si.robi | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+
+The [2017 Australian Open final photograph](https://commons.wikimedia.org/wiki/File:Australian_Open_2017_Final_-_Roger_Federer_vs_Rafa_Nadel_%2832604614845%29.jpg) by Phil Whitehouse is licensed [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) and resized to WebP at `nadal/assets/page-art/ao-2017-final.webp`.
+
+### Nadal ATP weekly rankings
+
+`nadal/weekly-rankings.json` is a player-only JSON extract of the 2000s, 2010s and 2020s ATP singles ranking CSVs compiled by Jeff Sackmann / Tennis Abstract and obtained from the [Tennis Sackmann Archive mirror](https://huggingface.co/datasets/Aneeshers/tennis-sackmann-archive/tree/main/atp). It filters athlete ID 104745, converts dates to ISO format, and sorts rows by publication date. It is distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

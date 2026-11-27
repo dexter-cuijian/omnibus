@@ -46,3 +46,19 @@ if (localPhotoPreview && document.getElementById("photo-wall")) {
     window.nadalData.photos.splice(2,0,...photos.filter(Boolean));
   });
 }
+
+// Only link images documented as the selected match or its trophy ceremony.
+window.nadalData.matchPhotos = {
+  "rg-2006":window.nadalData.photos.find(photo => photo.id === "paris-2006-final"),
+  "wimbledon-2008":window.nadalData.photos.find(photo => photo.id === "wimbledon-2008-final"),
+  "us-open-2010":window.nadalData.photos.find(photo => photo.id === "us-open-2010-trophy"),
+  "ao-2017":{
+    image:"assets/page-art/ao-2017-final.webp",
+    title:"2017 年澳网男单决赛，费德勒对纳达尔",
+    caption:"罗德·拉沃尔球场内的决赛现场，摄于 2017 年 1 月 29 日。",
+    source:"https://commons.wikimedia.org/wiki/File:Australian_Open_2017_Final_-_Roger_Federer_vs_Rafa_Nadel_%2832604614845%29.jpg",
+    credit:"Phil Whitehouse",
+    licenseName:"CC BY 2.0",
+    licenseUrl:"https://creativecommons.org/licenses/by/2.0/"
+  }
+};

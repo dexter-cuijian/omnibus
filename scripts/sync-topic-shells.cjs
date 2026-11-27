@@ -6,7 +6,7 @@ const root = resolve(__dirname, '..');
 const homepagePath = resolve(root, 'index.html');
 const homepage = readFileSync(homepagePath, 'utf8');
 const check = process.argv.includes('--check');
-const claimed = {id: new Set(), titleId: new Set(), path: new Set(), hash: new Set()};
+const claimed = {id: new Set(), titleId: new Set(), path: new Set(), hash: new Set(), icon: new Set()};
 const directory = /^(?:[a-z0-9]+(?:-[a-z0-9]+)*\/)+$/;
 
 function claim(kind, value, topic) {
@@ -18,7 +18,7 @@ for (const topic of topics) {
   claim('id', topic.id, topic);
   claim('titleId', topic.titleId, topic);
   claim('path', topic.path, topic);
-  if (!topic.icon) throw new Error(`${topic.id}: missing topic icon`);
+  claim('icon', topic.icon);
   if (!directory.test(topic.path)) throw new Error(`${topic.id}: invalid directory route ${topic.path}`);
   for (const asset of [topic.image, topic.mobileImage, topic.icon].filter(Boolean)) {
     const file = resolve(root, asset);
@@ -26,9 +26,7 @@ for (const topic of topics) {
   }
   if (topic.defaultHash) {
     const sections = Object.entries(topic.sections || {});
-    if (!sections.some(([, routes]) => routes.includes(topic.defaultHash))) {
-      throw new Error(`${topic.id}: the default route does not belong to a section`);
-    }
+    if (!sections.some(([, routes]) => routes.includes(topic.defaultHash))) claim('hash',topic.defaultHash,topic);
     for (const [slug, routes] of sections) {
       const path = topic.path + slug + '/';
       if (!directory.test(path) || !routes.length) throw new Error(`${topic.id}: invalid section ${slug}`);

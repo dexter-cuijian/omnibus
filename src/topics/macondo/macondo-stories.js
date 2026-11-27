@@ -16,7 +16,7 @@ const macondoStories = [
       ['petra-twins','何塞先认识佩特拉','最初与佩特拉交往的是何塞·阿尔卡蒂奥第二。兄弟外貌极为相似，这给后来的误认埋下了伏笔。',['jose-twin','petra'],'10',[['jose-twin','petra']]],
       ['petra-twins','奥雷里亚诺被认成何塞','佩特拉把来访的奥雷里亚诺第二认作何塞。奥雷里亚诺没有立即表明身份，一度和兄弟先后与她来往。',['jose-twin','aureliano-twin','petra'],'10',[['jose-twin','petra'],['jose-twin','aureliano-twin']]],
       ['carnival','奥雷里亚诺与佩特拉相伴','何塞退出这段关系后，奥雷里亚诺与佩特拉长期相伴。两人的关系与家畜异常繁殖、马孔多的繁荣写在一起。',['aureliano-twin','petra'],'10',[['aureliano-twin','petra']]],
-      ['fernanda-arrival','婚姻与伴侣并存','奥雷里亚诺娶了费尔南达，却继续与佩特拉来往。家谱中从奥雷里亚诺引出的两条关系线分别对应这段婚姻与长期伴侣关系。',['aureliano-twin','fernanda','petra'],'11',[['aureliano-twin','petra'],['aureliano-twin','fernanda']]],
+      ['fernanda-arrival','婚姻与伴侣并存','奥雷里亚诺娶了费尔南达，却继续与佩特拉来往。这段婚姻为祖宅带来新的规矩，他与佩特拉的生活仍围绕牲畜和抽奖。',['aureliano-twin','fernanda','petra'],'11',[['aureliano-twin','petra'],['aureliano-twin','fernanda']]],
       ['rain','繁荣退去以后','漫长的暴雨改变了两人的生活。小说后来写他们在贫困中重新理解这段关系，佩特拉开始筹办抽奖，想重建被洪水摧毁的生计。',['aureliano-twin','petra'],'16',[['aureliano-twin','petra']]]
     ]
   }
@@ -24,29 +24,29 @@ const macondoStories = [
 
 function macondoStoriesPanel() {
   return `<section class="macondo-stories" aria-labelledby="macondo-stories-title">
-    <h2 id="macondo-stories-title" tabindex="-1">关系导读</h2>
+    <h2 id="macondo-stories-title">人物线索</h2>
     <div class="story-choices">
-      ${macondoStories.map(({id,title}) => `<button type="button" data-macondo-story="${id}" aria-pressed="false">${title}</button>`).join('')}
+      ${macondoStories.map(({id,title},i) => `<button type="button" data-macondo-story="${id}" aria-pressed="${i===0}">${title}</button>`).join('')}
     </div>
-    <div class="story-reader" data-story-reader hidden>
+    <div class="story-reader" data-story-reader>
       <ol class="story-steps" aria-label="关系变化时间线"></ol>
       <div data-story-detail aria-live="polite"></div>
     </div>
   </section>`;
 }
 
-function mountMacondoStories(panel, signal, camera, eventVisible) {
+function mountMacondoStories(panel, signal, eventVisible) {
   const reader = panel.querySelector('[data-story-reader]');
   const rail = reader.querySelector('.story-steps');
   const detail = reader.querySelector('[data-story-detail]');
   const choices = [...panel.querySelectorAll('[data-macondo-story]')];
   const events = new Map(macondoEvents.map(event => [event.id,event]));
-  let active;
+  let active = macondoStories[0];
   let selected = 0;
 
   function show(index) {
     selected = index;
-    const [eventId,title,note,ids,chapter,edges,spoiler] = active.steps[index];
+    const [eventId,title,note,ids,chapter,,spoiler] = active.steps[index];
     const event = events.get(eventId);
     rail.querySelectorAll('button').forEach(button => {
       if (Number(button.dataset.storyStep) === index) button.setAttribute('aria-current','step');
@@ -54,11 +54,9 @@ function mountMacondoStories(panel, signal, camera, eventVisible) {
     });
     detail.innerHTML = `<h3>${title}</h3><p>${note}</p><div class="story-participants">${ids.map(id =>
       `<a href="${macondoProfileHref(id)}">${macondoPeople.get(id).cn} ↗</a>`).join('')}</div>
-      <button class="story-to-tree" type="button" data-story-tree>查看高亮家谱 ↓</button>
       <div class="story-sources">${sourceNote('小说原文 · 第 ' + Number(chapter) + ' 章',macondoNovelChapter(chapter))}
       ${event.source && event.source !== macondoNovelChapter(chapter) ? sourceNote('小说或剧集出处',event.source) : ''}</div>
       ${spoiler ? `<details class="relation-text"><summary>展开这段情节 · 含剧透</summary><p>${event.note}</p></details>` : ''}`;
-    camera.setStoryGroup(ids,edges);
   }
 
   function refresh() {
@@ -72,7 +70,6 @@ function mountMacondoStories(panel, signal, camera, eventVisible) {
     if (visible.length) show(visible.includes(selected) ? selected : visible[0]);
     else {
       detail.innerHTML = '<p>这条关系线尚未进入已看集数。</p>';
-      camera.setStoryGroup([],[]);
     }
   }
 
@@ -83,14 +80,7 @@ function mountMacondoStories(panel, signal, camera, eventVisible) {
     reader.hidden = !active;
     selected = 0;
     if (active) refresh();
-    else camera.setStoryGroup([],[]);
   },{signal}));
-  detail.addEventListener('click',event => {
-    if (!event.target.closest('[data-story-tree]')) return;
-    const viewport = panel.querySelector('.tree-viewport');
-    viewport.focus({preventScroll:true});
-    panel.querySelector('.relation-workspace').scrollIntoView({block:'start'});
-  },{signal});
   rail.addEventListener('click',event => {
     const button = event.target.closest('[data-story-step]');
     if (button) show(Number(button.dataset.storyStep));
@@ -99,13 +89,12 @@ function mountMacondoStories(panel, signal, camera, eventVisible) {
 }
 
 registerSiteTranslations({
-  '关系导读':'Relationship guide',
-  '查看高亮家谱':'View highlighted family tree',
+  '人物线索':'Character storylines',
   '关系变化时间线':'Relationship timeline',
   '阿玛兰妲、丽贝卡与皮埃特罗':'Amaranta, Rebeca and Pietro',
   '双胞胎与佩特拉':'The twins and Petra',
   '这条关系线尚未进入已看集数。':'This storyline comes after the episode selected.',
-  '已看集数保存在本机，并筛选剧情、关系导读和档案里的「相关大事」。':'Your episode progress is saved on this device and filters events, relationship guides and related events in profiles.'
+  '这段婚姻为祖宅带来新的规矩，他与佩特拉的生活仍围绕牲畜和抽奖。':'Fernanda brings new rules to the family home, while his life with Petra continues to revolve around livestock and raffles.'
 });
 [
   [

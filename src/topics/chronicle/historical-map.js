@@ -9,6 +9,10 @@ const historicalLocations = [
   ['black-death', '黑死病抵达英格兰', '梅尔科姆里吉斯（今韦茅斯，早期登陆记载）', [50.612, -2.456], '1348 年', '英格兰历史遗产局', 'https://historicengland.org.uk/images-books/publications/weymouths-seaside-heritage/weymouths-seaside-heritage/'],
   ['peasants', '英格兰农民起义', '伦敦史密斯菲尔德（理查二世与起义者会面）', [51.519, -0.10], '1381 年 6 月', '伦敦博物馆', 'https://www.londonmuseum.org.uk/collections/london-stories/how-peasants-revolt-rocked-medieval-london/', ['richard-ii']],
   ['agincourt', '阿金库尔战役', '法国阿赞库尔附近（战场区域）', [50.463, 2.143], '1415 年 10 月 25 日', '阿赞库尔战役博物馆', 'https://azincourt1415.com/bataille-azincourt-1415/', ['henry-v']],
+  ['troyes', '《特鲁瓦条约》', '法国特鲁瓦（条约签署地）', [48.2973, 4.0744], exactEventDates.troyes, '法国国家图书馆', 'https://catalogue.bnf.fr/ark:/12148/cb12438217z'],
+  ...events.filter(event => ['act-settlement','parliament-act-1911','representation-1918','equal-franchise-1928','parliament-act-1949'].includes(event.id)).map(event => [
+    event.id, event.cn, '威斯敏斯特（议会立法）', [51.499, -0.124], exactEventDates[event.id] || `${event.reign} 年`, '英国议会', event.source
+  ]),
   ['roses', '玫瑰战争', '圣奥尔本斯（首战地点）', [51.753, -0.336], '1455 年 5 月 22 日（首战）', '圣奥尔本斯博物馆', 'https://www.stalbansmuseums.org.uk/node/996'],
   ['henry-vi-return', '亨利六世复位', '伦敦塔（复位前关押地点）', [51.5081, -0.0759], '1470 年', '英国王室', 'https://www.royal.uk/henry-vi'],
   ['reformation', '英格兰宗教改革', '威斯敏斯特（议会通过《至尊法案》）', [51.499, -0.124], '1534 年（《至尊法案》）', '英国议会档案', 'https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/'],
@@ -43,6 +47,40 @@ const historicalLocations = [
 const hasHistoricalLocation = id => historicalLocations.some(event => event.entry.id === id);
 const firstMapYear = historicalLocations[0].year;
 const lastMapYear = historicalLocations.at(-1).year;
+
+const mapSymbols = {
+  war:'<path d="M5 21V3m0 1c5-4 9 4 15 0v10c-6 4-10-4-15 0"/>',
+  law:'<path d="M7 20h9a3 3 0 0 0 3-3V6a2 2 0 0 0-2-2H6a2 2 0 0 0 0 4h2V6m0 2v10a2 2 0 0 1-4 0h4m3-7h5m-5 3h5"/>',
+  crown:'<path d="m3 6 4 4 5-6 5 6 4-4-2 11H5L3 6Zm3 14h12"/>',
+  society:'<path d="M3 10l9-6 9 6M5 10h14M7 11v7m5-7v7m5-7v7M4 20h16"/>',
+  summit:'<path d="m2 19 9-14 11 14H2Zm6-9 3 3 3-3"/>'
+};
+
+function mapSymbol(kind) {
+  return `<svg class="map-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${mapSymbols[kind]}</svg>`;
+}
+
+const mapTerrainSource = 'https://www.naturalearthdata.com/downloads/10m-raster-data/10m-shaded-relief/';
+const mapSummits = [
+  ['本尼维斯山','Ben Nevis',1345,56.797,-5.004],
+  ['斯科费尔峰','Scafell Pike',978,54.454,-3.212],
+  ['斯诺登山','Yr Wyddfa',1085,53.068,-4.076],
+  ['卡朗图厄尔山','Carrauntoohil',1038,51.999,-9.742]
+];
+
+function mapTerrainLayer(L, map) {
+  map.createPane('terrain-shading').style.zIndex = 402;
+  map.createPane('terrain-labels').style.zIndex = 510;
+  const relief = L.imageOverlay('assets/britain-relief.webp',[[43,-13],[62,11]],{
+    pane:'terrain-shading', className:'map-terrain-relief', interactive:false, alt:''
+  });
+  const summits = mapSummits.map(([name,en,elevation,lat,lng]) => L.marker([lat,lng],{
+    pane:'terrain-labels', interactive:false, keyboard:false,
+    icon:L.divIcon({className:'map-summit',iconSize:[17,17],iconAnchor:[8,8],
+      html:`${mapSymbol('summit')}<span>${siteLanguage === 'en' ? en : name} <small>${elevation} m</small></span>`})
+  }));
+  return L.layerGroup([relief,...summits]);
+}
 
 let leafletReady;
 function loadLeaflet() {
@@ -82,11 +120,14 @@ function historicalMap() {
           <label><input type="checkbox" name="events" checked> 历史地点</label>
           <label><input type="checkbox" name="cities" checked> 城市标记</label>
           <label><input type="checkbox" name="territories" checked> 历史疆域</label>
+          <label><input type="checkbox" name="terrain" checked> 地形与山峰</label>
         </fieldset>
       </div>
       <article class="map-event-card" aria-live="polite"></article>
       ${mapEpisodePanel()}
       <div class="map-timeline">
+        <ul class="map-symbol-key" aria-label="事件图例">${eventTypes.map(([kind,label]) =>
+          `<li data-kind="${kind}">${mapSymbol(kind)}<span>${label}</span></li>`).join('')}</ul>
         <div class="map-transport">
           <button class="map-play" type="button" data-play>播放</button>
           <select aria-label="播放倍速" data-map-speed><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>
@@ -108,13 +149,13 @@ function historicalMap() {
         <div class="map-territory-summary"></div>
       </div>
     </div>
-    <div class="map-credit">底图显示现代海岸与河流。部分事件标记采用代表地点或大致区域。${sourceNote('底图 · Natural Earth','https://www.naturalearthdata.com/about/terms-of-use/')}</div>
+    <div class="map-credit">底图显示现代海岸、河流和地形。部分事件标记采用代表地点或大致区域。${sourceNote('底图 · Natural Earth','https://www.naturalearthdata.com/about/terms-of-use/')} ${sourceNote('地形阴影 · Natural Earth',mapTerrainSource)}</div>
   </section>`;
 }
 
 function mapEventCard(event) {
   const {entry, title, place, date, sourceName, sourceUrl, related, kind} = event;
-  return `<p class="map-event-type" data-kind="${kind.type}">${kind.label}</p>
+  return `<p class="map-event-type" data-kind="${kind.type}">${mapSymbol(kind.type)}<span>${kind.label}</span></p>
     <h2>${title}</h2>
     <dl><div><dt>时间</dt><dd>${date}</dd></div><div><dt>地点</dt><dd>${place}</dd></div></dl>
     <p class="map-event-note">${entry.note}</p>
@@ -207,7 +248,7 @@ function mountHistoricalMap(section, locationId, signal, setLocation) {
       const date = endYear === first.year ? first.year : `${first.year}–${endYear}`;
       const description = `${date} 年 · ${multiple ? group.length + ' 件大事' : first.title}`;
       return `<button type="button" data-group="${index}" data-kind="${multiple ? 'group' : first.kind.type}"
-        style="--event-position:${axisPosition(first)}px" title="${description}" aria-label="${description}"${multiple ? ' aria-expanded="false"' : ''}>${multiple ? group.length : ''}</button>`;
+        style="--event-position:${axisPosition(first)}px" title="${description}" aria-label="${description}"${multiple ? ' aria-expanded="false"' : ''}>${multiple ? group.length : mapSymbol(first.kind.type)}</button>`;
     }).join('');
     markSelectedEvent();
   }
@@ -222,7 +263,7 @@ function mountHistoricalMap(section, locationId, signal, setLocation) {
     if (wasOpen) return;
     openGroup = group;
     button.setAttribute('aria-expanded','true');
-    cluster.innerHTML = group.map(item => `<button type="button" data-event-id="${item.entry.id}">${item.year} · ${item.title}</button>`).join('');
+    cluster.innerHTML = group.map(item => `<button type="button" data-kind="${item.kind.type}" data-event-id="${item.entry.id}">${mapSymbol(item.kind.type)}${item.year} · ${item.title}</button>`).join('');
     cluster.hidden = false;
     if (event.detail === 0) cluster.firstElementChild?.focus({preventScroll:true});
   }, {signal});
@@ -299,6 +340,7 @@ function mountHistoricalMap(section, locationId, signal, setLocation) {
     });
     resetBritainView();
     L.geoJSON(land, {interactive:false, style:{stroke:false, fillColor:'#4c5f4d', fillOpacity:1}}).addTo(map);
+    const terrain = mapTerrainLayer(L,map).addTo(map);
     L.control.scale({imperial:false, position:'bottomright'}).addTo(map);
     map.createPane('rivers').style.zIndex = 408;
     fetchMapGeometry('assets/map-rivers.geojson', signal).then(rivers => {
@@ -322,7 +364,8 @@ function mountHistoricalMap(section, locationId, signal, setLocation) {
     updateMarker = event => {
       markers.clearLayers();
       L.marker(event.coords, {interactive:false, keyboard:false, icon:L.divIcon({
-        className:`map-location-pin map-location-${event.kind.type}`, iconSize:[22,22]
+        className:'map-location-pin', html:`<span data-kind="${event.kind.type}">${mapSymbol(event.kind.type)}</span>`,
+        iconSize:[32,36], iconAnchor:[16,36]
       })}).addTo(markers);
       const inNorthAmerica = event.coords[1] < -45;
       const wasInNorthAmerica = map.getCenter().lng < -45;
@@ -335,7 +378,7 @@ function mountHistoricalMap(section, locationId, signal, setLocation) {
     updateMarker(selected);
     layers.addEventListener('change', ({target}) => {
       if (target === territoryControl) return territory.setVisible(target.checked);
-      const layer = target.name === 'cities' ? cities : markers;
+      const layer = {cities, events:markers, terrain}[target.name];
       if (target.checked) layer.addTo(map);
       else layer.remove();
     }, {signal});

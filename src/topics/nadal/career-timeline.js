@@ -3,7 +3,8 @@ window.nadalData.careerPhases = [
   {end:2011, years:"2008–2011", title:"金牌、世界第一与全满贯", first:"wimbledon-2008"},
   {end:2016, years:"2012–2016", title:"伤病、复出与里约金牌", first:"ao-2012"},
   {end:2021, years:"2017–2021", title:"重返巅峰，追平二十冠", first:"ao-2017"},
-  {end:2024, years:"2022–2024", title:"最后两座大满贯与告别", first:"ao-2022"}
+  {end:2024, years:"2022–2024", title:"最后两座大满贯与告别", first:"ao-2022"},
+  {end:2025, years:"2025", title:"退役之后", first:"rg-tribute-2025", kind:"milestone"}
 ];
 
 window.nadalData.careerMilestones = [
@@ -28,7 +29,13 @@ window.nadalData.careerMilestones = [
   {id:"rg-absence-2023",date:"2023-05-18",title:"宣布缺席法网",event:"法国公开赛",tags:["法网","红土","复出"],label:"伤病",
     story:"澳网期间受伤后，纳达尔未能及时恢复。他在马略卡宣布缺席当年的法网，这是他从 2005 年首秀以来第一次未参加这项赛事。",
     sources:[["法网 · 纳达尔缺席公告","https://www.rolandgarros.com/en-us/article/roland-garros-2023-rafael-nadal-withdraws"]],related:["看次年布里斯班复出","career/#match/brisbane-2024"]},
+  {id:"wimbledon-withdrawal-2022",date:"2022-07-07",title:"退出温网半决赛",event:"温布尔登",tags:["复出"],label:"赛前退赛",
+    story:"赢下与弗里茨的五盘八强战后，纳达尔因腹部伤势宣布退出。他与克耶高斯的半决赛没有开打，因此不会增加一场单打失利。",
+    sources:[["温网 · 官方男单赛果与弃权记录","https://assets.wimbledon.com/archive/draws/pdfs/players/c4bc02f2-3251-4c21-a8af-dbace516cd74_MS.pdf"]],related:["看前一天的比分","career/#match/wimbledon-qf-2022"]},
   {id:"retirement-2024",date:"2024-10-10",title:"宣布赛季结束后退役",event:"退役公告",tags:["里程碑"],label:"告别",
     story:"纳达尔宣布将在 2024 赛季结束后退出职业网坛，最后一项赛事是 11 月在马拉加举行的戴维斯杯决赛阶段。他选择在西班牙、代表国家队结束生涯。",
-    sources:[["ATP · 退役公告","https://www.atptour.com/en/news/nadal-october-2024-retirement-announcement"]],related:["看马拉加最后一战","career/#match/davis-2024"]}
+    sources:[["ATP · 退役公告","https://www.atptour.com/en/news/nadal-october-2024-retirement-announcement"]],related:["看马拉加最后一战","career/#match/davis-2024"]},
+  {id:"rg-tribute-2025",date:"2025-05-25",title:"法网在菲利普·夏蒂埃球场为纳达尔致敬",event:"法国公开赛",tags:["法网","红土","里程碑"],label:"退役后",
+    story:"退役后的纳达尔回到法网。赛事在球场揭幕一块印有他的鞋印与火枪手杯的纪念牌，杯上刻着 14，纪念他的十四次法网男单夺冠。",
+    sources:[["法网 · 纪念牌与致敬仪式","https://www.rolandgarros.com/en-us/article/rafael-nadal-plaque-philippe-chatrier-tribute-legend-one-year-anniversary"]],related:["读法网十四次夺冠路径","paris/"]}
 ];

@@ -56,7 +56,7 @@ function mapStory(story) {
         </ol>
       </div>
     </div>
-    <div class="map-credit">${credit}${sourceNote('底图 · Natural Earth','https://www.naturalearthdata.com/about/terms-of-use/')}</div>
+    <div class="map-credit">${credit}${sourceNote('底图 · Natural Earth','https://www.naturalearthdata.com/about/terms-of-use/')} ${sourceNote('地形阴影 · Natural Earth',mapTerrainSource)}</div>
   </section>`;
 }
 
@@ -132,6 +132,7 @@ function mountMapStory(section, story, signal) {
     const map = L.map(canvas, {scrollWheelZoom:false, attributionControl:false, zoomSnap:.5, minZoom:4, maxZoom:10});
     map.fitBounds(bounds, {padding:[28,24],animate:false});
     L.geoJSON(land, {interactive:false, style:{stroke:false, fillColor:'#4c5f4d',fillOpacity:1}}).addTo(map);
+    mapTerrainLayer(L,map).addTo(map);
     L.control.scale({imperial:false,position:'bottomright'}).addTo(map);
     const lines = routes.map(({points}) => L.polyline(points, {
       color:'#f0c47f', weight:2.6, dashArray:'7 6', interactive:false

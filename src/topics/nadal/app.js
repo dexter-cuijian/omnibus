@@ -61,25 +61,34 @@ const matchCategories = [["全部","全部"],["法网","法网"],["红土","红�
 if (!classics) matchCategories.push(["经典对决","经典对决"],["奥运","奥运"],["里程碑","里程碑"]);
 let matchFilter = "全部";
 let matchId = classics ? "wimbledon-2008" : matchesForPage[0].id;
-function renderMatchVideos(title, videos) {
+function renderMatchVideos(title, videos, preview = false) {
   return `<section class="match-video-section"><h4>比赛视频</h4>
-    <div class="match-video-list">${videos.map(video => `<article class="match-video">
+    <div class="match-video-list">${videos.map((video,index) => `<article class="match-video">
       <div><strong>${video.kind}</strong><small>${video.publisher}${video.access ? " · " + video.access : ""}</small></div>
-      ${video.youtube ? `<button type="button" class="match-video-play" data-youtube="${video.youtube}" data-video-title="${title} · ${video.kind}">▶ 站内播放</button>` : ""}
+      ${video.youtube ? `<button type="button" class="match-video-play" data-youtube="${video.youtube}" data-video-title="${title} · ${video.kind}">
+        ${preview && index === 0 ? `<img src="https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg" alt="" loading="lazy" decoding="async">` : ""}
+        <span>▶ 站内播放</span></button>` : ""}
       <a class="source" href="${video.url}" target="_blank" rel="noopener noreferrer">官方播放页 ↗</a>
       </article>`).join("")}</div>
   </section>`;
 }
 
-function renderMatchStory(story, title) {
+function renderMatchStory(story, title, preview) {
   return `<div class="match-recap">
     <section><h4>赛前背景</h4><p>${story.context}</p></section>
     <section><h4>比赛经过</h4><ol class="match-moments">${story.moments.map(([score,title,text]) =>
       `<li><span class="match-moment-score">${score}</span><strong>${title}</strong><p>${text}</p></li>`).join("")}</ol></section>
     <section><h4>赛后影响</h4><p>${story.impact}</p></section>
-    ${story.videos?.length ? renderMatchVideos(title, story.videos) : ""}
+    ${story.videos?.length ? renderMatchVideos(title, story.videos, preview) : ""}
     <section><h4>比赛资料</h4><div class="sources">${story.sources.map(link).join("")}</div></section>
   </div>`;
+}
+function renderMatchPhoto(photo) {
+  if (!photo) return "";
+  return `<figure class="match-photo">
+    <img src="${photo.image}" alt="${photo.title}" loading="lazy" decoding="async">
+    <figcaption>${photo.caption}<small>${link([photo.credit,photo.source])} · ${link([photo.licenseName,photo.licenseUrl])}</small></figcaption>
+  </figure>`;
 }
 function matchRow(entry) {
   const date = entry.date.split("-");
@@ -127,21 +136,24 @@ function renderMatches(rebuild = false) {
       <h3>${m.title}</h3><p class="story">${m.story}</p><div class="sources">${m.sources.map(link).join("")}${entryLinks(m)}</div>`;
     return;
   }
+
   const recap = classics && data.matchStories?.[m.id];
+  const photo = data.matchPhotos?.[m.id];
+  const videos = data.matchVideos?.[m.id];
   const score = m.sets.map(([a,b,t],i) => `<div class="set ${a>b ? "win" : ""}"><small>第 ${i+1} 盘</small><strong>${a}–${b}${t!=null ? `<sup>(${t})</sup>` : ""}</strong></div>`).join("");
   const wins = m.sets.filter(([a,b])=>a>b).length;
   get("match-detail").innerHTML = `<div class="match-meta"><span>${m.date.replaceAll("-",".")} / ${m.event}</span><span class="badge">${m.surface} · ${m.round}</span></div>
     <h3>${m.title}</h3><div class="fixture">
-      <span class="fixture-player">${face("纳达尔")}<span>纳达尔</span></span>
+      <span class="fixture-player"><span>纳达尔</span></span>
       <span class="fixture-score"><b>${wins}–${m.sets.length-wins}</b><span class="badge">${m.won ? "胜" : "负"}</span></span>
-      <span class="fixture-player">${face(m.opponent)}<span>${m.opponent}</span></span></div>
+      <span class="fixture-player"><span>${m.opponent}</span></span></div>
     <div class="score" aria-label="逐盘比分">${score}</div>
     <p class="small">每盘纳达尔在前，括号内为抢七负方得分。</p>
-    ${recap ? renderMatchStory(recap, m.title) : `<p class="story">${m.story}</p><div class="sources">${m.sources.map(link).join("")}${entryLinks(m)}</div>`}
-    <details class="portrait-credits"><summary>肖像来源</summary><div class="sources">${portraitLink("纳达尔")}${portraitLink(m.opponent)}</div></details>`;
+    ${renderMatchPhoto(photo)}
+    ${recap ? renderMatchStory(recap, m.title, !photo) : `<p class="story">${m.story}</p><div class="sources">${m.sources.map(link).join("")}${entryLinks(m)}</div>${videos?.length ? renderMatchVideos(m.title,videos,!photo) : ""}`}`;
 }
 if (get("career")) {
-  if (classics) get("match-detail").addEventListener("click", event => {
+  get("match-detail").addEventListener("click", event => {
     const button = event.target.closest("[data-youtube]");
     if (!button) return;
     const frame = document.createElement("iframe");
@@ -154,7 +166,7 @@ if (get("career")) {
     frame.focus();
   });
   if (get("career-phases")) get("career-phases").innerHTML = data.careerPhases.map(phase =>
-    `<a href="career/#match/${phase.first}"><span>${phase.years}</span>${phase.title}</a>`).join("");
+    `<a href="career/#${phase.kind ?? "match"}/${phase.first}"><span>${phase.years}</span>${phase.title}</a>`).join("");
   get("match-filters").innerHTML = filters(matchCategories, matchFilter);
   get("match-filters").addEventListener("click", e => {
     if (!e.target.dataset.filter) return;
@@ -176,13 +188,58 @@ if (get("career")) {
   positionSelectedMatch();
 }
 
+const majorRounds = ["第一轮","第二轮","第三轮","第四轮","四分之一决赛","半决赛","决赛"];
+function titlePathUrl(id) {
+  const [year,tournament] = id.split("-");
+  return tournament === "pa" ? `paris/#path/${year}` : `majors/#path/${id}`;
+}
+function renderPathRounds(matches) {
+  return matches.map((match,i) =>
+    `<li><span class="paris-round">${majorRounds[i]}</span>
+      <div><strong>${match.name}</strong><small lang="en">${match.nameEn}</small>
+        ${match.recap ? matchLink(match.recap,"看比赛回顾") : ""}</div>
+      <div class="paris-round-score">${match.walkover ? "<small>对手赛前退赛，直接晋级</small>" :
+        match.score.split(" ").map(set => `<span>${set}</span>`).join("")}
+        ${match.retired ? "<small>对手退赛</small>" : ""}</div></li>`).join("");
+}
+
+if (get("major-paths")) {
+  const paths = data.majorPaths;
+  const picker = get("major-path-picker");
+  const groups = [["ao","澳网"],["wi","温网"],["us","美网"]];
+  const ids = Object.keys(paths);
+  picker.innerHTML = groups.map(([code,name]) => `<div class="major-path-group">
+    <strong>${name}</strong>
+    <div>${ids.filter(id => id.endsWith("-" + code)).map(id =>
+      `<a href="${titlePathUrl(id)}" data-path="${id}" aria-label="${id.slice(0,4)} 年${name}">${id.slice(0,4)}</a>`
+    ).join("")}</div></div>`).join("");
+  function showPath() {
+    const selected = location.hash.match(/^#path\/(\d{4}-(?:ao|wi|us))$/)?.[1];
+    const id = Object.hasOwn(paths,selected) ? selected : "2022-ao";
+    const title = data.championships.find(entry => entry.id === id);
+    const path = paths[id];
+    for (const choice of picker.querySelectorAll("[data-path]")) {
+      if (choice.dataset.path === id) choice.setAttribute("aria-current","true");
+      else choice.removeAttribute("aria-current");
+    }
+    get("major-path-title").textContent = `${title.year} 年 · ${title.event}`;
+    get("major-path-rounds").innerHTML = renderPathRounds(path.matches);
+    const usOpenArchive = ["美网官方 · 纳达尔参赛回顾",
+      "https://www.usopen.org/en_US/news/articles/2024-10-10/best_photos_of_rafael_nadal_through_the_years_at_the_us_open.html"];
+    const sources = id.endsWith("-us") ? [path.source,usOpenArchive] : [path.source];
+    get("major-path-sources").innerHTML = sources.map(link).join("") +
+      `<a class="source" href="gallery/#title/${id}">看冠军展柜 ↗</a>`;
+  }
+  window.addEventListener("hashchange",showPath);
+  showPath();
+}
+
 if (get("paris")) {
   get("paris-source").href = data.paris.source;
   get("paris-finals").innerHTML = `<ol class="finals-list">${data.paris.finals.map(([year,opponent,score]) =>
     `<li><time datetime="${year}">${year}</time><span>${opponent}</span><small>${score}</small></li>`).join("")}</ol>`;
   get("paris-finals-sources").innerHTML = data.paris.finalsSources.map(link).join("");
   const years = get("paris-years");
-  const rounds = ["第一轮","第二轮","第三轮","第四轮","四分之一决赛","半决赛","决赛"];
   years.innerHTML = data.paris.years.map(year =>
     `<a href="paris/#path/${year}" data-paris-year="${year}">${year}</a>`).join("");
   function renderParisPath() {
@@ -194,12 +251,7 @@ if (get("paris")) {
       else anchor.removeAttribute("aria-current");
     });
     get("paris-path-year").textContent = `${year} 年 · 第 ${data.paris.years.indexOf(year)+1} 冠`;
-    get("paris-rounds").innerHTML = path.matches.map((match,i) =>
-      `<li><span class="paris-round">${rounds[i]}</span>
-        <div><strong>${match.name}</strong><small lang="en">${match.nameEn}</small>
-          ${match.recap ? matchLink(match.recap,"看比赛回顾") : ""}</div>
-        <div class="paris-round-score">${match.score.split(" ").map(set => `<span>${set}</span>`).join("")}
-          ${match.retired ? '<small>对手退赛</small>' : ""}</div></li>`).join("");
+    get("paris-rounds").innerHTML = renderPathRounds(path.matches);
     get("paris-path-sources").innerHTML = link(["法网官方 · 当年逐轮赛果",path.source]) +
       `<a class="source" href="gallery/#title/${year}-pa">看冠军展柜 ↗</a>`;
     return selected && Number(selected) === year;
@@ -278,6 +330,7 @@ if (get("vault")) {
     const art = t && trophyArt(t);
     get("title-detail").innerHTML = t ? `<div class="exhibit-art">${trophyMarkup(t,false)}<span class="exhibit-year" aria-hidden="true">${t.year}</span></div><div class="exhibit-body"><div class="eyebrow">${t.year} / ${t.surface}${t.major ? " / 大满贯" : ""}</div>
       <h3>${t.event}</h3><p class="muted">${t.en} · ${art.name}</p>${t.note ? `<p>${t.note}</p>` : ""}
+      ${t.major ? `<a class="quiet" href="${titlePathUrl(t.id)}">看完整夺冠路径 ↗</a>` : ""}
       ${t.match ? matchLink(t.match,"看决赛比分与故事") : ""}
       ${data.photos.some(photo => photo.titleId === t.id) ? `<a class="quiet" href="gallery/#photo/${data.photos.find(photo => photo.titleId === t.id).id}">看本场夺冠照片 ↗</a>` : ""}
       <div class="sources">${art.source ? link(["奖杯图 · "+art.credit,art.source])+link([art.license,art.licenseUrl]) : ""}${link(["ATP · 冠军资料",t.source])}${link(["ATP · 当季赛果档案",t.results])}</div></div>` : "";

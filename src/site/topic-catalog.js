@@ -1,6 +1,6 @@
 const omnibusTopics = [
   {
-    id: 'chronicle', path: 'chronicle/', defaultHash: '#/exhibit',
+    id: 'chronicle', path: 'chronicle/', defaultHash: '#/chronicle/overview',
     sections: {
       timeline: ['#/exhibit', '#/house', '#/monarch', '#/event'],
       compare: ['#/compare', '#/henry'],
@@ -19,10 +19,9 @@ const omnibusTopics = [
     credit: ['威斯敏斯特宫 · 约 1890 年 · 美国国会图书馆','https://commons.wikimedia.org/wiki/File:Houses_of_Parliament,_London,_England_LCCN92518894.jpg']
   },
   {
-    id: 'macondo', path: 'macondo/', defaultHash: '#/macondo',
+    id: 'macondo', path: 'macondo/', defaultHash: '#/macondo/overview',
     sections: {
       tree: ['#/macondo', '#/macondo/section/tree'],
-      stories: ['#/macondo/section/stories'],
       names: ['#/macondo/section/names'],
       events: ['#/macondo/section/events', '#/macondo/event'],
       generations: ['#/macondo/section/generations'],
@@ -65,9 +64,13 @@ function landingTopic() {
   return omnibusTopics.find(topic => topic.id === id);
 }
 
-const topicSections = omnibusTopics.flatMap(topic => Object.entries(topic.sections || {}).map(
-  ([slug, routes]) => ({path: topic.path + slug + '/', routes})
-));
+const topicSections = omnibusTopics.flatMap(topic => {
+  const sections = Object.entries(topic.sections || {}).map(([slug,routes]) => ({path: topic.path + slug + '/', routes}));
+  if (topic.defaultHash && !sections.some(({routes}) => routes.includes(topic.defaultHash))) {
+    sections.push({path:topic.path,routes:[topic.defaultHash]});
+  }
+  return sections;
+});
 
 function topicRouteUrl(hash, base = document.baseURI) {
   if (hash === '#/') return new URL('./', base).href;

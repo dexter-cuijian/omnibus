@@ -23,9 +23,16 @@ function familyTreeData() {
   const before = {'henry-viii':['jane-seymour']};
   const after = {'henry-ii':['eleanor-aquitaine'],'henry-v':['catherine-valois'],'henry-vii':['elizabeth-york'],
     'henry-viii':['catherine-aragon','anne-boleyn'],'victoria':['prince-albert'],'elizabeth-ii':['prince-philip']};
-  const rows = [[]];
+  const rows = [];
+  const bands = [];
+  let currentHouse;
   for (const person of monarchs) {
-    if (rowStarts.has(person.id)) rows.push([]);
+    if (person.house !== currentHouse) {
+      currentHouse = person.house;
+      const [id,title,,dates] = houses[currentHouse];
+      bands.push({id,title,dates,y:19+rows.length*treeRowGap,first:person.id});
+      rows.push([]);
+    } else if (rowStarts.has(person.id)) rows.push([]);
     rows.at(-1).push(...(before[person.id] || []),person.id,...(after[person.id] || []));
   }
   const width = Math.max(...rows.map(row => row.length)) * treeColumnGap + 120;
@@ -54,7 +61,10 @@ function familyTreeData() {
     edges.push({from,to,kind:'succession',directed:entries.every(entry => entry[0] === from),
       label:entries.length > 1 ? entries.map(entry => entry[2]).join(' / ') + ' · 王位交替' : `${year} · ${change}`});
   }
-  return {width,height,positions,edges,families:royalFamilies,context,
+  for (const band of bands) {
+    band.labelX = positions.get(band.first).x-treeNodeWidth/2;
+  }
+  return {width,height,positions,edges,families:royalFamilies,context,bands,
     people:[...monarchs,...[...context].map(id => {
       const figure = historicalFigureById.get(id);
       return {...figure,reign:figure.role};
@@ -171,14 +181,17 @@ function familyTree(config) {
           ${edges.map(edge => familyTreeEdge(edge,positions,graphPeople)).join('')}
           ${families.map(family => familyTreeBranch(family,positions,graphPeople)).join('')}
         </svg>
-        ${bands.map(({title,y}) => `<span class="tree-band" style="top:${y}px">${title}</span>`).join('')}
+        ${bands.map(({id,title,y,dates,labelX}) => id ?
+          `<div class="tree-band tree-house-band" data-house="${id}" style="top:${y}px">
+            <span style="left:${labelX - 31}px"><strong>${title}</strong><small>${dates}</small></span>
+          </div>` : `<span class="tree-band" style="top:${y}px">${title}</span>`).join('')}
         ${members.map(person => {
           const {x,y} = positions.get(person.id);
           const subtitle = meta(person);
           return `<a class="tree-node${context.has(person.id) ? ' tree-context' : ''}" data-tree-ruler="${person.id}" href="${link(person.id)}" draggable="false"
             style="width:${treeNodeWidth}px;height:${treeNodeHeight}px;left:${x-treeNodeWidth/2}px;top:${y-treeNodeHeight/2}px"
             aria-label="${person.cn} · ${subtitle}${childRoles.has(person.id) ? ' · ' + childRoles.get(person.id) : ''}">
-            <span class="tree-node-portrait">${context.has(person.id) ? '<span class="tree-context-icon" aria-hidden="true">◇</span>' : graphic(person)}</span>
+            <span class="tree-node-portrait">${context.has(person.id) && !credits[person.id] ? '<span class="tree-context-icon" aria-hidden="true">◇</span>' : graphic(person)}</span>
             <span class="tree-node-copy"><strong>${person.cn}</strong><small>${subtitle}</small></span>
           </a>`;
         }).join('')}
@@ -271,26 +284,28 @@ function mountFamilyTree(panel, signal, choose, {width,height,positions,focusGro
     settle();
   }
 
-  function showArea(left,top,areaWidth,areaHeight,limit) {
+  function showArea(left,top,areaWidth,areaHeight,limit,alignTop = false) {
     const scale = Math.max(treeMinScale,Math.min(limit,(viewport.clientWidth-34)/areaWidth,(viewport.clientHeight-34)/areaHeight));
     camera = {x:(viewport.clientWidth-areaWidth*scale)/2-left*scale,
-      y:(viewport.clientHeight-areaHeight*scale)/2-top*scale,scale};
+      y:(alignTop ? 17 : (viewport.clientHeight-areaHeight*scale)/2)-top*scale,scale};
     draw();
   }
 
-  function center(id) {
+  function center(id, {top} = {}) {
     const point = positions.get(id);
     if (!point) return;
+    const alignTop = top !== undefined;
+    top ??= point.y-200;
     if (viewport.clientWidth >= 740 && focusGroup.includes(id)) {
       const xs = focusGroup.map(member => positions.get(member).x);
       const padding = treeNodeWidth/2+16;
       const left = Math.min(...xs)-padding;
       const right = Math.max(...xs)+padding;
-      showArea(left,point.y-200,right-left,400,1.07);
+      showArea(left,top,right-left,400,1.07,alignTop);
       return;
     }
     const areaWidth = viewport.clientWidth < 520 ? 405 : 720;
-    showArea(point.x-areaWidth/2,point.y-200,areaWidth,400,1.07);
+    showArea(point.x-areaWidth/2,top,areaWidth,400,1.07,alignTop);
   }
 
   function fit() {

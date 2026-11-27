@@ -426,7 +426,8 @@
           {
             "name": "诺瓦克·德约科维奇",
             "nameEn": "Novak Djokovic",
-            "score": "6–4 3–6 6–1 6–7(3) 9–7"
+            "score": "6–4 3–6 6–1 6–7(3) 9–7",
+            "recap": "rg-sf-2013"
           },
           {
             "name": "大卫·费雷尔",
@@ -728,6 +729,7 @@
       "wins": 24,
       "losses": 16,
       "matches": [
+        "rome-2006",
         "rg-2006",
         "wimbledon-2008",
         "ao-2017"
@@ -818,6 +820,48 @@
           "首战日期与比分",
           "https://www.tennis.com/news/articles/rafael-nadal-played-and-won-his-first-atp-match-on-this-day-20-years-ago"
         ]
+      ]
+    },
+    {
+      "id": "wimbledon-2003",
+      "date": "2003-06",
+      "title": "大满贯正赛首秀，温网打到第三轮",
+      "event": "温布尔登",
+      "round": "第一轮",
+      "surface": "草地",
+      "tags": [
+        "里程碑"
+      ],
+      "opponent": "马里奥·安契奇",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "17 岁的纳达尔在首轮打了四盘，击败安契奇。第二轮他连赢三盘战胜李·蔡尔兹，第三轮负于斯里查潘。温网档案把这届成年组正赛与他 2002 年的青少年组参赛分开记录。",
+      "sources": [
+        [
+          "温网 · 纳达尔男单逐场档案",
+          "https://assets.wimbledon.com/archive/draws/pdfs/players/c4bc02f2-3251-4c21-a8af-dbace516cd74_MS.pdf"
+        ]
+      ],
+      "related": [
+        "查阅大满贯逐年战绩",
+        "records/#major-history"
       ]
     },
     {
@@ -965,6 +1009,112 @@
           "法网 · 首冠与比分",
           "https://www.rolandgarros.com/fr-fr/article/rafael-nadal-chiffres-legende-victoire-14-roland-garros-22-grands-chelems"
         ]
+      ]
+    },
+    {
+      "id": "madrid-2005",
+      "date": "2005-10-23",
+      "title": "马德里室内决赛，连扳三盘",
+      "event": "马德里大师赛",
+      "round": "决赛",
+      "surface": "室内硬地",
+      "tags": [
+        "经典对决",
+        "里程碑"
+      ],
+      "opponent": "伊万·柳比契奇",
+      "won": true,
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6,
+          3
+        ]
+      ],
+      "story": "面对全场发出 32 记 ACE 的柳比契奇，纳达尔先失两盘，随后把比赛拖进决胜盘抢七，以 7–3 拿下抢七并夺冠。当时马德里站在室内硬地举行。",
+      "sources": [
+        [
+          "马德里公开赛 · 2005 年官方签表",
+          "https://mutuamadridopen.com/wp-content/uploads/palmares/2005/ATP/MDS.pdf"
+        ],
+        [
+          "ATP · 马德里决赛回顾",
+          "https://www.atptour.com/en/news/nadal-madrid-2005-title-20-years-on"
+        ]
+      ],
+      "related": [
+        "看这一年的奖杯",
+        "gallery/#season/2005"
+      ]
+    },
+    {
+      "id": "rome-2006",
+      "date": "2006-05-14",
+      "title": "罗马五盘决赛，救下两个冠军点",
+      "event": "罗马大师赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "红土",
+        "经典对决"
+      ],
+      "opponent": "罗杰·费德勒",
+      "won": true,
+      "sets": [
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          7,
+          6,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          7,
+          6,
+          5
+        ]
+      ],
+      "story": "决胜盘纳达尔一度以 1–4 落后，又在 5–6 的发球局面临两个冠军点。他救回两分，最终以 7–5 赢下决胜盘抢七。这场胜利将他的红土连胜延续到 53 场。",
+      "sources": [
+        [
+          "ATP · 罗马决赛细节",
+          "https://www.atptour.com/en/news/nadal-federer-rome-2006"
+        ],
+        [
+          "ATP · 逐盘比分",
+          "https://www.atptour.com/en/news/federer-nadal-top-5-matches-january-2017"
+        ]
+      ],
+      "related": [
+        "看红土连胜经过",
+        "clay/#clay-streak-title"
       ]
     },
     {
@@ -1144,6 +1294,60 @@
       ]
     },
     {
+      "id": "ao-sf-2009",
+      "date": "2009-01-30",
+      "title": "与沃达斯科打了 5 小时 14 分钟",
+      "event": "澳大利亚公开赛",
+      "round": "半决赛",
+      "surface": "硬地",
+      "tags": [
+        "里程碑",
+        "经典对决"
+      ],
+      "opponent": "费尔南多·沃达斯科",
+      "won": true,
+      "sets": [
+        [
+          6,
+          7,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6,
+          2
+        ],
+        [
+          6,
+          7,
+          1
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "两人在前四盘打了三次抢七。纳达尔在决胜盘以 6–4 取胜，职业生涯第一次闯进澳网决赛。两天后，他又在五盘大战中击败费德勒。",
+      "sources": [
+        [
+          "澳网 · 2009 年夺冠回顾",
+          "https://ausopen.com/articles/features/ao-flashback-nadals-2009-title-winning-heroics"
+        ],
+        [
+          "澳网 · 纳达尔生涯回顾",
+          "https://ausopen.com/articles/news/retiring-rafas-slice-ao-history-stands-tall"
+        ]
+      ],
+      "related": [
+        "接着看两天后的决赛",
+        "career/#match/ao-2009"
+      ]
+    },
+    {
       "id": "ao-2009",
       "date": "2009-02-01",
       "title": "两场五盘大战后，首夺澳网",
@@ -1284,6 +1488,44 @@
       ]
     },
     {
+      "id": "wimbledon-2010",
+      "date": "2010-07-04",
+      "title": "重新赢回温布尔登冠军",
+      "event": "温布尔登",
+      "round": "决赛",
+      "surface": "草地",
+      "tags": [
+        "经典对决"
+      ],
+      "opponent": "托马什·伯蒂奇",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "2009 年因伤缺席温网后，纳达尔回到决赛，与首次晋级温网男单决赛的伯蒂奇交手。他直落三盘夺得第二座温网冠军。",
+      "sources": [
+        [
+          "温网 · 官方男单签表",
+          "https://assets.wimbledon.com/archive/draws/pdfs/draws/2010_MS_A4.pdf"
+        ]
+      ],
+      "related": [
+        "看本届夺冠路径",
+        "majors/#path/2010-wi"
+      ]
+    },
+    {
       "id": "us-open-2010",
       "date": "2010-09-13",
       "title": "在纽约完成生涯全满贯",
@@ -1412,7 +1654,8 @@
       "tags": [
         "法网",
         "红土",
-        "复出"
+        "复出",
+        "经典对决"
       ],
       "opponent": "诺瓦克·德约科维奇",
       "won": true,
@@ -1585,6 +1828,49 @@
       ]
     },
     {
+      "id": "us-open-2017",
+      "date": "2017-09-10",
+      "title": "纽约第三冠，直落三盘击败安德森",
+      "event": "美国公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "经典对决",
+        "复出"
+      ],
+      "opponent": "凯文·安德森",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "纳达尔在半决赛先丢一盘后击败德尔波特罗，决赛则直落三盘赢得第三座美网冠军。同年他也赢下法网，赛季拿到两座大满贯。",
+      "sources": [
+        [
+          "美网 · 2017 赛事回顾",
+          "https://www.usopen.org/en_US/news/articles/2017-09-10/2017-09-10_2017_us_open_recap_rafa_reigns_sloane_surprises.html"
+        ],
+        [
+          "美网 · 决赛全场录像",
+          "https://www.usopen.org/en_US/news/articles/2020-04-09/full_match_video_rafael_nadal_vs_kevin_anderson_2017_us_open_mens_singles_final.html"
+        ]
+      ],
+      "related": [
+        "看本届夺冠路径",
+        "majors/#path/2017-us"
+      ]
+    },
+    {
       "id": "rg-2018",
       "date": "2018-06-10",
       "title": "对阵蒂姆，法网第十一冠",
@@ -1628,6 +1914,57 @@
       ]
     },
     {
+      "id": "wimbledon-sf-2018",
+      "date": "2018-07-14",
+      "title": "温网半决赛横跨两天，决胜盘 8–10",
+      "event": "温布尔登",
+      "round": "半决赛",
+      "surface": "草地",
+      "tags": [
+        "里程碑"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": false,
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7,
+          9
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "story": "周五打完前三盘后，比赛暂停，周六继续。纳达尔拿下第四盘，把比赛拉入决胜盘。按当年的规则，第五盘需要赢两局，德约科维奇以 10–8 取得决赛席位。",
+      "sources": [
+        [
+          "温网 · 2018 年男单签表",
+          "https://assets.wimbledon.com/archive/draws/pdfs/draws/2018_MS_A4.pdf"
+        ],
+        [
+          "温网 · 赛事年鉴与中断记录",
+          "https://www.wimbledon.com/pdf/Wimbledon_Compendium_2021v3.pdf"
+        ]
+      ],
+      "related": [
+        "看两人的全部交手",
+        "rivals/#rival-cards"
+      ]
+    },
+    {
       "id": "us-open-2019",
       "date": "2019-09-08",
       "title": "纽约挡住逆转，赢下第四座美网",
@@ -1635,7 +1972,8 @@
       "round": "决赛",
       "surface": "硬地",
       "tags": [
-        "里程碑"
+        "里程碑",
+        "经典对决"
       ],
       "opponent": "丹尼尔·梅德韦杰夫",
       "won": true,
@@ -1789,6 +2127,51 @@
       ]
     },
     {
+      "id": "rg-sf-2021",
+      "date": "2021-06-11",
+      "title": "德约科维奇终结纳达尔的法网卫冕之路",
+      "event": "法国公开赛",
+      "round": "半决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "经典对决"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": false,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          7,
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "story": "纳达尔拿下首盘，随后盘分被追平。两人打进第三盘抢七，德约科维奇以 7–4 取胜，又赢下第四盘。这是纳达尔第一次在法网半决赛输球。次年两人在四分之一决赛再次相遇。",
+      "sources": [
+        [
+          "法网 · 半决赛战报",
+          "https://www.rolandgarros.com/en-us/article/djokovic-climbs-tennis-everest-to-defeat-nadal"
+        ]
+      ],
+      "related": [
+        "看 2022 年法网再战",
+        "classics/#match/rg-qf-2022"
+      ]
+    },
+    {
       "id": "ao-2022",
       "date": "2022-01-30",
       "title": "从落后两盘到第 21 座大满贯",
@@ -1914,6 +2297,57 @@
       ]
     },
     {
+      "id": "wimbledon-qf-2022",
+      "date": "2022-07-06",
+      "title": "带伤打满五盘，温网八强战胜弗里茨",
+      "event": "温布尔登",
+      "round": "四分之一决赛",
+      "surface": "草地",
+      "tags": [
+        "里程碑"
+      ],
+      "opponent": "泰勒·弗里茨",
+      "won": true,
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6,
+          4
+        ]
+      ],
+      "story": "纳达尔两度落后一盘，都将比分扳平。他在决胜盘的十点抢七以 10–4 获胜。次日因腹部伤势退出半决赛，没能与克耶高斯交手。",
+      "sources": [
+        [
+          "温网 · 官方男单签表",
+          "https://www.wimbledon.com/en_GB/scores/draws/2022_MS_draw.pdf"
+        ],
+        [
+          "温网 · 逐场档案（含半决赛退赛）",
+          "https://assets.wimbledon.com/archive/draws/pdfs/players/c4bc02f2-3251-4c21-a8af-dbace516cd74_MS.pdf"
+        ]
+      ],
+      "related": [
+        "查看温网逐年战绩",
+        "records/#major-history"
+      ]
+    },
+    {
       "id": "brisbane-2024",
       "date": "2024-01-02",
       "title": "近一年后，在布里斯班重返单打赛场",
@@ -1949,6 +2383,90 @@
           "ATP · 生涯伤病与参赛记录",
           "https://www.atptour.com/en/players/rafael-nadal/n409/bio"
         ]
+      ]
+    },
+    {
+      "id": "rg-2024-loss",
+      "date": "2024-05-27",
+      "title": "重返法网，首轮负于兹维列夫",
+      "event": "法国公开赛",
+      "round": "第一轮",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "复出"
+      ],
+      "opponent": "亚历山大·兹维列夫",
+      "won": false,
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "story": "时隔两年回到法网，纳达尔首轮遇到四号种子兹维列夫。第二盘进入抢七，纳达尔以 5–7 告负。这是他最后一场法网男单比赛，也是他第一次在这项赛事首轮落败。两个月后，他又在同一座球场参加奥运会。",
+      "sources": [
+        [
+          "法网 · 首轮官方战报",
+          "https://www.rolandgarros.com/en-us/article/rg2024-zverev-sends-nadal-to-emotional-paris-farewell"
+        ],
+        [
+          "法网 · 生涯总战绩",
+          "https://www.rolandgarros.com/en-us/article/rafael-nadal-numbers-figures-14-roland-garros-records-clay-victories/"
+        ]
+      ],
+      "related": [
+        "看巴黎奥运会交锋",
+        "career/#match/paris-olympics-2024"
+      ]
+    },
+    {
+      "id": "bastad-2024",
+      "date": "2024-07-21",
+      "title": "博斯塔德，生涯最后一场巡回赛单打决赛",
+      "event": "博斯塔德公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "红土",
+        "复出"
+      ],
+      "opponent": "努诺·博尔热斯",
+      "won": false,
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "story": "纳达尔回到曾在 2005 年夺冠的瑞典红土站，打进自 2022 年法网以来的首场巡回赛单打决赛。博尔热斯直落两盘，夺得个人首个 ATP 巡回赛单打冠军。",
+      "sources": [
+        [
+          "ATP · 2024 年决赛战报",
+          "https://www.atptour.com/es/news/bastad-2024-domingo-final-borges-nadal"
+        ],
+        [
+          "ATP · 2024 年巡回赛决赛档案",
+          "https://www.atptour.com/-/media/files/media-guide/2025/2025-atp-media-guide-full-final.pdf"
+        ]
+      ],
+      "related": [
+        "看 2005 年博斯塔德冠军",
+        "gallery/#title/2005-bs"
       ]
     },
     {
@@ -2122,7 +2640,7 @@
       "en": "Madrid",
       "surface": "硬地",
       "major": false,
-      "match": null,
+      "match": "madrid-2005",
       "note": "室内硬地。纳达尔的另外四座马德里冠军来自红土赛场。",
       "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
       "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
@@ -2242,7 +2760,7 @@
       "en": "Rome",
       "surface": "红土",
       "major": false,
-      "match": null,
+      "match": "rome-2006",
       "note": null,
       "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
       "results": "https://www.atptour.com/en/scores/results-archive?year=2006"
@@ -2554,7 +3072,7 @@
       "en": "Wimbledon",
       "surface": "草地",
       "major": true,
-      "match": null,
+      "match": "wimbledon-2010",
       "note": null,
       "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
       "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
@@ -2938,7 +3456,7 @@
       "en": "US Open",
       "surface": "硬地",
       "major": true,
-      "match": null,
+      "match": "us-open-2017",
       "note": null,
       "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
       "results": "https://www.atptour.com/en/scores/results-archive?year=2017"
@@ -3285,6 +3803,288 @@
     }
   },
   "matchStories": {
+    "ao-sf-2009": {
+      "context": "纳达尔在前五轮未失一盘，半决赛遇上同为左手持拍的西班牙球员沃达斯科。沃达斯科此前已淘汰穆雷和特松加。",
+      "moments": [
+        [
+          "第 1、2 盘 · 6–7 (4)、6–4",
+          "首次丢盘，第二盘反扑",
+          "沃达斯科先赢抢七，纳达尔以 6–4 扳平盘分。"
+        ],
+        [
+          "第 3、4 盘",
+          "双方各赢一次抢七",
+          "第三盘纳达尔只让对手在抢七拿 2 分。第四盘沃达斯科在抢七只丢 1 分，把比赛拉进第五盘。"
+        ],
+        [
+          "决胜盘 · 6–4",
+          "第十局分出胜负",
+          "沃达斯科在最后一个发球局出现两次双误，纳达尔赢得这场 5 小时 14 分钟的半决赛。"
+        ]
+      ],
+      "impact": "纳达尔首次闯进澳网决赛。两天后，他在又一场五盘大战中击败费德勒，拿下个人首座澳网冠军。",
+      "sources": [
+        [
+          "澳网 · 赛况与比分",
+          "https://ausopen.com/articles/features/ao-flashback-nadals-2009-title-winning-heroics"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "半决赛加长集锦",
+          "publisher": "澳网",
+          "youtube": "1tdcwgfNZA0",
+          "url": "https://www.youtube.com/watch?v=1tdcwgfNZA0"
+        }
+      ]
+    },
+    "wimbledon-2010": {
+      "context": "纳达尔在 2009 年缺席温网。2010 年回归时，他在第二、第三轮连续两次打满五盘，决赛对手伯蒂奇则接连击败了费德勒和德约科维奇。",
+      "moments": [
+        [
+          "第 1 盘 · 6–3",
+          "纳达尔先下一盘",
+          "他拿下开局一盘，伯蒂奇在第二盘将比分缠到 5–5。"
+        ],
+        [
+          "第 2 盘 · 7–5",
+          "末段拉开两局",
+          "纳达尔赢下这一盘最后两局，把盘分扩大到 2–0。"
+        ],
+        [
+          "第 3 盘 · 6–4",
+          "直落三盘夺冠",
+          "纳达尔守住领先，三盘结束决赛。"
+        ]
+      ],
+      "impact": "这是纳达尔第二座温网奖杯，也是他 2010 年继法网之后赢下的第二座大满贯。两个月后，他在美网补齐生涯全满贯。",
+      "sources": [
+        [
+          "温网 · 官方男单签表与盘分",
+          "https://assets.wimbledon.com/archive/draws/pdfs/draws/2010_MS_A4.pdf"
+        ]
+      ]
+    },
+    "rg-sf-2013": {
+      "context": "纳达尔年初刚结束长期休战，德约科维奇则试图夺取个人首座法网冠军。两人在半决赛提前碰面。",
+      "moments": [
+        [
+          "前三盘 · 6–4、3–6、6–1",
+          "三盘后纳达尔领先",
+          "两人各取一盘，纳达尔随后以 6–1 赢下第三盘。"
+        ],
+        [
+          "第 4 盘 · 6–7 (3)",
+          "德约科维奇逼出决胜盘",
+          "德约科维奇拿下第四盘抢七，并在第五盘率先破发。"
+        ],
+        [
+          "决胜盘 · 3–4 平分",
+          "触网改变一个关键分",
+          "德约科维奇在自己的发球局完成高压击球后触网失分。纳达尔追平比分，最后以 9–7 取胜。"
+        ]
+      ],
+      "impact": "比赛历时 4 小时 37 分钟。纳达尔随后在决赛击败费雷尔，夺得第八座法网冠军。",
+      "sources": [
+        [
+          "法网 · 官方逐盘回顾",
+          "https://www.rolandgarros.com/en-us/article/rg-archives-epic-match-nadal-djokovic-2013-semi-final"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "官方比赛回顾",
+          "publisher": "法网",
+          "url": "https://www.rolandgarros.com/en-us/video/archives-rg-classic-match-nadal-djokovic-semi-final-2013"
+        }
+      ]
+    },
+    "us-open-2017": {
+      "context": "纳达尔已经赢下当年的法网。美网半决赛面对德尔波特罗，他先丢一盘再连赢三盘，与首次打进大满贯决赛的安德森相遇。",
+      "moments": [
+        [
+          "第 1 盘 · 6–3",
+          "先从安德森的发球局找机会",
+          "面对以发球见长的对手，纳达尔先拿下第一盘。"
+        ],
+        [
+          "第 2 盘 · 6–3",
+          "优势扩大到两盘",
+          "连续两个 6–3 过后，纳达尔距离冠军只差一盘。"
+        ],
+        [
+          "第 3 盘 · 6–4",
+          "拿下第三座美网",
+          "安德森在第三盘多拿到一局。纳达尔以 6–4 收尾。"
+        ]
+      ],
+      "impact": "纳达尔自 2013 年后首次在纽约捧杯，把个人大满贯男单冠军数提高到 16 座。",
+      "sources": [
+        [
+          "美网 · 赛事回顾",
+          "https://www.usopen.org/en_US/news/articles/2017-09-10/2017-09-10_2017_us_open_recap_rafa_reigns_sloane_surprises.html"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "决赛全场回放",
+          "publisher": "美网",
+          "url": "https://www.usopen.org/en_US/news/articles/2020-04-09/full_match_video_rafael_nadal_vs_kevin_anderson_2017_us_open_mens_singles_final.html"
+        }
+      ]
+    },
+    "us-open-2019": {
+      "context": "梅德韦杰夫首次打进大满贯决赛。纳达尔此前已在纽约三次夺冠，双方在同年加拿大公开赛的决赛中也交过手。",
+      "moments": [
+        [
+          "前两盘 · 7–5、6–3",
+          "纳达尔抢下两盘优势",
+          "首盘打到 7–5，第二盘纳达尔以 6–3 扩大领先。"
+        ],
+        [
+          "第 3、4 盘 · 5–7、4–6",
+          "梅德韦杰夫将盘分追平",
+          "纳达尔第三盘曾握有破发优势。梅德韦杰夫追回这一盘，又以 6–4 拿下第四盘。"
+        ],
+        [
+          "决胜盘 · 6–4",
+          "纳达尔守住第十九冠",
+          "决胜盘以 6–4 收尾。整场耗时 4 小时 49 分钟。"
+        ]
+      ],
+      "impact": "纳达尔夺得第四座美网冠军。两位球员在 2022 年澳网决赛再次打满五盘。",
+      "sources": [
+        [
+          "国际网联 · 决赛战报",
+          "https://www.itftennis.com/en/news-and-media/articles/nadal-denies-medvedev-for-fourth-us-open-title/"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "决赛全场回放",
+          "publisher": "美网",
+          "url": "https://www.usopen.org/en_US/news/articles/2020-03-20/full_match_video_nadal_vs_medvedev_2019_us_open_mens_singles_final.html"
+        }
+      ]
+    },
+    "rg-sf-2021": {
+      "context": "这是一年前法网决赛的重赛。纳达尔以卫冕冠军身份出战，德约科维奇还在争取个人第二座法网冠军。",
+      "moments": [
+        [
+          "第 1 盘 · 6–3",
+          "纳达尔先赢一盘",
+          "德约科维奇在第二盘以 6–3 回敬，把盘分追成 1–1。"
+        ],
+        [
+          "第 3 盘 · 6–7 (4)",
+          "抢七改变比赛方向",
+          "前十二局未分胜负。德约科维奇以 7–4 赢下抢七。"
+        ],
+        [
+          "第 4 盘 · 2–6",
+          "卫冕之路止步半决赛",
+          "德约科维奇拿下第四盘，首次在法网半决赛击败纳达尔。"
+        ]
+      ],
+      "impact": "德约科维奇随后夺冠。次年两人在四分之一决赛再次相遇，纳达尔取得胜利。",
+      "sources": [
+        [
+          "法网 · 半决赛战报",
+          "https://www.rolandgarros.com/en-us/article/djokovic-climbs-tennis-everest-to-defeat-nadal"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "官方比赛回顾",
+          "publisher": "法网",
+          "url": "https://www.rolandgarros.com/en-us/video/classic-match-novak-djokovic-rafael-nadal-semi-final-2021"
+        }
+      ]
+    },
+    "madrid-2005": {
+      "context": "2005 年的马德里大师赛设在室内硬地。纳达尔对上发球强劲的柳比契奇，后者在这场决赛打出 32 记 ACE。",
+      "moments": [
+        [
+          "前两盘 · 3–6、2–6",
+          "柳比契奇拿到两盘优势",
+          "前两盘对手共只丢五局。第三盘开局，纳达尔的发球局一度以 0–30 落后。"
+        ],
+        [
+          "第 3、4 盘 · 6–3、6–4",
+          "连扳两盘",
+          "纳达尔拿下第三盘，并把比赛带进决胜盘。双方最后一盘打到 6–6。"
+        ],
+        [
+          "决胜盘 · 7–6 (3)",
+          "在抢七结束比赛",
+          "纳达尔以 7–3 赢下抢七，完成从先失两盘到夺冠的逆转。"
+        ]
+      ],
+      "impact": "这座冠军是纳达尔 2005 赛季的第十一座巡回赛单打冠军。读马德里的夺冠记录时，可把这一站的室内硬地和后来举办的红土站分开。",
+      "sources": [
+        [
+          "马德里公开赛 · 官方签表",
+          "https://mutuamadridopen.com/wp-content/uploads/palmares/2005/ATP/MDS.pdf"
+        ],
+        [
+          "ATP · 二十周年赛况回顾",
+          "https://www.atptour.com/en/news/nadal-madrid-2005-title-20-years-on"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "官方集锦",
+          "publisher": "Tennis TV",
+          "youtube": "0CDmyTZa7ec",
+          "url": "https://www.youtube.com/watch?v=0CDmyTZa7ec"
+        },
+        {
+          "kind": "全场回放",
+          "publisher": "Tennis TV",
+          "access": "需订阅",
+          "url": "https://www.tennistv.com/videos/2381522/madrid-2005-final-replay-nadal-ljubicic"
+        }
+      ]
+    },
+    "rome-2006": {
+      "context": "纳达尔刚在蒙特卡洛决赛击败费德勒，又赢得巴塞罗那冠军。费德勒在罗马增加上网进攻，两人分别赢下一次抢七，直到决胜盘抢七才分出冠军。",
+      "moments": [
+        [
+          "前三盘 · 6–7 (0)、7–6 (5)、6–4",
+          "从首盘抢七失利到领先",
+          "费德勒在首盘抢七没有丢分。纳达尔在第二盘抢七追回一盘，再以 6–4 赢下第三盘。"
+        ],
+        [
+          "第 4 盘 · 2–6",
+          "费德勒把比赛送进决胜盘",
+          "世界第一以 6–2 扳平盘分，并在第五盘率先把比分拉到 4–1。"
+        ],
+        [
+          "决胜盘 · 5–6，15–40",
+          "救回两个冠军点",
+          "纳达尔在自己的发球局救回两分。随后在决胜抢七以 3–5 落后时，他连下四分夺冠。"
+        ]
+      ],
+      "impact": "纳达尔把红土连胜提高到 53 场，追平吉列尔莫·维拉斯的纪录。连胜后来延续到 81 场，最终也是由费德勒终结。",
+      "sources": [
+        [
+          "ATP · 罗马决赛回顾",
+          "https://www.atptour.com/en/news/nadal-federer-rome-2006"
+        ],
+        [
+          "ATP · 逐盘比分与交手背景",
+          "https://www.atptour.com/en/news/federer-nadal-top-5-matches-january-2017"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "加长集锦",
+          "publisher": "Tennis TV",
+          "youtube": "NUmnuhCnfG4",
+          "url": "https://www.youtube.com/watch?v=NUmnuhCnfG4"
+        }
+      ]
+    },
     "rg-2006": {
       "context": "20 岁的卫冕冠军纳达尔，遇上了已经连赢前三项大满贯的世界第一费德勒。两人当年已在蒙特卡洛和罗马的决赛交手，两次都由纳达尔取胜。",
       "moments": [
@@ -3933,6 +4733,27 @@
       "credit": "ataelw",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "伊万·柳比契奇": {
+      "image": "assets/players/ljubicic.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ivan_Ljubicic_2007_Australian_Open_R1.jpg",
+      "credit": "pfctdayelise · 裁切与缩放",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+    },
+    "亚历山大·兹维列夫": {
+      "image": "assets/players/zverev.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Paris-FR-75-open_de_tennis-2019-Roland_Garros-court_Chatrier-28_mai-Zverev-01_%28cropped%29.jpg",
+      "credit": "François GOGLINS · 裁切与缩放",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "努诺·博尔热斯": {
+      "image": "assets/players/borges.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Borges_BOR22_%2852082935912%29.jpg",
+      "credit": "si.robi · 裁切与缩放",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
     }
   },
   "rivalArchive": {
@@ -4819,6 +5640,13 @@
       "years": "2022–2024",
       "title": "最后两座大满贯与告别",
       "first": "ao-2022"
+    },
+    {
+      "end": 2025,
+      "years": "2025",
+      "title": "退役之后",
+      "first": "rg-tribute-2025",
+      "kind": "milestone"
     }
   ],
   "careerMilestones": [
@@ -4987,6 +5815,27 @@
       ]
     },
     {
+      "id": "wimbledon-withdrawal-2022",
+      "date": "2022-07-07",
+      "title": "退出温网半决赛",
+      "event": "温布尔登",
+      "tags": [
+        "复出"
+      ],
+      "label": "赛前退赛",
+      "story": "赢下与弗里茨的五盘八强战后，纳达尔因腹部伤势宣布退出。他与克耶高斯的半决赛没有开打，因此不会增加一场单打失利。",
+      "sources": [
+        [
+          "温网 · 官方男单赛果与弃权记录",
+          "https://assets.wimbledon.com/archive/draws/pdfs/players/c4bc02f2-3251-4c21-a8af-dbace516cd74_MS.pdf"
+        ]
+      ],
+      "related": [
+        "看前一天的比分",
+        "career/#match/wimbledon-qf-2022"
+      ]
+    },
+    {
       "id": "retirement-2024",
       "date": "2024-10-10",
       "title": "宣布赛季结束后退役",
@@ -5006,6 +5855,898 @@
         "看马拉加最后一战",
         "career/#match/davis-2024"
       ]
+    },
+    {
+      "id": "rg-tribute-2025",
+      "date": "2025-05-25",
+      "title": "法网在菲利普·夏蒂埃球场为纳达尔致敬",
+      "event": "法国公开赛",
+      "tags": [
+        "法网",
+        "红土",
+        "里程碑"
+      ],
+      "label": "退役后",
+      "story": "退役后的纳达尔回到法网。赛事在球场揭幕一块印有他的鞋印与火枪手杯的纪念牌，杯上刻着 14，纪念他的十四次法网男单夺冠。",
+      "sources": [
+        [
+          "法网 · 纪念牌与致敬仪式",
+          "https://www.rolandgarros.com/en-us/article/rafael-nadal-plaque-philippe-chatrier-tribute-legend-one-year-anniversary"
+        ]
+      ],
+      "related": [
+        "读法网十四次夺冠路径",
+        "paris/"
+      ]
     }
-  ]
+  ],
+  "matchPhotos": {
+    "rg-2006": {
+      "id": "paris-2006-final",
+      "date": "2006-06-11",
+      "group": "法网",
+      "title": "法网决赛的接发球",
+      "caption": "2006 年法网决赛，纳达尔准备接费德勒的发球。他最终用四盘拿下个人第二座火枪手杯。",
+      "credit": "Sylvain Weber",
+      "titleId": "2006-pa",
+      "image": "assets/champions/paris-2006-final.jpg",
+      "thumbnail": "assets/thumbnails/paris-2006-final.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_and_Roger_Federer_at_the_2006_French_Open.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "wimbledon-2008": {
+      "id": "wimbledon-2008-final",
+      "date": "2008-07-06",
+      "group": "温网",
+      "title": "费德勒发球争取第三盘",
+      "caption": "2008 年温网决赛第三盘，费德勒迎来发球胜盘局。纳达尔最终以 9 比 7 拿下第五盘，首夺温网冠军。",
+      "credit": "David Underdown",
+      "titleId": "2008-wi",
+      "image": "assets/champions/wimbledon-2008-final.jpg",
+      "thumbnail": "assets/thumbnails/wimbledon-2008-final.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Men's_final_2008%2C_Federer_serves_for_3rd_set.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "us-open-2010": {
+      "id": "us-open-2010-trophy",
+      "date": "2010-09-13",
+      "group": "美网",
+      "title": "美网决赛后的颁奖现场",
+      "caption": "2010 年美网男单决赛后，亚瑟·阿什球场举行颁奖。纳达尔击败德约科维奇，夺得个人首座美网男单冠军。",
+      "credit": "JC",
+      "titleId": "2010-us",
+      "image": "assets/champions/us-open-2010-trophy.jpg",
+      "thumbnail": "assets/thumbnails/us-open-2010-trophy.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:US_Open_final_trophy_presentation_(4989776851).jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "ao-2017": {
+      "image": "assets/page-art/ao-2017-final.webp",
+      "title": "2017 年澳网男单决赛，费德勒对纳达尔",
+      "caption": "罗德·拉沃尔球场内的决赛现场，摄于 2017 年 1 月 29 日。",
+      "source": "https://commons.wikimedia.org/wiki/File:Australian_Open_2017_Final_-_Roger_Federer_vs_Rafa_Nadel_%2832604614845%29.jpg",
+      "credit": "Phil Whitehouse",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  "matchVideos": {
+    "rg-sf-2013": [
+      {
+        "kind": "官方比赛回顾",
+        "publisher": "法网",
+        "url": "https://www.rolandgarros.com/en-us/video/archives-rg-classic-match-nadal-djokovic-semi-final-2013"
+      }
+    ],
+    "us-open-2017": [
+      {
+        "kind": "决赛全场回放",
+        "publisher": "美网",
+        "url": "https://www.usopen.org/en_US/news/articles/2020-04-09/full_match_video_rafael_nadal_vs_kevin_anderson_2017_us_open_mens_singles_final.html"
+      }
+    ],
+    "ao-sf-2009": [
+      {
+        "kind": "半决赛加长集锦",
+        "publisher": "澳网",
+        "youtube": "1tdcwgfNZA0",
+        "url": "https://www.youtube.com/watch?v=1tdcwgfNZA0"
+      }
+    ],
+    "wimbledon-sf-2018": [
+      {
+        "kind": "半决赛官方集锦",
+        "publisher": "温网",
+        "youtube": "SSrHvF9hnV0",
+        "url": "https://www.youtube.com/watch?v=SSrHvF9hnV0"
+      }
+    ],
+    "us-open-2019": [
+      {
+        "kind": "决赛全场回放",
+        "publisher": "美网",
+        "url": "https://www.usopen.org/en_US/news/articles/2020-03-20/full_match_video_nadal_vs_medvedev_2019_us_open_mens_singles_final.html"
+      }
+    ],
+    "rg-2020": [
+      {
+        "kind": "决赛官方集锦",
+        "publisher": "法网",
+        "youtube": "gkIsvlZDG-Y",
+        "url": "https://www.youtube.com/watch?v=gkIsvlZDG-Y"
+      }
+    ],
+    "rg-sf-2021": [
+      {
+        "kind": "官方比赛回顾",
+        "publisher": "法网",
+        "url": "https://www.rolandgarros.com/en-us/video/classic-match-novak-djokovic-rafael-nadal-semi-final-2021"
+      }
+    ],
+    "rg-2024-loss": [
+      {
+        "kind": "首轮官方集锦",
+        "publisher": "法网",
+        "youtube": "LF-6-TfEOu0",
+        "url": "https://www.youtube.com/watch?v=LF-6-TfEOu0"
+      }
+    ],
+    "madrid-2005": [
+      {
+        "kind": "官方集锦",
+        "publisher": "Tennis TV",
+        "youtube": "0CDmyTZa7ec",
+        "url": "https://www.youtube.com/watch?v=0CDmyTZa7ec"
+      },
+      {
+        "kind": "全场回放",
+        "publisher": "Tennis TV",
+        "access": "需订阅",
+        "url": "https://www.tennistv.com/videos/2381522/madrid-2005-final-replay-nadal-ljubicic"
+      }
+    ],
+    "rome-2006": [
+      {
+        "kind": "加长集锦",
+        "publisher": "Tennis TV",
+        "youtube": "NUmnuhCnfG4",
+        "url": "https://www.youtube.com/watch?v=NUmnuhCnfG4"
+      }
+    ],
+    "rg-2006": [
+      {
+        "kind": "官方集锦",
+        "publisher": "法网",
+        "url": "https://www.rolandgarros.com/en-us/video/2006-first-nadal-federer-final-at-roland-garros"
+      }
+    ],
+    "wimbledon-2008": [
+      {
+        "kind": "全场回放",
+        "publisher": "温网",
+        "youtube": "mHsg2M25PzY",
+        "url": "https://www.youtube.com/watch?v=mHsg2M25PzY"
+      },
+      {
+        "kind": "第四盘抢七",
+        "publisher": "温网",
+        "youtube": "YEMBXNmOTOw",
+        "url": "https://www.youtube.com/watch?v=YEMBXNmOTOw"
+      }
+    ],
+    "us-open-2010": [
+      {
+        "kind": "全场回放",
+        "publisher": "美网",
+        "url": "https://www.usopen.org/amp/en_US/news/articles/2020-06-11/full_match_video_rafael_nadal_vs_novak_djokovic_2010_us_open_mens_singles_final.html"
+      }
+    ],
+    "ao-2012": [
+      {
+        "kind": "全场回放",
+        "publisher": "澳网",
+        "youtube": "xNbXf4-BSSA",
+        "url": "https://www.youtube.com/watch?v=xNbXf4-BSSA"
+      },
+      {
+        "kind": "加长集锦",
+        "publisher": "澳网",
+        "youtube": "IwBCCvWRoFQ",
+        "url": "https://www.youtube.com/watch?v=IwBCCvWRoFQ"
+      }
+    ],
+    "ao-2017": [
+      {
+        "kind": "全场回放",
+        "publisher": "澳网",
+        "youtube": "KTCDxjJvs2U",
+        "url": "https://www.youtube.com/watch?v=KTCDxjJvs2U"
+      }
+    ],
+    "rg-2017": [
+      {
+        "kind": "官方集锦",
+        "publisher": "法网",
+        "url": "https://www.rolandgarros.com/en-us/video/nadal-wawrinka-roland-garros-2017-final-highlights"
+      }
+    ],
+    "barcelona-2021": [
+      {
+        "kind": "全场回放",
+        "publisher": "Tennis TV",
+        "access": "需订阅",
+        "url": "https://www.tennistv.com/videos/2339127/barcelona-2021-final-nadal-tsitsipas"
+      }
+    ],
+    "ao-2022": [
+      {
+        "kind": "全场回放",
+        "publisher": "澳网",
+        "youtube": "6I06-ITW88k",
+        "url": "https://www.youtube.com/watch?v=6I06-ITW88k"
+      }
+    ],
+    "rg-qf-2022": [
+      {
+        "kind": "官方集锦",
+        "publisher": "法网",
+        "youtube": "jzBneaWSswY",
+        "url": "https://www.youtube.com/watch?v=jzBneaWSswY"
+      }
+    ],
+    "rg-2022": [
+      {
+        "kind": "官方集锦",
+        "publisher": "法网",
+        "url": "https://www.rolandgarros.com/en-us/video/highlights-nadal-v-ruud-final-rg2022"
+      }
+    ]
+  },
+  "majorHistory": {
+    "seasons": [
+      {
+        "year": 2024,
+        "results": [
+          "-",
+          "1R",
+          "-",
+          "-"
+        ]
+      },
+      {
+        "year": 2023,
+        "results": [
+          "2R",
+          "-",
+          "-",
+          "-"
+        ]
+      },
+      {
+        "year": 2022,
+        "results": [
+          "W",
+          "W",
+          "SF-WO",
+          "4R"
+        ]
+      },
+      {
+        "year": 2021,
+        "results": [
+          "QF",
+          "SF",
+          "-",
+          "-"
+        ]
+      },
+      {
+        "year": 2020,
+        "results": [
+          "QF",
+          "W",
+          "X",
+          "-"
+        ]
+      },
+      {
+        "year": 2019,
+        "results": [
+          "F",
+          "W",
+          "SF",
+          "W-WO"
+        ]
+      },
+      {
+        "year": 2018,
+        "results": [
+          "QF",
+          "W",
+          "SF",
+          "SF"
+        ]
+      },
+      {
+        "year": 2017,
+        "results": [
+          "F",
+          "W",
+          "4R",
+          "W"
+        ]
+      },
+      {
+        "year": 2016,
+        "results": [
+          "1R",
+          "3R-WO",
+          "-",
+          "4R"
+        ]
+      },
+      {
+        "year": 2015,
+        "results": [
+          "QF",
+          "QF",
+          "2R",
+          "3R"
+        ]
+      },
+      {
+        "year": 2014,
+        "results": [
+          "F",
+          "W",
+          "4R",
+          "-"
+        ]
+      },
+      {
+        "year": 2013,
+        "results": [
+          "-",
+          "W",
+          "1R",
+          "W"
+        ]
+      },
+      {
+        "year": 2012,
+        "results": [
+          "F",
+          "W",
+          "2R",
+          "-"
+        ]
+      },
+      {
+        "year": 2011,
+        "results": [
+          "QF",
+          "W",
+          "F",
+          "F"
+        ]
+      },
+      {
+        "year": 2010,
+        "results": [
+          "QF",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "year": 2009,
+        "results": [
+          "W",
+          "4R",
+          "-",
+          "SF"
+        ]
+      },
+      {
+        "year": 2008,
+        "results": [
+          "SF",
+          "W",
+          "W",
+          "SF"
+        ]
+      },
+      {
+        "year": 2007,
+        "results": [
+          "QF",
+          "W",
+          "F",
+          "4R"
+        ]
+      },
+      {
+        "year": 2006,
+        "results": [
+          "-",
+          "W",
+          "F",
+          "QF"
+        ]
+      },
+      {
+        "year": 2005,
+        "results": [
+          "4R",
+          "W",
+          "2R",
+          "3R"
+        ]
+      },
+      {
+        "year": 2004,
+        "results": [
+          "3R",
+          "-",
+          "-",
+          "2R"
+        ]
+      },
+      {
+        "year": 2003,
+        "results": [
+          "-",
+          "-",
+          "3R",
+          "2R"
+        ]
+      }
+    ],
+    "tournaments": [
+      {
+        "code": "ao",
+        "name": "澳网",
+        "wins": 77,
+        "losses": 16,
+        "source": "https://ausopen.com/articles/news/retiring-rafas-slice-ao-history-stands-tall"
+      },
+      {
+        "code": "pa",
+        "name": "法网",
+        "wins": 112,
+        "losses": 4,
+        "source": "https://www.rolandgarros.com/en-us/article/rafael-nadal-numbers-figures-14-roland-garros-records-clay-victories"
+      },
+      {
+        "code": "wi",
+        "name": "温网",
+        "wins": 58,
+        "losses": 12,
+        "source": "https://assets.wimbledon.com/archive/draws/pdfs/players/c4bc02f2-3251-4c21-a8af-dbace516cd74_MS.pdf"
+      },
+      {
+        "code": "us",
+        "name": "美网",
+        "wins": 67,
+        "losses": 12,
+        "source": "https://www.usopen.org/en_US/news/articles/2024-10-10/best_photos_of_rafael_nadal_through_the_years_at_the_us_open.html"
+      }
+    ],
+    "source": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-full.pdf"
+  },
+  "majorPaths": {
+    "2009-ao": {
+      "source": [
+        "澳网官方签表",
+        "https://ausopen.com/sites/default/files/2017-11/2009_DrawReport_MS.pdf"
+      ],
+      "matches": [
+        {
+          "name": "克里斯托夫·罗库斯",
+          "nameEn": "Christophe Rochus",
+          "score": "6–0 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "罗科·卡拉努西奇",
+          "nameEn": "Roko Karanusic",
+          "score": "6–2 6–3 6–2",
+          "walkover": false
+        },
+        {
+          "name": "托米·哈斯",
+          "nameEn": "Tommy Haas",
+          "score": "6–4 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "费尔南多·冈萨雷斯",
+          "nameEn": "Fernando Gonzalez",
+          "score": "6–3 6–2 6–4",
+          "walkover": false
+        },
+        {
+          "name": "吉勒·西蒙",
+          "nameEn": "Gilles Simon",
+          "score": "6–2 7–5 7–5",
+          "walkover": false
+        },
+        {
+          "name": "费尔南多·沃达斯科",
+          "nameEn": "Fernando Verdasco",
+          "score": "6–7(4) 6–4 7–6(2) 6–7(1) 6–4",
+          "recap": "ao-sf-2009",
+          "walkover": false
+        },
+        {
+          "name": "罗杰·费德勒",
+          "nameEn": "Roger Federer",
+          "score": "7–5 3–6 7–6(3) 3–6 6–2",
+          "recap": "ao-2009",
+          "walkover": false
+        }
+      ]
+    },
+    "2022-ao": {
+      "source": [
+        "澳网官方签表",
+        "https://ausopen.com/sites/default/files/2026-11/draw_ms_2022-01-31_0114.pdf"
+      ],
+      "matches": [
+        {
+          "name": "马科斯·吉隆",
+          "nameEn": "Marcos Giron",
+          "score": "6–1 6–4 6–2",
+          "walkover": false
+        },
+        {
+          "name": "扬尼克·汉夫曼",
+          "nameEn": "Yannick Hanfmann",
+          "score": "6–2 6–3 6–4",
+          "walkover": false
+        },
+        {
+          "name": "卡伦·卡恰诺夫",
+          "nameEn": "Karen Khachanov",
+          "score": "6–3 6–2 3–6 6–1",
+          "walkover": false
+        },
+        {
+          "name": "阿德里安·曼纳里诺",
+          "nameEn": "Adrian Mannarino",
+          "score": "7–6(14) 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "丹尼斯·沙波瓦洛夫",
+          "nameEn": "Denis Shapovalov",
+          "score": "6–3 6–4 4–6 3–6 6–3",
+          "walkover": false
+        },
+        {
+          "name": "马泰奥·贝雷蒂尼",
+          "nameEn": "Matteo Berrettini",
+          "score": "6–3 6–2 3–6 6–3",
+          "walkover": false
+        },
+        {
+          "name": "丹尼尔·梅德韦杰夫",
+          "nameEn": "Daniil Medvedev",
+          "score": "2–6 6–7(5) 6–4 6–4 7–5",
+          "recap": "ao-2022",
+          "walkover": false
+        }
+      ]
+    },
+    "2008-wi": {
+      "source": [
+        "温网官方签表",
+        "https://assets.wimbledon.com/archive/draws/pdfs/draws/2008_MS_A4.pdf"
+      ],
+      "matches": [
+        {
+          "name": "安德烈亚斯·贝克",
+          "nameEn": "Andreas Beck",
+          "score": "6–4 6–4 7–6(0)",
+          "walkover": false
+        },
+        {
+          "name": "厄内斯茨·古尔比斯",
+          "nameEn": "Ernests Gulbis",
+          "score": "5–7 6–2 7–6(2) 6–3",
+          "walkover": false
+        },
+        {
+          "name": "尼古拉斯·基弗",
+          "nameEn": "Nicolas Kiefer",
+          "score": "7–6(3) 6–2 6–3",
+          "walkover": false
+        },
+        {
+          "name": "米哈伊尔·尤日尼",
+          "nameEn": "Mikhail Youzhny",
+          "score": "6–3 6–3 6–1",
+          "walkover": false
+        },
+        {
+          "name": "安迪·穆雷",
+          "nameEn": "Andy Murray",
+          "score": "6–3 6–2 6–4",
+          "walkover": false
+        },
+        {
+          "name": "赖纳·舒特勒",
+          "nameEn": "Rainer Schuettler",
+          "score": "6–1 7–6(3) 6–4",
+          "walkover": false
+        },
+        {
+          "name": "罗杰·费德勒",
+          "nameEn": "Roger Federer",
+          "score": "6–4 6–4 6–7(5) 6–7(8) 9–7",
+          "recap": "wimbledon-2008",
+          "walkover": false
+        }
+      ]
+    },
+    "2010-wi": {
+      "source": [
+        "温网官方签表",
+        "https://assets.wimbledon.com/archive/draws/pdfs/draws/2010_MS_A4.pdf"
+      ],
+      "matches": [
+        {
+          "name": "锦织圭",
+          "nameEn": "Kei Nishikori",
+          "score": "6–2 6–4 6–4",
+          "walkover": false
+        },
+        {
+          "name": "罗宾·哈塞",
+          "nameEn": "Robin Haase",
+          "score": "5–7 6–2 3–6 6–0 6–3",
+          "walkover": false
+        },
+        {
+          "name": "菲利普·佩茨施纳尔",
+          "nameEn": "Philipp Petzschner",
+          "score": "6–4 4–6 6–7(5) 6–2 6–3",
+          "walkover": false
+        },
+        {
+          "name": "保罗-亨利·马蒂厄",
+          "nameEn": "Paul Henri Mathieu",
+          "score": "6–4 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "罗宾·索德林",
+          "nameEn": "Robin Soderling",
+          "score": "3–6 6–3 7–6(4) 6–1",
+          "walkover": false
+        },
+        {
+          "name": "安迪·穆雷",
+          "nameEn": "Andy Murray",
+          "score": "6–4 7–6(6) 6–4",
+          "walkover": false
+        },
+        {
+          "name": "托马什·伯蒂奇",
+          "nameEn": "Tomas Berdych",
+          "score": "6–3 7–5 6–4",
+          "recap": "wimbledon-2010",
+          "walkover": false
+        }
+      ]
+    },
+    "2010-us": {
+      "source": [
+        "国际网联 · 美网签表",
+        "https://www.itftennis.com/en/tournament/us-open/usa/2010/m-sl-usa-01a-2010/draws-and-results/"
+      ],
+      "matches": [
+        {
+          "name": "泰穆拉兹·加巴什维利",
+          "nameEn": "Teymuraz Gabashvili",
+          "score": "7–6(4) 7–6(4) 6–3",
+          "walkover": false
+        },
+        {
+          "name": "丹尼斯·伊斯托明",
+          "nameEn": "Denis Istomin",
+          "score": "6–2 7–6(5) 7–5",
+          "walkover": false
+        },
+        {
+          "name": "吉勒·西蒙",
+          "nameEn": "Gilles Simon",
+          "score": "6–4 6–4 6–2",
+          "walkover": false
+        },
+        {
+          "name": "费利西亚诺·洛佩斯",
+          "nameEn": "Feliciano Lopez",
+          "score": "6–3 6–4 6–4",
+          "walkover": false
+        },
+        {
+          "name": "费尔南多·沃达斯科",
+          "nameEn": "Fernando Verdasco",
+          "score": "7–5 6–3 6–4",
+          "walkover": false
+        },
+        {
+          "name": "米哈伊尔·尤日尼",
+          "nameEn": "Mikhail Youzhny",
+          "score": "6–2 6–3 6–4",
+          "walkover": false
+        },
+        {
+          "name": "诺瓦克·德约科维奇",
+          "nameEn": "Novak Djokovic",
+          "score": "6–4 5–7 6–4 6–2",
+          "recap": "us-open-2010",
+          "walkover": false
+        }
+      ]
+    },
+    "2013-us": {
+      "source": [
+        "国际网联 · 美网签表",
+        "https://www.itftennis.com/en/tournament/us-open/usa/2013/m-sl-usa-01a-2013/draws-and-results/"
+      ],
+      "matches": [
+        {
+          "name": "瑞恩·哈里森",
+          "nameEn": "Ryan Harrison",
+          "score": "6–4 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "罗热里奥·杜特拉·席尔瓦",
+          "nameEn": "Rogerio Dutra Silva",
+          "score": "6–2 6–1 6–0",
+          "walkover": false
+        },
+        {
+          "name": "伊万·多迪格",
+          "nameEn": "Ivan Dodig",
+          "score": "6–4 6–3 6–3",
+          "walkover": false
+        },
+        {
+          "name": "菲利普·科尔施赖伯",
+          "nameEn": "Philipp Kohlschreiber",
+          "score": "6–7(4) 6–4 6–3 6–1",
+          "walkover": false
+        },
+        {
+          "name": "托米·罗布雷多",
+          "nameEn": "Tommy Robredo",
+          "score": "6–0 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "理查德·加斯奎特",
+          "nameEn": "Richard Gasquet",
+          "score": "6–4 7–6(1) 6–2",
+          "walkover": false
+        },
+        {
+          "name": "诺瓦克·德约科维奇",
+          "nameEn": "Novak Djokovic",
+          "score": "6–2 3–6 6–4 6–1",
+          "recap": "us-open-2013",
+          "walkover": false
+        }
+      ]
+    },
+    "2017-us": {
+      "source": [
+        "国际网联 · 美网签表",
+        "https://www.itftennis.com/en/tournament/us-open/usa/2017/m-sl-usa-01a-2017/draws-and-results/"
+      ],
+      "matches": [
+        {
+          "name": "杜尚·拉约维奇",
+          "nameEn": "Dusan Lajovic",
+          "score": "7–6(6) 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "丹尼尔太郎",
+          "nameEn": "Taro Daniel",
+          "score": "4–6 6–3 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "莱昂纳多·梅耶尔",
+          "nameEn": "Leonardo Mayer",
+          "score": "6–7(3) 6–3 6–1 6–4",
+          "walkover": false
+        },
+        {
+          "name": "亚历山德尔·多尔戈波洛夫",
+          "nameEn": "Alexandr Dolgopolov",
+          "score": "6–2 6–4 6–1",
+          "walkover": false
+        },
+        {
+          "name": "安德烈·卢布廖夫",
+          "nameEn": "Andrey Rublev",
+          "score": "6–1 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "胡安·马丁·德尔波特罗",
+          "nameEn": "Juan Martin Del Potro",
+          "score": "4–6 6–0 6–3 6–2",
+          "walkover": false
+        },
+        {
+          "name": "凯文·安德森",
+          "nameEn": "Kevin Anderson",
+          "score": "6–3 6–3 6–4",
+          "recap": "us-open-2017",
+          "walkover": false
+        }
+      ]
+    },
+    "2019-us": {
+      "source": [
+        "国际网联 · 美网签表",
+        "https://www.itftennis.com/en/tournament/us-open/usa/2019/m-sl-usa-01a-2019/draws-and-results/"
+      ],
+      "matches": [
+        {
+          "name": "约翰·米尔曼",
+          "nameEn": "John Millman",
+          "score": "6–3 6–2 6–2",
+          "walkover": false
+        },
+        {
+          "name": "塔纳西·科基纳基斯",
+          "nameEn": "Thanasi Kokkinakis",
+          "score": "",
+          "walkover": true
+        },
+        {
+          "name": "郑泫",
+          "nameEn": "Hyeon Chung",
+          "score": "6–3 6–4 6–2",
+          "walkover": false
+        },
+        {
+          "name": "马林·西里奇",
+          "nameEn": "Marin Cilic",
+          "score": "6–3 3–6 6–1 6–2",
+          "walkover": false
+        },
+        {
+          "name": "迭戈·施瓦茨曼",
+          "nameEn": "Diego Schwartzman",
+          "score": "6–4 7–5 6–2",
+          "walkover": false
+        },
+        {
+          "name": "马泰奥·贝雷蒂尼",
+          "nameEn": "Matteo Berrettini",
+          "score": "7–6(6) 6–4 6–1",
+          "walkover": false
+        },
+        {
+          "name": "丹尼尔·梅德韦杰夫",
+          "nameEn": "Daniil Medvedev",
+          "score": "7–5 6–3 5–7 4–6 6–4",
+          "recap": "us-open-2019",
+          "walkover": false
+        }
+      ]
+    }
+  }
 }

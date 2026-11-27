@@ -3,21 +3,23 @@
   if (!footer) return;
 
   const siteRoot = new URL('../../', document.currentScript.src);
+  const notes = footer.querySelector('[data-topic-footer-notes]');
   footer.innerHTML = `<div class="topic-footer-inner">
     <div class="topic-footer-actions">
       <div class="topic-footer-links">
         <nav aria-label="项目与许可">
           <a href="https://github.com/dexter-cuijian/omnibus">源代码</a>
-          <a href="https://github.com/dexter-cuijian/omnibus/blob/main/THIRD_PARTY_NOTICES.md">素材与许可</a>
+          <a href="https://github.com/dexter-cuijian/omnibus/blob/main/THIRD_PARTY_NOTICES.md" aria-label="素材与许可"><span class="footer-label">素材与许可</span><span class="footer-label-short" aria-hidden="true">素材</span></a>
         </nav>
         <div class="topic-footer-discovery" hidden>
           <button type="button" id="topic-footer-label" aria-expanded="false" aria-controls="topic-footer-related">其他专题 <span aria-hidden="true"></span></button>
           <nav id="topic-footer-related" aria-labelledby="topic-footer-label" inert></nav>
         </div>
       </div>
-      <button type="button" data-back-top>回到顶部 <span aria-hidden="true">↑</span></button>
+      <button type="button" data-back-top aria-label="回到顶部"><span class="footer-label">回到顶部</span> <span aria-hidden="true">↑</span></button>
     </div>
   </div>`;
+  if (notes) footer.querySelector('.topic-footer-links').append(notes);
 
   const discovery = footer.querySelector('.topic-footer-discovery');
   const trigger = discovery.querySelector('button');

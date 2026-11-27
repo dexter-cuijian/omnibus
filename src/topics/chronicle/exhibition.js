@@ -60,6 +60,7 @@ function guideDetail(entry) {
   <div class="sheet-sections">${sections}
     ${linked.length ? `<section><h3>${entry.event ? '相关君王' : '相关大事'}</h3><div class="sheet-links">${linked.map(item=>`<a href="${guideLink(item)}">${item.cn} ↗</a>`).join('')}</div></section>` : ''}
     ${linkedFigures.length ? `<section><h3>同一事件的人物</h3><div class="sheet-links">${linkedFigures.map(person => `<a href="${relationHref(person.id)}">${person.cn} ↗</a>`).join('')}</div></section>` : ''}
+    ${entry.id === 'troyes' ? '<div class="sheet-links"><a href="france/timeline/#troyes">法国 · 《特鲁瓦条约》与王位继承 ↗</a></div>' : ''}
     ${entry.event ? '' : portraitRecord(entry)}
     <section class="sheet-references"><h3>参考文献</h3><ol>${references.map(([name,url],index)=>`<li id="sheet-reference-${index+1}" tabindex="-1">${sourceNote(name,url)}</li>`).join('')}</ol></section>
   </div>
@@ -69,6 +70,21 @@ function guideDetail(entry) {
     <div class="bust-controls" hidden><button type="button" data-turn="-1" aria-label="向左旋转半身像">←</button><span>拖动旋转</span><button type="button" data-turn="1" aria-label="向右旋转半身像">→</button></div>
     <figcaption>参考后世画像的艺术诠释，五官与服饰含推测。${sourceNote('莱斯特大学面貌复原研究','https://le.ac.uk/richard-iii/identification/what-we-know-now/face-of-a-king')}</figcaption>
   </figure></details>` : ''}`;
+}
+
+function chronicleOverview() {
+  const modules = [
+    ['#/map','历史地图','在地图上查看重大事件与历史疆域。'],
+    ['#/relations','人物关系','追踪王位继承、家族和各时期人物。'],
+    ['#/compare','同名君王','对照各代亨利、爱德华等君王。'],
+    ['#/map/wars-of-the-roses','玫瑰战争','跟着事件节点读王位争夺和王朝更替。'],
+    ['#/gallery','肖像索引','按王朝浏览君王肖像与来源。'],
+    ['#/walk','3D 展厅','沿展墙走近君王肖像。']
+  ];
+  return `<div class="shell topic-overview chronicle-overview">
+    ${topicOverviewHero('chronicle','公元 43 年至今，从古罗马统治读到现代君主制。沿着王朝更替、君王家谱和重大事件，追踪英国历史。','#/exhibit','沿时间线阅读')}
+    ${topicOverviewModules(modules)}
+  </div>`;
 }
 
 function exhibition() {

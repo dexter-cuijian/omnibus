@@ -92,7 +92,7 @@ window.nadalData.paris.paths = {
       {"name": "法比奥·弗格尼尼", "nameEn": "Fabio Fognini", "score": "7–6(5) 6–4 6–4"},
       {"name": "锦织圭", "nameEn": "Kei Nishikori", "score": "6–4 6–1 6–3"},
       {"name": "斯坦·瓦林卡", "nameEn": "Stan Wawrinka", "score": "6–2 6–3 6–1"},
-      {"name": "诺瓦克·德约科维奇", "nameEn": "Novak Djokovic", "score": "6–4 3–6 6–1 6–7(3) 9–7"},
+      {"name": "诺瓦克·德约科维奇", "nameEn": "Novak Djokovic", "score": "6–4 3–6 6–1 6–7(3) 9–7", "recap": "rg-sf-2013"},
       {"name": "大卫·费雷尔", "nameEn": "David Ferrer", "score": "6–3 6–2 6–3"}
     ]
   },

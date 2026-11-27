@@ -234,5 +234,96 @@ window.portraitCredits={
     "file": "Bayeux_Tapestry_scene1_EDWARD_REX_(King_Edward_the_Confessor).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene1_EDWARD_REX_%28King_Edward_the_Confessor%29.jpg",
     "license": "公有领域（见原图页面）"
+  },
+  "aethelberht": {
+    "file": "Ethelbert,_King_of_Kent_from_All_Souls_College_Chapel_detail.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ethelbert%2C_King_of_Kent_from_All_Souls_College_Chapel_detail.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘 · 彩绘玻璃"
+  },
+  "alfred": {
+    "file": "Alfred_the_Great_in_the_Genealogical_Chronicle_of_English_kings.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Alfred_the_Great_in_the_Genealogical_Chronicle_of_English_kings.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘 · 手稿插图"
+  },
+  "edward-elder": {
+    "file": "Edward_the_Elder_-_MS_Royal_14_B_V.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Edward_the_Elder_-_MS_Royal_14_B_V.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘 · 手稿插图"
+  },
+  "edgar": {
+    "file": "Edgar_-_MS_Royal_14_B_VI.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Edgar_-_MS_Royal_14_B_VI.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘 · 手稿插图"
+  },
+  "aethelred-ii": {
+    "file": "Æthelred_the_Unready_-_MS_Royal_14_B_V.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:%C3%86thelred_the_Unready_-_MS_Royal_14_B_V.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘 · 手稿插图"
+  },
+  "edmund-ironside": {
+    "file": "Edmund_Ironside_-_MS_Royal_14_B_V.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Edmund_Ironside_-_MS_Royal_14_B_V.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘 · 手稿插图"
+  },
+  "cnut": {
+    "file": "Canute_and_Ælfgifu.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Canute_and_%C3%86lfgifu.png",
+    "license": "公有领域（见原图页面）",
+    "type": "同时代手稿插图"
+  },
+  "eleanor-aquitaine": {
+    "file": "Enameled_stone_effigy_of_Eleanor_of_Aquitane_from_her_tomb_in_the_Abbey_of_Fontevrand,_France_LCCN98508792.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Enameled_stone_effigy_of_Eleanor_of_Aquitane_from_her_tomb_in_the_Abbey_of_Fontevrand%2C_France_LCCN98508792.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "墓葬雕像"
+  },
+  "catherine-valois": {
+    "file": "Undressed_funernal_effigy_of_Catherine_de_Valois,_Queen_of_England.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Undressed_funernal_effigy_of_Catherine_de_Valois%2C_Queen_of_England.jpg",
+    "license": "公有领域标记 · Ann Longmore-Etheridge",
+    "type": "葬礼雕像"
+  },
+  "elizabeth-york": {
+    "file": "Elizabeth_of_York_from_Kings_and_Queens_of_England.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_of_York_from_Kings_and_Queens_of_England.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘"
+  },
+  "jane-seymour": {
+    "file": "Hans_Holbein_the_Younger_-_Jane_Seymour,_Queen_of_England_-_Google_Art_Project.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_Jane_Seymour%2C_Queen_of_England_-_Google_Art_Project.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "同时代肖像"
+  },
+  "catherine-aragon": {
+    "file": "Catherine_of_Aragon.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Catherine_of_Aragon.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "历史肖像"
+  },
+  "anne-boleyn": {
+    "file": "Anne_boleyn_large.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Anne_boleyn_large.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "后世描绘"
+  },
+  "prince-albert": {
+    "file": "Prince_Albert_-_Franz_Xaver_Winterhalter_1842.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Prince_Albert_-_Franz_Xaver_Winterhalter_1842.jpg",
+    "license": "公有领域（见原图页面）",
+    "type": "同时代肖像"
+  },
+  "prince-philip": {
+    "file": "Prince_Philip_by_Allan_Warren_1992.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Prince_Philip_by_Allan_Warren_1992.jpg",
+    "license": "Allan Warren · CC BY-SA 3.0",
+    "type": "档案照片",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
 };

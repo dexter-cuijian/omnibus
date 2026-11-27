@@ -62,6 +62,7 @@ const monarchs = [...earlyMonarchs, ...laterMonarchs];
 const events = [
 ['conquest','诺曼征服','1066',0,1066.1,'诺曼底公爵威廉在黑斯廷斯战役获胜，同年加冕为英格兰国王。',['william-i','harold-ii'],'https://www.royal.uk/normans'],
 ['magna-carta','大宪章','1215',1,1215,'约翰在贵族压力下同意《大宪章》，王权受到约束。',['john'],'https://www.parliament.uk/magnacarta/'],
+['troyes','《特鲁瓦条约》','1420',2,1420,'亨利五世与法国国王查理六世达成条约，约定亨利五世继承法国王位。亨利先于查理六世去世，幼子亨利六世随后被英方拥立为两国国王，法国王太子仍主张继承。',['henry-v','henry-vi'],'https://catalogue.bnf.fr/ark:/12148/cb12438217z'],
 ['roses','玫瑰战争','1455–1485',2,1455,'兰开斯特与约克两支争夺英格兰王位，期间多次易主。',['henry-vi','edward-iv','richard-iii'],'https://www.royal.uk/english-monarchs-ad-400-1603'],
 ['henry-vi-return','亨利六世复位','1470–1471',3,1470,'爱德华四世一度失去王位。亨利六世短暂复位，爱德华四世于次年复位。',['henry-vi','edward-iv'],'https://www.royal.uk/kings-and-queens-1066'],
 ['bosworth','博斯沃思战役','1485',3,1485,'理查三世在博斯沃思战死。亨利·都铎获胜，随后即位为亨利七世。',['richard-iii','henry-vii'],'https://www.royal.uk/henry-vii'],
@@ -69,7 +70,12 @@ const events = [
 ['crowns','英格兰与苏格兰共主','1603',5,1603.1,'詹姆斯六世继承英格兰王位，称詹姆斯一世。两个王国各自保留议会。',['james-i'],'https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/union-of-the-crowns/'],
 ['republic','共和时期','1649–1660',5,1649,'英格兰无君主。奥利弗·克伦威尔于 1653–1658 年任护国公。',['charles-i','charles-ii'],'https://www.royal.uk/stuarts'],
 ['revolution','光荣革命','1688',5,1688,'詹姆斯二世失去王位。威廉三世与玛丽二世于 1689 年共同登基。',['james-ii','william-iii','mary-ii'],'https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/keydates/keydates1689-1714/'],
+['act-settlement','《王位继承法》','1701',5,1701,'威廉三世在位时，议会把安妮之后的王位继承安排给汉诺威的索菲娅及其新教后裔。索菲娅先于安妮去世，她的儿子乔治于 1714 年即位。',['william-iii','anne','george-i'],'https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/actofsettlement/'],
 ['union-1707','大不列颠王国成立','1707',5,1707,'英格兰与苏格兰合并为大不列颠王国。',['anne'],'https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/key-dates/'],
 ['union-1801','联合王国成立','1801',6,1801,'大不列颠与爱尔兰联合，组成大不列颠及爱尔兰联合王国。',['george-iii'],'https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/keydates/'],
-['windsor','王室更名为温莎','1917',8,1917,'乔治五世在位期间，王室名称改为温莎。',['george-v'],'https://www.royal.uk/house-windsor']
+['parliament-act-1911','《1911 年议会法》','1911',7,1911,'上议院对拨款与税收类法案的拖延期缩至一个月。对多数其他下议院公共法案，上议院的绝对否决权改为延缓权。',['george-v'],'https://www.legislation.gov.uk/ukpga/Geo5/1-2/13/enacted'],
+['windsor','王室更名为温莎','1917',8,1917,'乔治五世在位期间，王室名称改为温莎。',['george-v'],'https://www.royal.uk/house-windsor'],
+['representation-1918','《1918 年人民代表法》','1918',8,1918,'法案扩大了男性选举权，并首次让符合条件的 30 岁及以上女性参加英国议会选举。女性仍需满足有关财产或其他资格。',['george-v'],'https://www.parliament.uk/about/living-heritage/transformingsociety/parliament-and-the-first-world-war/legislation-and-acts-of-war1/acts-of-war---representation-of-the-people-act-1918--/'],
+['equal-franchise-1928','《1928 年平等选举权法》','1928',8,1928,'这部法案规定女性自 21 岁起按与男性相同的条件参加议会选举。它接续了 1918 年首次开放部分女性选举权的改革。',['george-v'],'https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/unesco/equal-franchise-act-1928/index/'],
+['parliament-act-1949','《1949 年议会法》','1949',8,1949,'对适用议会法的多数公共法案，上议院可延缓的时间从约两年缩短为约一年。1911 年法案规定的财政法案程序仍然适用。',['george-vi'],'https://www.parliament.uk/about/how/laws/parliamentacts/']
 ].map(([id,cn,reign,house,year,note,people,source])=>({id,cn,reign,house:house + earlyChapters.length,year,note,people,source,event:true}));

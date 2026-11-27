@@ -12,6 +12,61 @@
   :root { --topic-gutter: 16px; }
 }
 
+.mast {
+  position: sticky;
+  z-index: 3;
+  top: 0;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-inline: max(var(--topic-gutter), calc((100% - var(--topic-max-width)) / 2));
+}
+
+.mast nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(9px, 2.4vw, 32px);
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.mast .topic-home-link { gap: 10px; }
+.mast .topic-home-link img { display: block; width: 35px; height: 35px; object-fit: contain; }
+
+@media (741px <= width <= 1050px) {
+  .mast nav { gap: clamp(9px, 1.2vw, 16px); }
+}
+
+@media (max-width: 740px) {
+  .topic-header.mast {
+    height: auto;
+    min-height: 58px;
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    gap: 0 10px;
+    padding-block: 6px;
+  }
+  .topic-header.mast nav {
+    grid-area: 2 / 1 / 3 / -1;
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 0 8px;
+    min-width: 0;
+  }
+  .topic-header.mast nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 4px 6px;
+    white-space: normal;
+    font-size: 13px;
+  }
+  .mast .topic-home-link { min-height: 44px; }
+  .mast .topic-home-link img { width: 29px; height: 29px; }
+}
+
 .topic-header .topic-home-link {
   display: inline-flex;
   justify-self: start;
@@ -40,9 +95,24 @@
 }
 .topic-menu-toggle[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
 
+body:has(> .topic-footer):not([data-page="landing"]) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+body:has(> .topic-footer) > .topic-header { flex: none; }
+
 .topic-footer {
-  border-top: 1px solid var(--line);
-  color: var(--muted);
+  --footer-surface: #202322;
+  --footer-line: #454b46;
+  --footer-accent: #edd0a2;
+  flex: none;
+  margin-block-start: auto;
+  background: var(--footer-surface);
+  border-top: 1px solid var(--footer-line);
+  color: #ddd7ca;
 }
 
 .topic-footer-inner {
@@ -55,28 +125,36 @@
 
 .topic-footer-actions {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0 16px;
+  gap: 8px;
 }
 
 .topic-footer-links,
 .topic-footer nav {
   display: flex;
-  flex-wrap: wrap;
   gap: 0 clamp(8px, 2vw, 16px);
 }
 
 .topic-footer-links {
   position: relative;
   align-items: center;
+  white-space: nowrap;
+}
+
+.topic-footer .footer-label-short { display: none; }
+
+@media (max-width: 560px) {
+  .topic-footer-inner { font-size: 12px; }
+  .topic-footer [data-back-top] .footer-label { display: none; }
+  .topic-footer [data-back-top] { justify-content: center; min-width: 32px; }
 }
 
 @media (max-width: 380px) {
-  html[lang=en] .topic-footer-inner { font-size: 12px; }
-  html[lang=en] .topic-footer-links,
-  html[lang=en] .topic-footer-links > nav { column-gap: 6px; }
+  .topic-footer-links,
+  .topic-footer-links > nav { column-gap: 7px; }
+  .topic-footer nav .footer-label { display: none; }
+  .topic-footer nav .footer-label-short { display: inline; }
 }
 
 .topic-footer-discovery button span {
@@ -103,10 +181,12 @@
   overflow: auto;
   overscroll-behavior: contain;
   padding: 2px 12px;
-  border: 1px solid var(--line);
+  flex-wrap: wrap;
+  white-space: normal;
+  border: 1px solid var(--footer-line);
   border-radius: 8px;
-  background: var(--panel, var(--ink));
-  color: var(--gold, var(--bright));
+  background: var(--footer-surface);
+  color: var(--footer-accent);
   visibility: hidden;
   opacity: 0;
   transform: translateY(8px);
@@ -128,23 +208,26 @@
   align-items: center;
   gap: 6px;
   min-height: 44px;
+  color: inherit;
+  text-decoration: none;
 }
 
 .topic-footer button {
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--gold, var(--bright));
+  color: var(--footer-accent);
   font: inherit;
   white-space: nowrap;
   cursor: pointer;
 }
 
 .topic-footer :is(a, button):hover {
-  color: var(--gold, var(--bright));
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  color: var(--footer-accent);
+  text-decoration: none;
 }
+
+.topic-footer :focus-visible { outline-color: var(--footer-accent); }
 
 .topic-header-actions {
   display: none;

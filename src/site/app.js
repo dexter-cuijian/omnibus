@@ -1,6 +1,7 @@
 const main = document.querySelector('main');
 const royalHeader = document.querySelector('.royal-top');
 const royalSections = [...royalHeader.querySelectorAll('.royal-sections a')];
+const macondoNav = [...document.querySelectorAll('.macondo-top nav a')];
 
 function measureRoyalHeader() {
   if (royalHeader.offsetHeight) main.style.setProperty('--royal-header-height',royalHeader.offsetHeight + 'px');
@@ -38,10 +39,39 @@ function sourceNote(label, url, licenseUrl) {
   return `<details class="source-note"><summary>${label}</summary><p>${url}</p>${licenseUrl ? `<p>许可 · ${licenseUrl}</p>` : ''}</details>`;
 }
 
+function topicOverviewHero(id, description, route, action) {
+  const topic = omnibusTopics.find(entry => entry.id === id);
+  const [credit, source, license] = topic.credit;
+  return `<section class="topic-overview-hero" aria-labelledby="topic-overview-title">
+    <div class="topic-overview-copy">
+      <h1 id="topic-overview-title">${topic.title}</h1>
+      ${topic.original ? `<p class="topic-overview-original" lang="${topic.originalLanguage}">${topic.original}</p>` : ''}
+      <p>${description}</p>
+      <a href="${route}" class="topic-overview-entry">${action} <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="topic-overview-photo">
+      <picture>
+        <source media="(max-width: 700px)" srcset="${topic.mobileImage}">
+        <img src="${topic.image}" alt="${topic.alt}" fetchpriority="high">
+      </picture>
+      <figcaption><a href="${source}">${credit}</a> ${license ? `· <a href="${license}">许可</a>` : ''}</figcaption>
+    </figure>
+  </section>`;
+}
+
+function topicOverviewModules(modules) {
+  return `<section aria-labelledby="topic-overview-modules">
+    <h2 id="topic-overview-modules">专题导览</h2>
+    <div class="topic-module-grid">
+      ${modules.map(([route,title,summary]) => `<a href="${route}"><h3>${title}</h3><p>${summary}</p><span aria-hidden="true">↗</span></a>`).join('')}
+    </div>
+  </section>`;
+}
+
 function source(person) {
   const credit = credits[person.id];
   if (!credit) return '';
-  return sourceNote(`${historicalTypes[person.id] || '历史图像'} · ${credit.license}`,credit.url,credit.licenseUrl);
+  return sourceNote(`${credit.type || historicalTypes[person.id] || '历史图像'} · ${credit.license}`,credit.url,credit.licenseUrl);
 }
 
 function portrait(person, eager = false) {
@@ -247,11 +277,14 @@ function readRoute() {
     case undefined:
     case '':
       return {view:'landing'};
+    case 'chronicle':
+      return {view:'chronicle-overview'};
     case 'macondo':
+      if (id === 'overview') return {view:'macondo', section:'overview'};
       if (id === 'person') return {view:'macondo-profile', id:part};
       if (id === 'section') return {view:'macondo', section:part};
-      if (id === 'event') return {view:'macondo', event:part};
-      return {view:'macondo', id};
+      if (id === 'event') return {view:'macondo', section:'events', event:part};
+      return {view:'macondo', section:'tree', id};
     case 'relations':
       return {view:'relations', id, figure:part};
     case 'map':
@@ -317,7 +350,8 @@ function showSheet(entry) {
 
 function render() {
   const route = readRoute();
-  const key = ['exhibit','relations','macondo'].includes(route.view) ? route.view : route.view + '/' + (route.id || '') + (route.id==='pair' ? `/${route.left || ''}/${route.right || ''}` : route.figure ? '/' + route.figure : '');
+  const key = route.view === 'macondo' ? 'macondo/' + route.section :
+    ['exhibit','relations'].includes(route.view) ? route.view : route.view + '/' + (route.id || '') + (route.id==='pair' ? `/${route.left || ''}/${route.right || ''}` : route.figure ? '/' + route.figure : '');
   let restore;
   if (sheet.open && !route.detail) {
     if (openedFromGuide?.url === location.href) restore = openedFromGuide;
@@ -343,6 +377,8 @@ function render() {
       cleanupPage = () => controller.abort();
       main.innerHTML = landing();
       mountLanding(main.firstElementChild,controller.signal);
+    } else if (route.view === 'chronicle-overview') {
+      main.innerHTML = chronicleOverview();
     } else if (route.view === 'map-story') {
       const controller = new AbortController();
       cleanupPage = () => controller.abort();
@@ -360,8 +396,8 @@ function render() {
     } else if (route.view === 'macondo') {
       const controller = new AbortController();
       cleanupPage = () => controller.abort();
-      const tree = macondoTreeData();
-      main.innerHTML = macondoPage(tree);
+      const tree = route.section === 'tree' ? macondoTreeData() : undefined;
+      main.innerHTML = macondoPage(route.section,tree);
       mountedMacondo = mountMacondo(main.firstElementChild, tree, controller.signal);
     } else if (route.view === 'macondo-profile') {
       const person = macondoPeople.get(route.id);
@@ -390,8 +426,13 @@ function render() {
   }
   hideSearch(true);
   showCompareMenu(false);
-  const activeTab = {exhibit:'gallery',compare:'compare'}[route.view];
+  const activeTab = {'chronicle-overview':'home',exhibit:'gallery',compare:'compare'}[route.view];
   document.querySelectorAll('[data-tab]').forEach(item => item.dataset.tab === activeTab ? item.setAttribute('aria-current','page') : item.removeAttribute('aria-current'));
+  const macondoSection = route.view === 'macondo-profile' ? 'tree' : route.section;
+  const macondoRoute = macondoSection === 'overview' ? '#/macondo/overview' : '#/macondo/section/' + macondoSection;
+  macondoNav.forEach(link => link.dataset.topicRoute === macondoRoute
+    ? link.setAttribute('aria-current','page')
+    : link.removeAttribute('aria-current'));
   const activeSection = route.view === 'map-story'
     ? (route.id === rosesStory.id ? 'map/' + route.id : 'map')
     : route.view;
@@ -410,9 +451,8 @@ function render() {
     if (focusGuideTarget) target?.focus({preventScroll:true});
   } else if (route.view === 'macondo') {
     if (changedView) window.scrollTo(0,0);
-    if (changedView || (!route.section && !route.event)) mountedMacondo.update(route.id);
+    if (route.section === 'tree') mountedMacondo.update(route.id);
     if (route.event) mountedMacondo.jumpEvent(route.event);
-    if (route.section) mountedMacondo.jumpSection(route.section);
   } else if (route.view === 'relations') {
     if (changedView) window.scrollTo(0,0);
     mountedRelations.update(route.id,route.figure);

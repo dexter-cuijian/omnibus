@@ -11,6 +11,42 @@
   get("record-highlights").innerHTML = highlights.map(([number,label,url,action]) =>
     `<article><strong>${number}</strong><h3>${label}</h3><a class="quiet" href="${url}">${action} ↗</a></article>`
   ).join("");
+  const {seasons,tournaments,source} = data.majorHistory;
+  const majorTable = document.querySelector(".major-table");
+  const winningSeasons = get("major-winning-seasons");
+  const results = {
+    W:"冠军", F:"亚军", SF:"四强", QF:"八强",
+    "4R":"第四轮", "3R":"第三轮", "2R":"第二轮", "1R":"首轮",
+    "3R-WO":"第三轮退赛", "SF-WO":"半决赛退赛", "-":"未参赛", X:"停办"
+  };
+  const starts = seasons.flatMap(({results}) => results).filter(result => result !== "-" && result !== "X").length;
+  const wins = tournaments.reduce((sum, tournament) => sum + tournament.wins,0);
+  const losses = tournaments.reduce((sum, tournament) => sum + tournament.losses,0);
+  get("major-history-summary").textContent = `2003–2024 年 · ${starts} 次参赛 · ${wins} 胜 ${losses} 负`;
+  majorTable.tHead.innerHTML = `<tr><th scope="col">年份</th>${tournaments.map(tournament =>
+    `<th scope="col">${tournament.name}<small>${tournament.wins}–${tournament.losses}</small></th>`
+  ).join("")}</tr>`;
+
+  function showMajorSeasons() {
+    const visible = winningSeasons.checked ? seasons.filter(season => season.results.some(code => code.startsWith("W"))) : seasons;
+    majorTable.tBodies[0].innerHTML = visible.map(({year,results: roundCodes}) =>
+      `<tr><th scope="row">${year}</th>${roundCodes.map((code,index) => {
+        const tournament = tournaments[index];
+        if (!code.startsWith("W")) return `<td data-result="${code}">${results[code]}</td>`;
+        const url = titlePathUrl(`${year}-${tournament.code}`);
+        return `<td data-result="W"><a href="${url}" aria-label="${year} 年${tournament.name}冠军">${results[code]} <span aria-hidden="true">↗</span></a></td>`;
+      }).join("")}</tr>`
+    ).join("");
+  }
+
+  winningSeasons.addEventListener("change",showMajorSeasons);
+  showMajorSeasons();
+  get("major-history-sources").innerHTML = [
+    ["ATP · 生涯总战绩",source],
+    ["美网 · 2019 年第二轮弃权记录","https://www.usopen.org/en_US/news/articles/2019-08-31/2019-08-31_key_matches_rafael_nadal_vs_hyeon_chung.html"],
+    ...tournaments.map(tournament => [tournament.name + " · 官方档案",tournament.source])
+  ].map(link).join("");
+
   const totals = new Map();
   for (const title of data.championships) {
     totals.set(title.year, (totals.get(title.year) ?? 0) + 1);

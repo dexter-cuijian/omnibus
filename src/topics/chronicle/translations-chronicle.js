@@ -258,6 +258,12 @@
     revolution: ['Glorious Revolution', 'James II lost the throne. William III and Mary II took the throne jointly in 1689.'],
     'union-1707': ['Formation of the Kingdom of Great Britain', 'England and Scotland united to form the Kingdom of Great Britain.'],
     'union-1801': ['Formation of the United Kingdom', 'Great Britain and Ireland united as the United Kingdom of Great Britain and Ireland.'],
+    troyes: ['Treaty of Troyes', 'Henry V and Charles VI agreed that Henry would inherit the French crown. Henry died before Charles. The English side backed the infant Henry VI as king of both realms, while the French dauphin maintained his claim.'],
+    'act-settlement': ["Act of Settlement", "Under William III, Parliament settled the succession after Anne on Sophia of Hanover and her Protestant heirs. Sophia died before Anne, and her son George took the throne in 1714."],
+    'parliament-act-1911': ["Parliament Act 1911", "The Lords could delay money bills for only one month. For most other public bills from the Commons, a power to delay replaced the Lords’ absolute veto."],
+    'representation-1918': ["Representation of the People Act 1918", "The Act extended the male franchise and gave eligible women aged 30 and over the vote in parliamentary elections for the first time. Women still had to meet property or other qualifying rules."],
+    'equal-franchise-1928': ["Equal Franchise Act 1928", "The Act allowed women to vote at parliamentary elections from age 21 on the same terms as men. It followed the partial extension of voting rights to women in 1918."],
+    'parliament-act-1949': ["Parliament Act 1949", "For most public bills covered by the Parliament Acts, the Lords’ power to delay was reduced from about two years to about one. The 1911 procedure for money bills remained in place."],
     windsor: ['Royal house renamed Windsor', 'The royal house changed its name to Windsor during the reign of George V.'],
     domesday: ['Domesday Book', 'William I commissioned a survey of land and property, creating records for taxation and administration.'],
     becket: ['Murder of Thomas Becket', 'Becket, Archbishop of Canterbury, clashed repeatedly with Henry II and was killed in his cathedral.'],
@@ -614,7 +620,7 @@
     '查看相关大事 ↗': 'View related event ↗',
     '← 返回君王与大事': '← Back to monarchs and key events',
     '君主家谱': 'Royal family tree',
-    '点击人物查看资料，再点一次收起。父母之间的圆点连到共同子女，虚线标记王位交接。': 'Select a person to open their profile. Select them again to close it. Dots between parents connect to their children, and dashed lines mark transitions of the crown.',
+    '君主按即位时的王朝分组。点击人物查看资料，再点一次收起。父母之间的圆点连到共同子女，虚线标记王位交接。': 'Monarchs are grouped by their house at accession. Select a person to open or close their profile. Dots link parents to their children, and dashed lines mark succession.',
     '选择人物时期': 'Select a historical period',
     '君主': 'Monarch',
     '选择图谱君主': 'Select a monarch in the tree',
@@ -702,6 +708,10 @@
   add(houses.length + ' 个时期与王朝 · ' + monarchs.length + ' 位人物 · ' + guideEvents.length + ' 件大事',
       houses.length + ' periods and dynasties · ' + monarchs.length + ' monarchs · ' + guideEvents.length + ' key events');
 
+  add('法国 · 《特鲁瓦条约》与王位继承', 'France · The Treaty of Troyes and the succession');
+  add('1420 年 5 月 21 日', '21 May 1420');
+  add('1928 年 7 月 2 日', '2 July 1928');
+
   for (const entry of [...monarchs, ...guideEvents]) {
     const title = entry.cn.replace(/[《》]/g, '');
     const date = (entry.event && exactEventDates[entry.id]) || entry.reign;
@@ -710,5 +720,8 @@
     add(date + ' · ' + house, (copy[date] || date) + ' · ' + englishHouse);
   }
 
+  add('英国成文法档案 · 第 1 条', 'UK statute record · Section 1');
+  add('英国议会 · 两部议会法的程序', 'UK Parliament · Procedure under the Parliament Acts');
+  add('英国下议院图书馆 · 1918 与 1928 年制度对照', 'House of Commons Library · Voting rights in 1918 and 1928');
   registerSiteTranslations(copy);
 }

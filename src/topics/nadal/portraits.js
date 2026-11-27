@@ -69,6 +69,27 @@ window.nadalData.portraits = {
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
+  "伊万·柳比契奇": {
+    "image": "assets/players/ljubicic.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Ljubicic_2007_Australian_Open_R1.jpg",
+    "credit": "pfctdayelise · 裁切与缩放",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  "亚历山大·兹维列夫": {
+    "image": "assets/players/zverev.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris-FR-75-open_de_tennis-2019-Roland_Garros-court_Chatrier-28_mai-Zverev-01_%28cropped%29.jpg",
+    "credit": "François GOGLINS · 裁切与缩放",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "努诺·博尔热斯": {
+    "image": "assets/players/borges.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Borges_BOR22_%2852082935912%29.jpg",
+    "credit": "si.robi · 裁切与缩放",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
   "纳达尔": {
     "image": "assets/champions/toronto-2008.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_holding_the_2008_Rogers_Cup_trophy2.jpg",
