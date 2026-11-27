@@ -458,7 +458,7 @@ html:has(#guide-detail[open]){overflow:hidden}
 .glossary-term{color:#ead0a1;text-decoration:underline dashed;text-underline-offset:3px}
 .glossary-term:hover{color:#f3dfbb}
 
-body[data-page="landing"] .top,body[data-page="landing"] footer{display:none}
+body:is(:not([data-page]),[data-page="landing"]) :is(.top,footer){display:none}
 .landing-masthead{
   position:fixed;z-index:4;top:max(12px,env(safe-area-inset-top));left:max(5vw,20px,env(safe-area-inset-left));
   display:flex;align-items:center;min-height:44px;color:#f2e7d3;
