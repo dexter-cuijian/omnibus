@@ -5,13 +5,13 @@ An interactive Omnibus topic. Start the static server from the repository root a
 ## Data coverage
 
 - Career timeline with 30 selected matches and eight career milestones, organized into five phases. Each match has set scores and sources. Scores put Nadal first. Parentheses show the losing player's tiebreak points.
-- A separate Classic Matches page featuring eight matches. It includes Nadal’s titles and defeats, with set scores and links to official match reports.
+- A separate Classic Matches page featuring ten matches. It includes Nadal’s titles and defeats, with set scores and links to official match reports.
 - Roland-Garros room with all 14 winning editions and links to their trophy records.
 - Clay room with career totals and direct filters for Barcelona, Monte-Carlo, Rome and clay-court Madrid titles. Nadal's 2005 indoor hard-court Madrid title is in the hard-court collection.
 - Expandable head-to-head archives with 40 played tour-level singles matches against Federer and 60 against Djokovic. Match filters cover surface, season and result. Each score puts Nadal first. The 2019 Indian Wells walkover sits outside the totals.
 - A career records page with singles, Grand Slam and Masters 1000 title counts, world ranking milestones, clay and Olympic records, and the annual title chart linked to the trophy gallery.
 - Trophy gallery with all 92 tour-level singles championships, including the 2008 Beijing Olympic singles gold. The separate honours section includes 11 doubles championships and the Davis Cup record. The four Grand Slams use distinct transparent illustrations of their men’s singles trophies. Other tournaments use a symbolic cup and the Olympic singles gold uses a symbolic medal.
-- The championship photo wall contains eleven archival photographs. Select a group or open the full-frame viewer to see captions, credits and licenses.
+- The championship photo wall contains twelve archival photographs. Select a group or open the full-frame viewer to see captions, credits and licenses.
 - Every gallery item includes its season, tournament, surface and a source. Selected finals also link to a verified score and match narrative. Career Challenger, Futures and exhibition results are outside this edition.
 
 ## Primary sources
@@ -24,7 +24,7 @@ An interactive Omnibus topic. Start the static server from the repository root a
 - [ATP Nadal–Federer match list](https://www.atptour.com/en/news/federer-nadal), [ATP Nadal–Djokovic match list](https://www.atptour.com/en/news/rivalries-nadal-djokovic) and [ATP rivalry overview](https://www.atptour.com/en/news/rafael-nadal-retirement-greatest-rivalries)
 - [Davis Cup champions](https://www.daviscup.com/en/previous-champions) and [ITF individual Davis Cup tally](https://www.itftennis.com/en/news-and-media/articles/end-of-an-era-nadal-to-retire-at-this-year-s-davis-cup-final-8/)
 
-Use `data.json` for reuse. `data.js`, `titles.js`, `trophy-art.js`, `photos.js`, `portraits.js` and `rivalries.js` make match and title data available to the topic without an API. The classics and Roland-Garros pages load `match-stories.js` and `paris-paths.js` for editorial recaps, official video references and all 98 rounds of the 14 title runs.
+Use `data.json` for reuse. In the [topic source directory](../src/topics/nadal/), `data.js`, `titles.js`, `trophy-art.js`, `photos.js`, `portraits.js` and `rivalries.js` make match and title data available to the topic without an API. The classics and Roland-Garros pages load `match-stories.js` and `paris-paths.js` for editorial recaps, official video references and all 98 rounds of the 14 title runs.
 
 ## Image credit
 

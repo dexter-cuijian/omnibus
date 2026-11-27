@@ -1,4 +1,4 @@
-import * as T from './vendor/three.module.js';
+import * as T from '../../../vendor/three.module.js';
 
 export function mountMuseum(section, people, entryId, signal, open, fallback) {
   if (!people.length) return fallback();

@@ -2,7 +2,7 @@
   const footer = document.querySelector('[data-topic-footer]');
   if (!footer) return;
 
-  const siteRoot = new URL('./', document.currentScript.src);
+  const siteRoot = new URL('../../', document.currentScript.src);
   footer.innerHTML = `<div class="topic-footer-inner">
     <div class="topic-footer-actions">
       <nav aria-label="项目与许可">

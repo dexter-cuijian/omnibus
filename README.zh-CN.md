@@ -22,17 +22,17 @@ python3 -m http.server 8867 --bind 127.0.0.1
 
 ## 自托管与检查
 
-可以用任意静态服务器托管仓库根目录。资源使用相对路径，页面使用哈希导航，因此也能放在域名的子路径下。使用 GitHub Pages 时，选择从默认分支的根目录部署即可。
+可以用任意静态服务器托管仓库根目录。资源使用相对路径，页面使用目录路由，章内状态使用 URL 片段，因此也能放在域名的子路径下。使用 GitHub Pages 时，选择从默认分支的根目录部署即可。
 
 在仓库根目录运行 `python3 scripts/check.py`，需要 Python 3.9 或更新版本以及 Node.js 22 或更新版本。GitHub Actions 会在推送和拉取请求上运行相同检查。
 
 ## 项目结构
 
-- `index.html`、`app.js`、`style.css` 提供页面骨架、路由和样式。
-- `history.js`、`pre-1066.js`、`biographies.js` 和 `relationship-data.js` 保存历史条目与关系。
-- `macondo*.js` 保存《百年孤独》的内容与交互，`translations-*.js` 提供英文译文。
-- `nadal/` 包含纳达尔专题页面及资料来源。
-- `assets/` 包含图像与地图数据，`vendor/` 包含第三方库和许可文件。
+- `src/site/` 包含首页、专题目录、共用页面骨架和网站翻译。
+- `src/shared/` 包含共用页头、页脚、布局及家谱与 PNG 导出。
+- `src/topics/` 按专题存放代码、数据与译文。
+- `index.html`、`chronicle/`、`macondo/` 和 `nadal/` 提供公开页面。纳达尔的公开数据地址仍为 `nadal/data.json`。
+- `assets/` 和 `nadal/assets/` 存放图像及地图数据，`vendor/` 存放第三方库与许可。
 
 专题范围、地图点位与边界的说明见[专题与资料说明](docs/topics.zh-CN.md)。
 

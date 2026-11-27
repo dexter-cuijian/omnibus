@@ -28,11 +28,11 @@ Run `python3 scripts/check.py` from the root with Python 3.9 or newer and Node.j
 
 ## Project layout
 
-- `index.html`, `app.js`, and `style.css` contain the page shell, routes, and styles.
-- `history.js`, `pre-1066.js`, `biographies.js`, and `relationship-data.js` hold history and relationship data.
-- `macondo*.js` contains the Macondo content and interactions. `translations-*.js` provides the English localization.
-- `nadal/` contains the Chinese-language Rafael Nadal feature and its sources.
-- `assets/` holds images and map data. `vendor/` holds bundled libraries and their license texts.
+- `src/site/` contains the homepage, topic catalogue, shared application shell, and site localization.
+- `src/shared/` contains the reusable topic header, footer, layout, and family tree with PNG export.
+- `src/topics/` contains the code, datasets, and translations for Crown Chronicle, Macondo, and Rafael Nadal.
+- `index.html` and the directory indexes in `chronicle/`, `macondo/`, and `nadal/` define the public pages. The public Nadal dataset stays at `nadal/data.json`.
+- `assets/` and `nadal/assets/` hold site media and map data. `vendor/` holds bundled libraries and their licenses.
 
 ## License
 

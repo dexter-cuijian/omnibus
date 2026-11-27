@@ -176,7 +176,7 @@ function walk(id) {
     expand.hidden = true;
     section.querySelectorAll('.museum-guide, .museum-controls, .museum-plaque, .museum-reset').forEach(item => item.hidden = true);
   };
-  import('./museum.js').then(({mountMuseum}) => {
+  import('../topics/chronicle/museum.js').then(({mountMuseum}) => {
     if (controller.signal.aborted) return;
     mountMuseum(section, exhibits, exhibit?.id, controller.signal, person => {
       history.replaceState(null, '', topicRouteUrl('#/walk/' + person.id));
@@ -308,7 +308,7 @@ function showSheet(entry) {
     model.addEventListener('toggle', function loadModel() {
       if (!model.open) return;
       model.removeEventListener('toggle',loadModel);
-      import('./bust.js').then(({mountBust}) => {
+      import('../topics/chronicle/bust.js').then(({mountBust}) => {
         if (!signal.aborted) mountBust(model.querySelector('.bust'),signal);
       }).catch(() => { /* The labeled reconstruction image remains visible. */ });
     },{signal});
@@ -527,7 +527,10 @@ search.addEventListener('input',showResults);
 search.addEventListener('focus',() => { if (search.value) showResults(); });
 search.addEventListener('keydown', event => {
   if (event.isComposing) return;
-  if (event.key === 'Escape') return hideSearch();
+  if (event.key === 'Escape' && !results.hidden) {
+    event.preventDefault();
+    return hideSearch();
+  }
   if (event.key === 'Tab') return hideSearch();
   if (results.hidden) return;
   const options = [...results.querySelectorAll('a')];
@@ -577,10 +580,6 @@ document.addEventListener('change', event => {
   if (!['compare-filter','portrait-filter'].includes(event.target.id)) return;
   const house = event.target.value;
   document.querySelectorAll('[data-dynasty]').forEach(card => card.hidden = Boolean(house && card.dataset.dynasty !== house));
-});
-document.querySelector('.skip').addEventListener('click', event => {
-  event.preventDefault();
-  main.focus();
 });
 new ResizeObserver(measureRoyalHeader).observe(royalHeader);
 function resolveTopicLinks(element) {

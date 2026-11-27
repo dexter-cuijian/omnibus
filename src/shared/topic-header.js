@@ -1,5 +1,5 @@
 (() => {
-  const siteRoot = new URL('./', document.currentScript.src);
+  const siteRoot = new URL('../../', document.currentScript.src);
   for (const header of document.querySelectorAll('[data-topic-header]')) {
     const topic = omnibusTopics.find(entry => entry.id === header.dataset.topicHeader);
     if (!topic?.navigation) continue;

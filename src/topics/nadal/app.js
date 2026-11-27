@@ -244,6 +244,14 @@ const displayTitle = t => `<button type="button" class="trophy-tile" data-title=
 if (get("vault")) {
   get("title-year").innerHTML = '<option value="">所有年份</option>' + [...new Set(data.championships.map(t => t.year))].map(y => `<option>${y}</option>`).join("");
   get("title-filters").innerHTML = filters(titleCategories,titleFilter);
+  function clearEventFilter() {
+    titleEvent = "";
+    if (location.hash.startsWith("#event/")) {
+      const filterHash = titleFilter === "all" ? "#vault" : "#vault?" + titleFilter;
+      history.replaceState(null, "", location.pathname + location.search + filterHash);
+    }
+  }
+
   function renderTitles(rebuild = false) {
     const selectedYear = get("title-year").value;
     const titles = data.championships.filter(t =>
@@ -263,7 +271,11 @@ if (get("vault")) {
     get("title-filters").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.filter === titleFilter));
     get("title-wall").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.title === titleId));
     get("title-count").innerHTML = (titleEvent ? `${titleEvent} · <button id="clear-event" type="button" class="inline">清除赛事筛选</button> · ` : "") + `显示 ${titles.length} 项冠军`;
-    get("clear-event")?.addEventListener("click", () => { titleEvent = ""; renderTitles(true); get("title-filters").querySelector('[aria-pressed="true"]').focus(); });
+    get("clear-event")?.addEventListener("click", () => {
+      clearEventFilter();
+      renderTitles(true);
+      get("title-filters").querySelector('[aria-pressed="true"]').focus();
+    });
     const t = titles.find(t => t.id === titleId);
     const art = t && trophyArt(t);
     get("title-detail").innerHTML = t ? `<div class="exhibit-art">${trophyMarkup(t,false)}<span class="exhibit-year" aria-hidden="true">${t.year}</span></div><div class="exhibit-body"><div class="eyebrow">${t.year} / ${t.surface}${t.major ? " / 大满贯" : ""}</div>
@@ -276,7 +288,7 @@ if (get("vault")) {
   get("title-filters").addEventListener("click", e => {
     if (!e.target.dataset.filter) return;
     titleFilter = e.target.dataset.filter;
-    titleEvent = "";
+    clearEventFilter();
     renderTitles(true);
   });
   get("title-year").addEventListener("change", () => renderTitles(true));
@@ -315,7 +327,7 @@ function showHash() {
     positionSelectedMatch();
     get("match-list").querySelector('[aria-pressed="true"]').focus({preventScroll:true});
     get("career").scrollIntoView();
-  } else if (get("vault") && (hash.startsWith("title/") || hash.startsWith("vault?") || hash.startsWith("event/") || hash.startsWith("season/"))) {
+  } else if (get("vault") && (/^(title|event|season)\//.test(hash) || /^vault\?(major|clay|hard|grass)$/.test(hash))) {
     if (hash.startsWith("season/")) {
       const year = Number(hash.slice(7));
       if (!data.championships.some(title => title.year === year)) return;
@@ -323,7 +335,15 @@ function showHash() {
       titleEvent = "";
       get("title-year").value = year;
     } else if (hash.startsWith("event/")) {
-      titleEvent = decodeURIComponent(hash.slice(6));
+      let eventName;
+      try {
+        eventName = decodeURIComponent(hash.slice(6));
+      } catch {
+        return;
+      }
+      const tournament = data.championships.find(title => title.event === eventName);
+      if (!tournament) return;
+      titleEvent = tournament.event;
       titleFilter = data.clay.events.some(([name]) => name === titleEvent) ? "clay" : "all";
       get("title-year").value = "";
     } else if (hash.startsWith("title/")) {
@@ -334,7 +354,7 @@ function showHash() {
       titleEvent = "";
       get("title-year").value = title.year;
     } else {
-      titleFilter = hash.endsWith("major") ? "major" : "clay";
+      titleFilter = hash.slice("vault?".length);
       titleEvent = "";
       get("title-year").value = "";
     }

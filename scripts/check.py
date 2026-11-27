@@ -31,9 +31,8 @@ class PageAssets(HTMLParser):
 
 
 def main():
-    for directory in (ROOT, ROOT / "nadal"):
-        for script in sorted(directory.glob("*.js")):
-            subprocess.run(["node", "--check", str(script)], check=True)
+    for script in sorted((ROOT / "src").rglob("*.js")):
+        subprocess.run(["node", "--check", str(script)], check=True)
 
     subprocess.run(["node", str(ROOT / "scripts" / "sync-topic-shells.cjs"), "--check"], check=True)
     pages = (path for path in ROOT.rglob("*.html") if ".git" not in path.parts)
@@ -50,13 +49,13 @@ def main():
         if data.get("type") != "FeatureCollection" or not data.get("features"):
             raise SystemExit(f"{path.name}: expected a non-empty GeoJSON FeatureCollection")
 
-    credits_js = (ROOT / "assets" / "credits.js").read_text(encoding="utf-8")
+    credits_js = (ROOT / "src" / "topics" / "chronicle" / "credits.js").read_text(encoding="utf-8")
     credits = json.loads(credits_js.removeprefix("window.portraitCredits=").strip().rstrip(";"))
     for portrait_id in credits:
         if not (ROOT / "assets" / f"{portrait_id}.webp").is_file():
             raise SystemExit(f"Missing portrait for {portrait_id}")
 
-    macondo_js = (ROOT / "macondo.js").read_text(encoding="utf-8")
+    macondo_js = (ROOT / "src" / "topics" / "macondo" / "macondo.js").read_text(encoding="utf-8")
     characters = macondo_js.split("const macondoCharacters = [", 1)[1].split("\n].map", 1)[0]
     macondo_ids = re.findall(r"^  \['([a-z-]+)',", characters, re.MULTILINE)
     if not macondo_ids:
@@ -66,7 +65,7 @@ def main():
             raise SystemExit(f"Missing Macondo illustration for {character_id}")
 
     count = len(credits) + len(macondo_ids)
-    print(f"JavaScript, HTML assets, GeoJSON, and {count} portrait files verified.")
+    print(f"JavaScript, topic routes, HTML assets, GeoJSON, and {count} portrait files verified.")
 
 
 if __name__ == "__main__":

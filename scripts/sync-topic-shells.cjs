@@ -1,9 +1,49 @@
-const { mkdirSync, readFileSync, writeFileSync, existsSync } = require('node:fs');
+const { mkdirSync, readFileSync, writeFileSync, existsSync, statSync } = require('node:fs');
 const { resolve, dirname } = require('node:path');
-const topics = require('../topic-catalog.js');
+const topics = require('../src/site/topic-catalog.js');
 
 const root = resolve(__dirname, '..');
 const shell = readFileSync(resolve(root, 'index.html'), 'utf8');
+const check = process.argv.includes('--check');
+const claimed = {id: new Set(), titleId: new Set(), path: new Set(), hash: new Set()};
+const directory = /^(?:[a-z0-9]+(?:-[a-z0-9]+)*\/)+$/;
+
+function claim(kind, value, topic) {
+  if (!value || claimed[kind].has(value)) throw new Error(`${topic.id}: missing or duplicate ${kind} ${value}`);
+  claimed[kind].add(value);
+}
+
+for (const topic of topics) {
+  claim('id', topic.id, topic);
+  claim('titleId', topic.titleId, topic);
+  claim('path', topic.path, topic);
+  if (!directory.test(topic.path)) throw new Error(`${topic.id}: invalid directory route ${topic.path}`);
+  for (const asset of [topic.image, topic.icon].filter(Boolean)) {
+    const file = resolve(root, asset);
+    if (!existsSync(file) || !statSync(file).isFile()) throw new Error(`${topic.id}: missing cover asset ${asset}`);
+  }
+  if (topic.defaultHash) {
+    const sections = Object.entries(topic.sections || {});
+    if (!sections.some(([, routes]) => routes.includes(topic.defaultHash))) {
+      throw new Error(`${topic.id}: the default route does not belong to a section`);
+    }
+    for (const [slug, routes] of sections) {
+      const path = topic.path + slug + '/';
+      if (!directory.test(path) || !routes.length) throw new Error(`${topic.id}: invalid section ${slug}`);
+      claim('path', path, topic);
+      for (const route of routes) claim('hash', route, topic);
+    }
+  } else if (check) {
+    const routes = new Set([topic.path, ...topic.navigation.map(([section]) => topic.path + section)]);
+    for (const path of routes) {
+      if (!directory.test(path) || !existsSync(resolve(root, path, 'index.html'))) {
+        throw new Error(`${topic.id}: missing index for ${path}`);
+      }
+      if (path !== topic.path) claim('path', path, topic);
+    }
+  }
+}
+
 for (const topic of topics.filter(entry => entry.defaultHash)) {
   const entries = [
     [topic.path, topic.defaultHash],
@@ -17,7 +57,7 @@ for (const topic of topics.filter(entry => entry.defaultHash)) {
       .replace('<head>', `<head>\n<base href="${base}">`)
       .replace('<title>万象志</title>', `<title>${topic.title}｜万象志</title>`)
       .replace('<body>', `<body data-topic-route="${route}">`);
-    if (process.argv.includes('--check')) {
+    if (check) {
       if (!existsSync(file) || readFileSync(file, 'utf8') !== rendered) {
         console.error(`Outdated shell for ${path}; run node scripts/sync-topic-shells.cjs.`);
         process.exitCode = 1;
