@@ -1,6 +1,7 @@
 function landing() {
-  const initial = landingTopic() || omnibusTopics[0];
-  return `<div class="cover-guide">
+  const target = landingTopic();
+  const initial = target || omnibusTopics[0];
+  return `<div class="cover-guide"${target ? ` data-positioning="${target.titleId}"` : ''}>
   <header class="landing-masthead"><a href="./">万象志</a></header>
   ${omnibusTopics.map((topic,index) => {
     const heading = index === 0 ? 'h1' : 'h2';
@@ -224,7 +225,7 @@ function mountLanding(guide, signal) {
     wheelHandled = false;
   }
   window.addEventListener('wheel',event => {
-    if (event.ctrlKey || Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+    if (current < 0 || event.ctrlKey || Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
     if (sheet.open) {
       if (!event.composedPath().includes(list)) event.preventDefault();
       return;
@@ -257,8 +258,6 @@ function mountLanding(guide, signal) {
     cancelAnimationFrame(frame);
     clearTimeout(wheelTimer);
   },{once:true});
-  markCurrentCover();
-
   guide.addEventListener('click',event => {
     const button = event.target.closest('[data-cover-target]');
     if (!button) return;
@@ -267,4 +266,17 @@ function mountLanding(guide, signal) {
     title.focus({preventScroll:true});
     showCover(title.closest('.cover'));
   },{signal});
+
+  if (!guide.dataset.positioning) {
+    markCurrentCover();
+  } else {
+    const title = document.getElementById(guide.dataset.positioning);
+    requestAnimationFrame(() => {
+      if (signal.aborted) return;
+      title.closest('.cover').scrollIntoView({block:'start',behavior:'instant'});
+      guide.removeAttribute('data-positioning');
+      title.focus({preventScroll:true});
+      markCurrentCover();
+    });
+  }
 }

@@ -5,15 +5,17 @@
   const siteRoot = new URL('../../', document.currentScript.src);
   footer.innerHTML = `<div class="topic-footer-inner">
     <div class="topic-footer-actions">
-      <nav aria-label="项目与许可">
-        <a href="https://github.com/dexter-cuijian/omnibus">源代码</a>
-        <a href="https://github.com/dexter-cuijian/omnibus/blob/main/THIRD_PARTY_NOTICES.md">素材与许可</a>
-      </nav>
+      <div class="topic-footer-links">
+        <nav aria-label="项目与许可">
+          <a href="https://github.com/dexter-cuijian/omnibus">源代码</a>
+          <a href="https://github.com/dexter-cuijian/omnibus/blob/main/THIRD_PARTY_NOTICES.md">素材与许可</a>
+        </nav>
+        <div class="topic-footer-discovery" hidden>
+          <button type="button" id="topic-footer-label" aria-expanded="false" aria-controls="topic-footer-related">其他专题 <span aria-hidden="true"></span></button>
+          <nav id="topic-footer-related" aria-labelledby="topic-footer-label" inert></nav>
+        </div>
+      </div>
       <button type="button" data-back-top>回到顶部 <span aria-hidden="true">↑</span></button>
-    </div>
-    <div class="topic-footer-discovery" hidden>
-      <button type="button" id="topic-footer-label" aria-expanded="false" aria-controls="topic-footer-related">其他专题 <span aria-hidden="true"></span></button>
-      <nav id="topic-footer-related" aria-labelledby="topic-footer-label" inert></nav>
     </div>
   </div>`;
 

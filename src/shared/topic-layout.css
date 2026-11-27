@@ -53,16 +53,22 @@
   gap: 0 16px;
 }
 
+.topic-footer-links,
 .topic-footer nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 16px;
+  gap: 0 clamp(8px, 2vw, 16px);
 }
 
-.topic-footer-discovery {
+.topic-footer-links {
   position: relative;
-  width: fit-content;
-  margin-top: 1px;
+  align-items: center;
+}
+
+@media (max-width: 380px) {
+  html[lang=en] .topic-footer-inner { font-size: 12px; }
+  html[lang=en] .topic-footer-links,
+  html[lang=en] .topic-footer-links > nav { column-gap: 6px; }
 }
 
 .topic-footer-discovery button span {
@@ -83,6 +89,7 @@
   z-index: 2;
   inset: auto auto 100% 0;
   width: max-content;
+  min-width: 100%;
   max-width: min(480px, calc(100vw - 2 * var(--topic-gutter)));
   max-height: 35dvh;
   overflow: auto;

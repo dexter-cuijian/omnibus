@@ -503,7 +503,8 @@ body[data-page="macondo"] .macondo-top{display:block;background:#202117;border-c
   .macondo-top nav a{font-size:13px}
 }
 @media(max-width:350px){.macondo-top nav a{font-size:12px}}
-:root:has(body[data-page="landing"]){scroll-snap-type:y mandatory}
+:root:has(body[data-page="landing"] .cover-guide:not([data-positioning])){scroll-snap-type:y mandatory}
+.cover-guide[data-positioning]{visibility:hidden}
 .cover{--cover-bg:#121b16;--cover-shade:linear-gradient(90deg,#15141fa6,#15141f70 50%,transparent);display:grid;grid-template-columns:minmax(320px,39%) minmax(0,1fr);min-height:100svh;min-height:100dvh;background-color:var(--cover-bg);background-image:var(--cover-shade),var(--cover-theme,var(--cover-palette,none));scroll-snap-align:start;scroll-snap-stop:always}
 .cover-macondo{--cover-bg:#26251a}
 .cover-nadal{--cover-bg:#55281e;--cover-theme:linear-gradient(145deg,#4b241c,#a6452e)}
