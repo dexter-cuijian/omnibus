@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<base href="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>宿敌 · 红土之王｜万象志</title>
+<link rel="icon" href="assets/crown.svg">
+<link rel="stylesheet" href="../topic-layout.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../route-path.js"></script>
+<script defer src="../topic-catalog.js"></script>
+<script defer src="../topic-header.js"></script>
+<script defer src="data.js"></script>
+<script defer src="titles.js"></script>
+<script defer src="trophy-art.js"></script>
+<script defer src="photos.js"></script>
+<script defer src="portraits.js"></script>
+<script defer src="rivalries.js"></script>
+<script defer src="app.js"></script>
+<script defer src="rival-records.js"></script>
+<script defer src="photo-gallery.js"></script>
+</head>
+<body>
+<header class="mast topic-header" data-topic-header="nadal"></header>
+<main id="top" data-page-art="paris-2006-final">
+  <section class="section frame" id="rivals">
+    <div class="eyebrow">HEAD TO HEAD</div><h2>两位宿敌</h2>
+    <p class="sub">巡回赛级单打交手，比分左侧为纳达尔胜场。</p>
+    <div class="rivals" id="rival-cards"></div>
+    <section id="rival-archive" class="rival-archive" aria-labelledby="rival-archive-heading" hidden>
+      <div class="rival-archive-head">
+        <div><h3 id="rival-archive-heading" tabindex="-1"></h3><p class="sub">仅统计实际开打的巡回赛级单打。比分中纳达尔在前，括号内为抢七负方得分。</p></div>
+        <button class="archive-close" id="rival-archive-close" type="button">收起 ↑</button>
+      </div>
+      <div class="rival-filters">
+        <label>场地<select id="rival-surface"><option value="">全部</option><option>红土</option><option>硬地</option><option>草地</option></select></label>
+        <label>年份<select id="rival-year"></select></label>
+        <label>赛果<select id="rival-result"><option value="">全部</option><option value="win">纳达尔胜</option><option value="loss">纳达尔负</option></select></label>
+        <label>顺序<select id="rival-order"><option value="newest">由近及远</option><option value="oldest">由早及晚</option></select></label>
+      </div>
+      <p class="small" id="rival-count" role="status"></p>
+      <p class="empty" id="rival-empty" hidden>没有符合筛选条件的交手记录。</p>
+      <div class="archive-table-wrap">
+        <table class="archive-table"><thead><tr><th scope="col">年份</th><th scope="col">赛事</th><th scope="col">场地</th><th scope="col">轮次</th><th scope="col">赛果</th><th scope="col">逐盘比分</th></tr></thead><tbody id="rival-rows"></tbody></table>
+      </div>
+      <p class="small" id="rival-footnote"></p>
+      <div class="sources" id="rival-sources"></div>
+    </section>
+  </section>
+</main>
+<footer class="frame footer"><span><a href="../">万象志</a> / 纳达尔专题</span><a href="rivals/#top">回到顶部 ↑</a></footer>
+</body>
+</html>

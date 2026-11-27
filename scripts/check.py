@@ -3,6 +3,7 @@
 import json
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 import subprocess
 from urllib.parse import unquote, urlsplit
 
@@ -14,9 +15,12 @@ class PageAssets(HTMLParser):
     def __init__(self):
         super().__init__()
         self.paths = set()
+        self.base = "."
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        if tag == "base":
+            self.base = values.get("href", ".")
         url = values.get("src") if tag in {"script", "img"} else (
             values.get("href") if tag == "link" else None
         )
@@ -27,15 +31,19 @@ class PageAssets(HTMLParser):
 
 
 def main():
-    for script in sorted(ROOT.glob("*.js")):
-        subprocess.run(["node", "--check", str(script)], check=True)
+    for directory in (ROOT, ROOT / "nadal"):
+        for script in sorted(directory.glob("*.js")):
+            subprocess.run(["node", "--check", str(script)], check=True)
 
-    for page in sorted(ROOT.glob("*.html")):
+    subprocess.run(["node", str(ROOT / "scripts" / "sync-topic-shells.cjs"), "--check"], check=True)
+    pages = (path for path in ROOT.rglob("*.html") if ".git" not in path.parts)
+    for page in sorted(pages):
         parser = PageAssets()
         parser.feed(page.read_text(encoding="utf-8"))
-        missing = sorted(path for path in parser.paths if not (ROOT / path).is_file())
+        base = page.parent / parser.base
+        missing = sorted(path for path in parser.paths if not (base / path).is_file())
         if missing:
-            raise SystemExit(f"{page.name}: missing local assets: {', '.join(missing)}")
+            raise SystemExit(f"{page.relative_to(ROOT)}: missing local assets: {', '.join(missing)}")
 
     for path in sorted((ROOT / "assets").glob("*.geojson")):
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -48,7 +56,17 @@ def main():
         if not (ROOT / "assets" / f"{portrait_id}.webp").is_file():
             raise SystemExit(f"Missing portrait for {portrait_id}")
 
-    print(f"JavaScript, HTML assets, GeoJSON, and {len(credits)} portrait files verified.")
+    macondo_js = (ROOT / "macondo.js").read_text(encoding="utf-8")
+    characters = macondo_js.split("const macondoCharacters = [", 1)[1].split("\n].map", 1)[0]
+    macondo_ids = re.findall(r"^  \['([a-z-]+)',", characters, re.MULTILINE)
+    if not macondo_ids:
+        raise SystemExit("No Macondo character IDs found")
+    for character_id in macondo_ids:
+        if not (ROOT / "assets" / "macondo-portraits" / f"{character_id}.webp").is_file():
+            raise SystemExit(f"Missing Macondo illustration for {character_id}")
+
+    count = len(credits) + len(macondo_ids)
+    print(f"JavaScript, HTML assets, GeoJSON, and {count} portrait files verified.")
 
 
 if __name__ == "__main__":

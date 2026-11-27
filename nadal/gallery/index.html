@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<base href="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>冠军展馆 · 红土之王｜万象志</title>
+<link rel="icon" href="assets/crown.svg">
+<link rel="stylesheet" href="../topic-layout.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../route-path.js"></script>
+<script defer src="../topic-catalog.js"></script>
+<script defer src="../topic-header.js"></script>
+<script defer src="data.js"></script>
+<script defer src="titles.js"></script>
+<script defer src="trophy-art.js"></script>
+<script defer src="photos.js"></script>
+<script defer src="portraits.js"></script>
+<script defer src="app.js"></script>
+<script defer src="photo-gallery.js"></script>
+</head>
+<body>
+<header class="mast topic-header" data-topic-header="nadal"></header>
+<main id="top" data-page-art="madrid-2017-podium">
+  <section class="vault" id="vault">
+    <div class="section frame">
+      <div class="vault-head"><div class="eyebrow">TROPHY GALLERY</div><h2>冠军展馆</h2><p class="sub">从索波特到巴黎。沿着年份点亮展柜，浏览 92 项巡回赛级单打冠军。</p></div>
+      <a class="quiet gallery-jump" href="gallery/#photos">看夺冠影像 ↓</a>
+      <div class="phase-links" aria-label="四大满贯展柜">
+        <a href="gallery/#event/澳大利亚公开赛">澳网 2 冠</a><a href="gallery/#event/法国公开赛">法网 14 冠</a><a href="gallery/#event/温布尔登">温网 2 冠</a><a href="gallery/#event/美国公开赛">美网 4 冠</a>
+      </div>
+      <div class="vault-controls"><div class="filters" id="title-filters" aria-label="筛选冠军"></div><label for="title-year">年份 <select id="title-year"></select></label></div>
+      <div class="vault-layout"><div class="wall" id="title-wall"></div><aside class="exhibit" id="title-detail" aria-live="polite"></aside></div>
+      <p id="title-count" class="small" aria-live="polite"></p>
+      <p class="small">四大满贯展示各自的冠军奖杯图。其余赛事使用示意奖杯，北京奥运男单使用示意金牌。</p><p class="small">北京奥运会男单金牌已计入 92 冠。双打与团体荣誉另列。</p>
+      <div class="sources" id="vault-sources"></div>
+      <details class="other-honours"><summary>双打与团体荣誉</summary><div id="other-titles"></div></details>
+      <section class="photo-section" id="photos" aria-labelledby="photo-title">
+        <div class="section-head"><div><h2 id="photo-title">夺冠影像</h2><p class="sub">从赛场庆祝到颁奖仪式，点击照片查看完整画面。</p></div><div class="filters" id="photo-filters" aria-label="筛选夺冠影像"></div></div>
+        <div class="photo-wall" id="photo-wall"></div>
+        <dialog class="photo-dialog" id="photo-dialog" aria-labelledby="photo-dialog-title">
+          <div class="photo-dialog-stage"><img id="photo-full" alt=""><button class="photo-close" type="button" aria-label="关闭大图">×</button></div>
+          <div class="photo-dialog-caption"><h3 id="photo-dialog-title"></h3><p id="photo-caption"></p><div class="sources" id="photo-sources"></div><div class="photo-navigation"><button type="button" data-step="-1">← 上一张</button><span id="photo-position" aria-live="polite"></span><button type="button" data-step="1">下一张 →</button></div></div>
+        </dialog>
+      </section>
+    </div>
+  </section>
+</main>
+<footer class="frame footer"><span><a href="../">万象志</a> / 纳达尔专题</span><a href="gallery/#top">回到顶部 ↑</a></footer>
+</body>
+</html>

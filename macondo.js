@@ -149,16 +149,89 @@ const macondoGenerations = [
   ['家族的最终一代','最后一代的身份与命运涉及小说结尾，可在人物档案中展开。',['last']]
 ];
 
-const macondoPortraits = new Map();
+const macondoLocalPortraits = new Map([
+  ['pietro',{
+    src:'assets/macondo-local/macondo-pietro.webp',source:'https://www.ecartelera.com/noticias/entrevista-ruggero-cien-anos-de-soledad-vuelvo-a-actuar-79194/',
+    credit:'Netflix 剧照 · eCartelera 刊载'
+  }],
+  ['gerineldo',{
+    src:'assets/macondo-local/macondo-gerineldo.webp',source:'https://es.martincid.com/television/one-hundred-years-of-solitude/',
+    alt:'青年格里内尔多的饰演者埃德温·萨莫拉诺',credit:'演员照片 · Edwin Zamorano · Martin Cid Magazine 刊载'
+  }],
+  ['gaston',{
+    src:'assets/macondo-local/macondo-gaston.webp',source:'https://www.filmmakers.eu/en/actors/lucas-tavernier',
+    alt:'加斯东的饰演者卢卡斯·塔韦尼耶',credit:'演员照片 · Lucas Tavernier · Gregory B. Waldis 摄'
+  }],
+  ['seventeen',{
+    src:'assets/macondo-local/macondo-seventeen.webp',source:'https://about.netflix.com/en/news/one-hundred-years-of-solitude-contributed-525-billion-cop-to-colombia-economy',
+    alt:'奥雷里亚诺上校和十七个儿子在教堂前的合影',credit:'Netflix 剧照 · 上校与十七个儿子',scene:true
+  }],
+  ['last',{
+    src:'assets/macondo-local/macondo-last.webp',source:'https://centrogabo.org/gabo/contemos-gabo/cien-anos-de-soledad-temporada-2-episodio-final-el-ultimo-de-la-estirpe',
+    alt:'布恩迪亚家族在祖宅的终章剧照',credit:'终章场景 · Netflix 供图 · Centro Gabo 刊载',scene:true
+  }],
+  ...['colonel','ursula','patriarch','melquiades','rebeca'].map(id => [id,{
+    src:`assets/macondo-local/macondo-${id}.webp`,
+    source:'https://www.vogue.mx/articulo/reparto-de-cien-anos-de-soledad-netflix',
+    credit:'Netflix 剧照 · Vogue México 刊载'
+  }]),
+  ...['arcadio','aureliano-jose','aureliano-twin','fernanda','jose-son','jose-twin','mauricio','petra','remedios-beauty','remedios-wife','sofia'].map(id => [id,{
+    src:`assets/macondo-local/macondo-${id}.webp`,
+    source:'https://thedirect.com/article/100-years-of-solitude-family-tree-buendia-relatives-seasons-1-2-netflix-series-pictures',
+    credit:'Netflix 剧照 · The Direct 刊载'
+  }]),
+  ...['babilonia','jose-young','amaranta-ursula'].map(id => [id,{
+    src:`assets/macondo-local/macondo-${id}.webp`,
+    source:'https://cambiocolombia.com/cultura/articulo/2026/9/cuando-los-buendia-pierden-su-segunda-oportunidad',
+    credit:'Netflix 剧照 · Cambio 刊载'
+  }]),
+  ['meme',{
+    src:'assets/macondo-local/macondo-meme.webp',
+    source:'https://www.elfinanciero.com.mx/entretenimiento/2026/08/05/quien-es-quien-en-la-temporada-2-de-cien-anos-de-soledad-serie-de-netflix/',
+    credit:'Netflix 剧照 · El Financiero 刊载'
+  }],
+  ...['amaranta','pilar'].map(id => [id,{
+    src:`assets/macondo-local/macondo-${id}.webp`,source:macondoPhotos,credit:'Netflix 剧照 · Noticias Caracol 刊载'
+  }])
+]);
+
+const macondoLocalImages = location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+const macondoIllustrationCredit = '小说人物插画 · AI 生成';
+
+function macondoPortrait(id) {
+  const illustration = {src:`assets/macondo-portraits/${id}.webp`,credit:macondoIllustrationCredit};
+  const local = macondoLocalImages && macondoLocalPortraits.get(id);
+  return local ? {...local,fallback:illustration.src} : illustration;
+}
+
+function macondoImage(person, photo, decorative) {
+  const alt = decorative ? '' : photo.alt || person.cn + (photo.fallback ? ' · 哥伦比亚版剧照' : ' · 小说人物插画');
+  return `<img src="${photo.src}"${photo.scene ? ' class="macondo-scene"' : ''} alt="${alt}" loading="lazy"
+    data-macondo-avatar="${person.id}"${photo.fallback ? ` data-portrait-fallback="${photo.fallback}"` : ''}>`;
+}
+
+document.addEventListener('error',event => {
+  const image = event.target;
+  if (!(image instanceof HTMLImageElement) || !image.dataset.macondoAvatar) return;
+  const fallback = image.dataset.portraitFallback;
+  if (!fallback) {
+    image.hidden = true;
+    return;
+  }
+  delete image.dataset.portraitFallback;
+  image.classList.remove('macondo-scene');
+  if (image.alt) image.alt = macondoPeople.get(image.dataset.macondoAvatar).cn + ' · 小说人物插画';
+  const caption = image.closest('figure')?.querySelector('figcaption');
+  if (caption) caption.textContent = macondoIllustrationCredit;
+  image.src = fallback;
+},true);
 
 function macondoHref(id) {
   return `#/macondo${id ? '/' + id : ''}`;
 }
 
 function macondoGraphic(person) {
-  const portrait = macondoPortraits.get(person.id);
-  return `<span class="macondo-monogram" aria-hidden="true">${person.cn.slice(0,1)}</span>${portrait
-    ? `<img src="${portrait.src}"${portrait.scene ? ' class="macondo-scene"' : ''} alt="" loading="lazy">` : ''}`;
+  return `<span class="macondo-monogram" aria-hidden="true">${person.cn.slice(0,1)}</span>${macondoImage(person,macondoPortrait(person.id),true)}`;
 }
 
 function macondoTreeData() {
@@ -214,8 +287,9 @@ function macondoProfileHref(id) {
 }
 
 function macondoPortraitFigure(person) {
-  const photo = macondoPortraits.get(person.id);
-  return photo ? `<figure class="macondo-still"><img src="${photo.src}" alt="${photo.alt || person.cn + ' · 哥伦比亚版剧照'}" loading="lazy"><figcaption>${sourceNote(photo.credit,photo.source)}</figcaption></figure>` : '';
+  const photo = macondoPortrait(person.id);
+  return `<figure class="macondo-still">${macondoImage(person,photo,false)}
+    <figcaption>${photo.source ? sourceNote(photo.credit,photo.source) : photo.credit}</figcaption></figure>`;
 }
 
 function macondoRelativeLinks(person, href) {
@@ -379,11 +453,11 @@ function mountMacondo(panel, tree, signal) {
   let jumpToInspector = false;
   const camera = mountFamilyTree(panel,signal,id => {
     if (current?.id === id) {
-      location.hash = macondoHref();
+      goToTopicRoute(macondoHref());
       return;
     }
     picked = id;
-    location.hash = macondoHref(id);
+    goToTopicRoute(macondoHref(id));
   },tree);
   camera.center(macondoCharacters[0].id);
   const refreshStories = mountMacondoStories(panel,signal,camera,eventVisible);
@@ -499,25 +573,13 @@ function mountMacondo(panel, tree, signal) {
       <details class="relation-text macondo-outcome"><summary>小说人物结局 · 含剧透</summary><p>${person.outcome}</p></details>
     </aside>`;
     personEvents();
-    bindPhotoFallbacks(inspector);
     if (jumpToInspector || (fromCanvas && inspector.getBoundingClientRect().top > innerHeight - 70)) {
       drawer.reveal();
     }
     jumpToInspector = false;
   }
 
-  // A missing local image leaves the name legible.
-  function bindPhotoFallbacks(root) {
-    root.querySelectorAll('img').forEach(img => {
-      const hide = () => { img.hidden = true; };
-      if (img.complete && !img.naturalWidth) hide();
-      else img.addEventListener('error',hide,{once:true,signal});
-    });
-  }
-
-  bindPhotoFallbacks(panel.querySelector('.tree-stage'));
-  bindPhotoFallbacks(nameGrid);
-  select.addEventListener('change', () => { location.hash = macondoHref(select.value); },{signal});
+  select.addEventListener('change', () => { goToTopicRoute(macondoHref(select.value)); },{signal});
   eventButtons.forEach(button => button.addEventListener('click',() => showEvent(button.dataset.macondoEvent),{signal}));
   eventPicker.addEventListener('change',() => {
     macondoEpisodeProgress = eventPicker.value;
@@ -526,7 +588,6 @@ function mountMacondo(panel, tree, signal) {
   },{signal});
   namePicker.addEventListener('change',() => {
     nameGrid.innerHTML = macondoNameCards(macondoNameGroups[Number(namePicker.value)][1]);
-    bindPhotoFallbacks(nameGrid);
   },{signal});
   panel.addEventListener('click',event => {
     const link = event.target.closest('.macondo-reader .macondo-event-people a, [data-macondo-event-detail] a, .macondo-name-grid a');

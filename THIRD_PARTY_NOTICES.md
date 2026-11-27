@@ -25,6 +25,8 @@
 | `assets/westminster-photochrom.webp` | [Houses of Parliament, London, England](https://commons.wikimedia.org/wiki/File:Houses_of_Parliament,_London,_England_LCCN92518894.jpg), Detroit Publishing Company photochrom, Library of Congress collection. Resized and converted to WebP. | Public domain status noted in the linked record |
 | `assets/aracataca-station.jpg` | [Aracataca train station](https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg), Daniel Mendez Moran. Resized. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
+The Nadal carousel cover uses the resized [2006 Roland-Garros trophy photograph](https://commons.wikimedia.org/wiki/File:Nadal_photographi%C3%A9.jpg) by Sylvain Weber under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The Raging Bull mark and other Nadal materials are credited in the [topic's source notes](nadal/README.md).
+
 ## Historical portraits
 
 The portraits below were resized or converted to WebP. The source link for each portrait also appears in the site's portrait credit.
@@ -81,4 +83,4 @@ The portraits below were resized or converted to WebP. The source link for each 
 
 ## Editorial context
 
-The published edition includes original summaries and citations. Its Macondo character cards use text labels. External works referred to by title, citation, or link retain their original rights. The Richard III reconstruction is an illustration associated with the project. Historical names and heraldic references are used in an editorial context.
+The published edition includes original summaries and citations. Macondo character illustrations in `assets/macondo-portraits/` are AI-generated interpretations of the novel. The optional local-only stills and actor photographs retain their original rights and are excluded from the public repository. External works referred to by title, citation, or link retain their original rights. The Richard III reconstruction is an illustration associated with the project. Historical names and heraldic references are used in an editorial context.

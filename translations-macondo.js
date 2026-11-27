@@ -1,5 +1,6 @@
 registerSiteTranslations({
   // Character names and credits
+  "小说人物插画 · AI 生成": "Character illustration · AI-generated",
   "何塞·阿尔卡蒂奥·布恩迪亚": "José Arcadio Buendía",
   "乌尔苏拉·伊瓜兰": "Úrsula Iguarán",
   "梅尔基亚德斯": "Melquíades",

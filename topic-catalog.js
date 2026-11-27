@@ -1,0 +1,75 @@
+const omnibusTopics = [
+  {
+    id: 'chronicle', path: 'chronicle/', defaultHash: '#/exhibit',
+    sections: {
+      timeline: ['#/exhibit', '#/house', '#/monarch', '#/event'],
+      compare: ['#/compare', '#/henry'],
+      map: ['#/map'],
+      'wars-of-the-roses': ['#/map/wars-of-the-roses'],
+      'norman-1066': ['#/map/norman-1066'],
+      relations: ['#/relations'],
+      portraits: ['#/gallery'],
+      museum: ['#/walk']
+    },
+    title: '王冠纪年', titleId: 'cover-title',
+    copy: '英国君王图谱 <span aria-hidden="true">·</span> 公元 43 年至今',
+    icon: 'assets/crown.svg', image: 'assets/westminster-photochrom.webp',
+    alt: '约 1890 年的伦敦威斯敏斯特宫与街景',
+    credit: ['威斯敏斯特宫 · 约 1890 年 · 美国国会图书馆','https://commons.wikimedia.org/wiki/File:Houses_of_Parliament,_London,_England_LCCN92518894.jpg']
+  },
+  {
+    id: 'macondo', path: 'macondo/', defaultHash: '#/macondo',
+    sections: {
+      tree: ['#/macondo', '#/macondo/section/tree'],
+      stories: ['#/macondo/section/stories'],
+      names: ['#/macondo/section/names'],
+      events: ['#/macondo/section/events', '#/macondo/event'],
+      generations: ['#/macondo/section/generations'],
+      background: ['#/macondo/section/background']
+    },
+    title: '百年孤独', titleId: 'cover-macondo-title', original: 'Cien años de soledad', originalLanguage: 'es',
+    copy: '从马孔多的建立，读到布恩迪亚家族第七代。', image: 'assets/aracataca-station.jpg',
+    alt: '哥伦比亚阿拉卡塔卡火车站',
+    credit: ['阿拉卡塔卡火车站 · Daniel Mendez Moran · CC BY-SA 4.0 · 缩放','https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg','https://creativecommons.org/licenses/by-sa/4.0/']
+  },
+  {
+    id: 'nadal', path: 'nadal/',
+    title: '纳达尔', titleId: 'cover-nadal-title', language: 'zh-CN',
+    navigation: [
+      ['', '首页'], ['career/', '时间线'], ['classics/', '经典比赛'], ['paris/', '法网'],
+      ['clay/', '红土'], ['rivals/', '宿敌'], ['records/', '生涯纪录'], ['gallery/', '冠军展馆']
+    ],
+    copy: '红土之王 <span aria-hidden="true">·</span> 生涯时间线、经典对决与冠军展馆',
+    icon: 'nadal/assets/nadal-bull.png', image: 'nadal/assets/nadal-paris-2006-cover.jpg',
+    alt: '纳达尔捧着 2006 年法网冠军奖杯',
+    credit: ['法网 2006 · Sylvain Weber · CC BY-SA 2.0','https://commons.wikimedia.org/wiki/File:Nadal_photographi%C3%A9.jpg','https://creativecommons.org/licenses/by-sa/2.0/']
+  }
+];
+
+const topicSections = omnibusTopics.flatMap(topic => Object.entries(topic.sections || {}).map(
+  ([slug, routes]) => ({path: topic.path + slug + '/', routes})
+));
+
+function topicRouteUrl(hash) {
+  if (hash === '#/') return new URL('./', document.baseURI).href;
+  let section;
+  let matchedRoute = '';
+  for (const candidate of topicSections) {
+    for (const route of candidate.routes) {
+      if (route.length > matchedRoute.length && (hash === route || hash.startsWith(route + '/'))) {
+        section = candidate;
+        matchedRoute = route;
+      }
+    }
+  }
+  if (!section) return new URL(hash, document.baseURI).href;
+  const url = new URL(section.path, document.baseURI);
+  if (hash !== section.routes[0] && hash !== '#/macondo/section/tree') url.hash = hash;
+  return url.href;
+}
+
+function goToTopicRoute(hash) {
+  location.assign(topicRouteUrl(hash));
+}
+
+if (typeof module !== 'undefined') module.exports = omnibusTopics;

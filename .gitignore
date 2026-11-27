@@ -3,3 +3,7 @@ __pycache__/
 .env
 .env.*
 dist/
+
+# Local-only editorial photo previews
+/nadal/assets/local-preview/
+/assets/macondo-local/

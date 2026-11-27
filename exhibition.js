@@ -74,35 +74,44 @@ function guideDetail(entry) {
 function landing() {
   return `<div class="cover-guide">
   <header class="landing-masthead"><span>万象志</span><a href="https://github.com/dexter-cuijian/omnibus">源代码</a></header>
-  <section class="cover" aria-labelledby="cover-title">
-    <div class="cover-copy">
-      <img src="assets/crown.svg" alt="" width="48" height="48">
-      <h1 id="cover-title" tabindex="-1">王冠纪年</h1>
-      <p>英国君王图谱 <span aria-hidden="true">·</span> 公元 43 年至今</p>
-      <a class="cover-entry" href="#/exhibit" aria-label="开始阅读王冠纪年">开始阅读 <span aria-hidden="true">→</span></a>
-    </div>
-    <figure class="cover-art">
-      <img src="assets/westminster-photochrom.webp" alt="约 1890 年的伦敦威斯敏斯特宫与街景" fetchpriority="high">
-      <figcaption>${sourceNote('威斯敏斯特宫 · 约 1890 年 · 美国国会图书馆','https://commons.wikimedia.org/wiki/File:Houses_of_Parliament,_London,_England_LCCN92518894.jpg')}</figcaption>
-    </figure>
-  </section>
-  <section class="cover cover-macondo" aria-labelledby="cover-macondo-title">
-    <div class="cover-copy">
-      <p class="cover-original" lang="es">Cien años de soledad</p>
-      <h2 id="cover-macondo-title" tabindex="-1">百年孤独</h2>
-      <p>从马孔多的建立，读到布恩迪亚家族第七代。</p>
-      <a class="cover-entry" href="#/macondo" aria-label="开始阅读百年孤独">开始阅读 <span aria-hidden="true">→</span></a>
-    </div>
-    <figure class="cover-art">
-      <img src="assets/aracataca-station.jpg" alt="哥伦比亚阿拉卡塔卡火车站" loading="lazy">
-      <figcaption>${sourceNote('阿拉卡塔卡火车站 · Daniel Mendez Moran · CC BY-SA 4.0 · 缩放','https://commons.wikimedia.org/wiki/File:Aracataca_train_station.jpg','https://creativecommons.org/licenses/by-sa/4.0/')}</figcaption>
-    </figure>
-  </section>
+  ${omnibusTopics.map((topic,index) => {
+    const heading = index === 0 ? 'h1' : 'h2';
+    return `<section class="cover cover-${topic.id}" aria-labelledby="${topic.titleId}">
+      <div class="cover-copy">
+        ${topic.icon ? `<img src="${topic.icon}" alt="" width="48" height="48">` : ''}
+        ${topic.original ? `<p class="cover-original" lang="${topic.originalLanguage}">${topic.original}</p>` : ''}
+        <${heading} id="${topic.titleId}" tabindex="-1">${topic.title}</${heading}>
+        <p>${topic.copy}</p>
+        <a class="cover-entry" href="${topic.defaultHash ? topicRouteUrl(topic.defaultHash) : topic.path}" ${topic.language ? `hreflang="${topic.language}"` : ''} aria-label="开始阅读${topic.title}${topic.id === 'nadal' ? '专题' : ''}">开始阅读 <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="cover-art">
+        <img src="${topic.image}" alt="${topic.alt}" ${index === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>
+        <figcaption>${sourceNote(...topic.credit)}</figcaption>
+      </figure>
+    </section>`;
+  }).join('')}
   </div>`;
 }
 
 function mountLanding(guide, signal) {
   const covers = [...guide.querySelectorAll('.cover')];
+  if (location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname)) {
+    const cover = guide.querySelector('.cover-nadal');
+    const preview = new Image();
+    preview.src = 'nadal/assets/local-preview/paris-2019-trophy.jpg?v=2';
+    preview.decode().then(() => {
+      if (signal.aborted) return;
+      const image = cover.querySelector('.cover-art img');
+      image.src = preview.src;
+      image.alt = '纳达尔捧着 2019 年法网冠军奖杯竖起拇指';
+      cover.classList.add('cover-nadal-local');
+      cover.querySelector('figcaption').innerHTML = sourceNote(
+        '法网 2019 · Corinne Dubreuil / FFT',
+        'https://www.rolandgarros.com/en-us/photo-gallery/gallery-12-years-of-rafa-nadal-rg-wins'
+      );
+    }, () => {});
+  }
+
   covers.forEach((cover,index) => {
     cover.style.setProperty('--cover-palette',carouselPalettes[index % carouselPalettes.length]);
   });
@@ -237,7 +246,45 @@ function mountLanding(guide, signal) {
     focusIndex = -1;
     emphasizeTopics();
   },{signal});
-  signal.addEventListener('abort',() => cancelAnimationFrame(frame),{once:true});
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const showCover = cover => cover.scrollIntoView({behavior:reducedMotion.matches ? 'instant' : 'smooth'});
+  let wheelTimer;
+  let wheelDistance = 0;
+  let wheelHandled = false;
+  function resetWheel() {
+    wheelDistance = 0;
+    wheelHandled = false;
+  }
+  window.addEventListener('wheel',event => {
+    if (event.ctrlKey || Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+    if (list.scrollHeight > list.clientHeight && event.composedPath().includes(list)) return;
+    event.preventDefault();
+
+    // The momentum events from one gesture share a single cover change.
+    clearTimeout(wheelTimer);
+    wheelTimer = setTimeout(resetWheel,240);
+    if (wheelHandled) return;
+
+    const scale = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? innerHeight : 1;
+    const delta = event.deltaY * scale;
+    const bounds = covers[current].getBoundingClientRect();
+    const available = delta > 0 ? bounds.bottom-innerHeight : -bounds.top;
+    if (bounds.height > innerHeight+1 && available > 1) {
+      const distance = Math.min(Math.abs(delta),available);
+      window.scrollBy({top:Math.sign(delta)*distance,behavior:'instant'});
+      wheelHandled = distance >= available-1;
+      return;
+    }
+    wheelDistance += delta;
+    if (Math.abs(wheelDistance) < 24) return;
+    wheelHandled = true;
+    const next = Math.min(covers.length-1,Math.max(0,current+Math.sign(wheelDistance)));
+    if (next !== current) showCover(covers[next]);
+  },{passive:false,signal});
+  signal.addEventListener('abort',() => {
+    cancelAnimationFrame(frame);
+    clearTimeout(wheelTimer);
+  },{once:true});
   markCurrentCover();
 
   guide.addEventListener('click',event => {
@@ -246,9 +293,7 @@ function mountLanding(guide, signal) {
     const title = document.getElementById(button.dataset.coverTarget);
     title.focus({preventScroll:true});
     if (compact.matches) menu.open = false;
-    title.closest('.cover').scrollIntoView({
-      behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
-    });
+    showCover(title.closest('.cover'));
   },{signal});
   nav.addEventListener('keydown',event => {
     if (event.key === 'Escape' && compact.matches && menu.open) {

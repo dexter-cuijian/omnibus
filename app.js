@@ -179,8 +179,8 @@ function walk(id) {
   import('./museum.js').then(({mountMuseum}) => {
     if (controller.signal.aborted) return;
     mountMuseum(section, exhibits, exhibit?.id, controller.signal, person => {
-      history.replaceState(null, '', '#/walk/' + person.id);
-      location.hash = routeTo(person);
+      history.replaceState(null, '', topicRouteUrl('#/walk/' + person.id));
+      goToTopicRoute(routeTo(person));
     }, showFallback);
   }).catch(() => {
     if (!controller.signal.aborted) showFallback();
@@ -241,7 +241,8 @@ let mountedRelations;
 let mountedMacondo;
 
 function readRoute() {
-  const [, type, id, part, second] = location.hash.split('/');
+  const hash = location.hash || document.body.dataset.topicRoute || '';
+  const [, type, id, part, second] = hash.split('/');
   switch (type) {
     case undefined:
     case '':
@@ -280,7 +281,7 @@ function dismissSheet() {
   if (openedFromGuide) {
     history.back();
   } else if (shownEntry) {
-    history.replaceState(null,'',guideLink(shownEntry));
+    history.replaceState(null,'',topicRouteUrl(guideLink(shownEntry)));
     render();
   }
 }
@@ -319,7 +320,7 @@ function render() {
   const key = ['exhibit','relations','macondo'].includes(route.view) ? route.view : route.view + '/' + (route.id || '') + (route.id==='pair' ? `/${route.left || ''}/${route.right || ''}` : route.figure ? '/' + route.figure : '');
   let restore;
   if (sheet.open && !route.detail) {
-    if (openedFromGuide?.hash === location.hash) restore = openedFromGuide;
+    if (openedFromGuide?.url === location.href) restore = openedFromGuide;
     closeSheet();
     openedFromGuide = undefined;
   }
@@ -353,7 +354,7 @@ function render() {
       main.innerHTML = historicalMap();
       mountHistoricalMap(main.firstElementChild, route.id, controller.signal, id => {
         view = 'map/' + id;
-        history.replaceState(null, '', '#/map/' + id);
+        history.replaceState(null, '', topicRouteUrl('#/map/' + id));
       });
     } else if (route.view === 'macondo') {
       const controller = new AbortController();
@@ -393,7 +394,7 @@ function render() {
   const activeSection = route.view === 'map-story'
     ? (route.id === rosesStory.id ? 'map/' + route.id : 'map')
     : route.view;
-  royalSections.forEach(link => link.hash === '#/' + activeSection
+  royalSections.forEach(link => link.dataset.topicRoute === '#/' + activeSection
     ? link.setAttribute('aria-current','page')
     : link.removeAttribute('aria-current'));
   if (restore) {
@@ -432,8 +433,8 @@ main.addEventListener('click', event => {
   const link = event.target.closest('[data-open-detail]');
   if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
   event.preventDefault();
-  openedFromGuide = {hash:location.hash,y:window.scrollY,link};
-  history.pushState(null,'',link.href);
+  openedFromGuide = {url:location.href,y:window.scrollY,link};
+  history.pushState(null,'',topicRouteUrl(link.hash));
   render();
 });
 sheetClose.addEventListener('click',dismissSheet);
@@ -452,7 +453,7 @@ sheet.addEventListener('click',event => {
       copy.textContent = '请复制地址栏链接';
       return;
     }
-    navigator.clipboard.writeText(new URL(guideLink(shownEntry,true),location.href).href)
+    navigator.clipboard.writeText(topicRouteUrl(guideLink(shownEntry,true)))
       .then(() => { copy.textContent = '已复制链接'; })
       .catch(() => { copy.textContent = '请复制地址栏链接'; });
   }
@@ -465,7 +466,7 @@ sheetBody.addEventListener('click', event => {
     note?.scrollIntoView({block:'nearest'});
     note?.focus({preventScroll:true});
   }
-  if (event.target.closest('a[href^="#/exhibit/"]')) focusGuideTarget = true;
+  if (event.target.closest('a')?.hash.startsWith('#/exhibit/')) focusGuideTarget = true;
 });
 
 const romans = ['I','II','III','IV','V','VI','VII','VIII'];
@@ -548,16 +549,19 @@ document.addEventListener('click', event => {
   if (!event.target.closest('.searchbox')) hideSearch();
   if (!compareNav.contains(event.target)) showCompareMenu(false);
   const homeLink = event.target.closest('.brand,[data-tab="gallery"]');
-  if (homeLink?.hash === location.hash && !sheet.open) render();
-  const macondoSection = event.target.closest('.macondo-top a[href^="#/macondo/section/"]');
-  if (macondoSection?.hash === location.hash) render();
+  if (homeLink?.href === location.href && !sheet.open) render();
+  const macondoSection = event.target.closest('.macondo-top a');
+  if (macondoSection?.dataset.topicRoute?.startsWith('#/macondo/section/') && macondoSection.href === location.href) {
+    const section = macondoSection.dataset.topicRoute.split('/').at(-1);
+    mountedMacondo?.jumpSection(section);
+  }
 });
 document.addEventListener('change', event => {
   const pair = event.target.closest('[data-pair]');
   if (pair) {
     const [left,right] = [...pair.querySelectorAll('select')].map(select=>people.get(select.value));
     if (!left || !right) return;
-    history.replaceState(null,'',`#/compare/pair/${left.id}/${right.id}`);
+    history.replaceState(null,'',topicRouteUrl(`#/compare/pair/${left.id}/${right.id}`));
     pair.nextElementSibling.innerHTML = pairCards(left,right);
     return;
   }
@@ -570,6 +574,24 @@ document.querySelector('.skip').addEventListener('click', event => {
   main.focus();
 });
 new ResizeObserver(measureRoyalHeader).observe(royalHeader);
+function resolveTopicLinks(element) {
+  if (element.nodeType !== Node.ELEMENT_NODE) return;
+  const links = [...element.querySelectorAll('a[href^="#/"]')];
+  if (element.matches('a[href^="#/"]')) links.unshift(element);
+  for (const link of links) {
+    const hash = link.getAttribute('href');
+    link.dataset.topicRoute = hash;
+    link.href = topicRouteUrl(hash);
+  }
+}
+resolveTopicLinks(document.body);
+new MutationObserver(records => {
+  for (const record of records) {
+    if (record.type === 'attributes') resolveTopicLinks(record.target);
+    else record.addedNodes.forEach(resolveTopicLinks);
+  }
+}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
+
 window.addEventListener('hashchange', render);
 render();
 mountSiteLanguage();

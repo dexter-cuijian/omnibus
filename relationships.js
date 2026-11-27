@@ -109,19 +109,19 @@ function mountRelationshipPage(panel, tree, signal) {
   let picked;
   const camera = mountFamilyTree(panel,signal,id => {
     if (currentSelection === id) {
-      location.hash = relationHref(currentHouse);
+      goToTopicRoute(relationHref(currentHouse));
       return;
     }
     picked = id;
     if (historicalFigureById.get(id)?.links.some(([rulerId]) => rulerId === currentRuler?.id)) {
-      location.hash = relationHref(currentRuler.id,id);
+      goToTopicRoute(relationHref(currentRuler.id,id));
     } else {
-      location.hash = relationHref(id);
+      goToTopicRoute(relationHref(id));
     }
   },tree);
-  periodSelect.addEventListener('change',() => { location.hash = relationHref(periodSelect.value); },{signal});
+  periodSelect.addEventListener('change',() => { goToTopicRoute(relationHref(periodSelect.value)); },{signal});
   rulerSelect.addEventListener('change',() => {
-    location.hash = relationHref(rulerSelect.value || currentHouse);
+    goToTopicRoute(relationHref(rulerSelect.value || currentHouse));
   },{signal});
 
   function update(id, figureId) {

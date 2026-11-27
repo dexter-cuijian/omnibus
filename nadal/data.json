@@ -1,0 +1,5011 @@
+{
+  "career": {
+    "majors": 22,
+    "titles": 92,
+    "start": 2004,
+    "end": 2024,
+    "source": "https://www.atptour.com/en/players/rafael-/n409/bio"
+  },
+  "paris": {
+    "years": [
+      2005,
+      2006,
+      2007,
+      2008,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2017,
+      2018,
+      2019,
+      2020,
+      2022
+    ],
+    "wins": 112,
+    "losses": 4,
+    "source": "https://www.rolandgarros.com/en-us/article/rafael-nadal-numbers-figures-14-roland-garros-records-clay-victories/",
+    "finals": [
+      [
+        2005,
+        "马里亚诺·普埃尔塔",
+        "6–7  6–3  6–1  7–5"
+      ],
+      [
+        2006,
+        "罗杰·费德勒",
+        "1–6  6–1  6–4  7–6"
+      ],
+      [
+        2007,
+        "罗杰·费德勒",
+        "6–3  4–6  6–3  6–4"
+      ],
+      [
+        2008,
+        "罗杰·费德勒",
+        "6–1  6–3  6–0"
+      ],
+      [
+        2010,
+        "罗宾·索德林",
+        "6–4  6–2  6–4"
+      ],
+      [
+        2011,
+        "罗杰·费德勒",
+        "7–5  7–6  5–7  6–1"
+      ],
+      [
+        2012,
+        "诺瓦克·德约科维奇",
+        "6–4  6–3  2–6  7–5"
+      ],
+      [
+        2013,
+        "大卫·费雷尔",
+        "6–3  6–2  6–3"
+      ],
+      [
+        2014,
+        "诺瓦克·德约科维奇",
+        "3–6  7–5  6–2  6–4"
+      ],
+      [
+        2017,
+        "斯坦·瓦林卡",
+        "6–2  6–3  6–1"
+      ],
+      [
+        2018,
+        "多米尼克·蒂姆",
+        "6–4  6–3  6–2"
+      ],
+      [
+        2019,
+        "多米尼克·蒂姆",
+        "6–3  5–7  6–1  6–1"
+      ],
+      [
+        2020,
+        "诺瓦克·德约科维奇",
+        "6–0  6–2  7–5"
+      ],
+      [
+        2022,
+        "卡斯珀·鲁德",
+        "6–3  6–3  6–0"
+      ]
+    ],
+    "finalsSources": [
+      [
+        "法网 · 2005–2019 决赛回顾",
+        "https://www.rolandgarros.com/en-us/article/rafael-nadal-12-titles-12-looks-2019/"
+      ],
+      [
+        "ATP · 2020 决赛记录",
+        "https://www.atptour.com/en/news/rivalries-nadal-djokovic"
+      ],
+      [
+        "法网 · 2022 决赛战报",
+        "https://www.rolandgarros.com/en-us/article/nadal-reigns-supreme-with-14th-roland-garros-title-rg2022"
+      ]
+    ],
+    "paths": {
+      "2005": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=0",
+        "matches": [
+          {
+            "name": "拉尔斯·比格斯米勒",
+            "nameEn": "Lars Bürgsmuller",
+            "score": "6–1 7–6(4) 6–1"
+          },
+          {
+            "name": "泽维尔·马利斯",
+            "nameEn": "Xavier Malisse",
+            "score": "6–2 6–2 6–4"
+          },
+          {
+            "name": "理查德·加斯奎特",
+            "nameEn": "Richard Gasquet",
+            "score": "6–4 6–3 6–2"
+          },
+          {
+            "name": "塞巴斯蒂安·格罗斯让",
+            "nameEn": "Sébastien Grosjean",
+            "score": "6–4 3–6 6–0 6–3"
+          },
+          {
+            "name": "大卫·费雷尔",
+            "nameEn": "David Ferrer",
+            "score": "7–5 6–2 6–0"
+          },
+          {
+            "name": "罗杰·费德勒",
+            "nameEn": "Roger Federer",
+            "score": "6–3 4–6 6–4 6–3"
+          },
+          {
+            "name": "马里亚诺·普埃尔塔",
+            "nameEn": "Mariano Puerta",
+            "score": "6–7(6) 6–3 6–1 7–5"
+          }
+        ]
+      },
+      "2006": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=1",
+        "matches": [
+          {
+            "name": "罗宾·索德林",
+            "nameEn": "Robin Söderling",
+            "score": "6–2 7–5 6–1"
+          },
+          {
+            "name": "凯文·金",
+            "nameEn": "Kevin Kim",
+            "score": "6–2 6–1 6–4"
+          },
+          {
+            "name": "保罗-亨利·马蒂厄",
+            "nameEn": "Paul-Henri Mathieu",
+            "score": "5–7 6–4 6–4 6–4"
+          },
+          {
+            "name": "莱顿·休伊特",
+            "nameEn": "Lleyton Hewitt",
+            "score": "6–2 5–7 6–4 6–2"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "6–4 6–4",
+            "retired": true
+          },
+          {
+            "name": "伊万·柳比契奇",
+            "nameEn": "Ivan Ljubicic",
+            "score": "6–4 6–2 7–6(7)"
+          },
+          {
+            "name": "罗杰·费德勒",
+            "nameEn": "Roger Federer",
+            "score": "1–6 6–1 6–4 7–6(4)",
+            "recap": "rg-2006"
+          }
+        ]
+      },
+      "2007": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=2",
+        "matches": [
+          {
+            "name": "胡安·马丁·德尔波特罗",
+            "nameEn": "Juan Martin Del Potro",
+            "score": "7–5 6–3 6–2"
+          },
+          {
+            "name": "弗拉维奥·奇波拉",
+            "nameEn": "Flavio Cipolla",
+            "score": "6–2 6–1 6–4"
+          },
+          {
+            "name": "阿尔伯特·蒙塔涅斯",
+            "nameEn": "Albert Montanes",
+            "score": "6–1 6–3 6–2"
+          },
+          {
+            "name": "莱顿·休伊特",
+            "nameEn": "Lleyton Hewitt",
+            "score": "6–3 6–1 7–6(5)"
+          },
+          {
+            "name": "卡洛斯·莫亚",
+            "nameEn": "Carlos Moya",
+            "score": "6–4 6–3 6–0"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "7–5 6–4 6–2"
+          },
+          {
+            "name": "罗杰·费德勒",
+            "nameEn": "Roger Federer",
+            "score": "6–3 4–6 6–3 6–4"
+          }
+        ]
+      },
+      "2008": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=3",
+        "matches": [
+          {
+            "name": "托马斯·贝鲁奇",
+            "nameEn": "Thomaz Bellucci",
+            "score": "7–5 6–3 6–1"
+          },
+          {
+            "name": "尼古拉·德维尔德",
+            "nameEn": "Nicolas Devilder",
+            "score": "6–4 6–0 6–1"
+          },
+          {
+            "name": "亚尔科·涅米宁",
+            "nameEn": "Jarkko Nieminen",
+            "score": "6–1 6–3 6–1"
+          },
+          {
+            "name": "费尔南多·沃达斯科",
+            "nameEn": "Fernando Verdasco",
+            "score": "6–1 6–0 6–2"
+          },
+          {
+            "name": "尼古拉斯·阿尔马格罗",
+            "nameEn": "Nicolas Almagro",
+            "score": "6–1 6–1 6–1"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "6–4 6–2 7–6(3)"
+          },
+          {
+            "name": "罗杰·费德勒",
+            "nameEn": "Roger Federer",
+            "score": "6–1 6–3 6–0"
+          }
+        ]
+      },
+      "2010": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=6",
+        "matches": [
+          {
+            "name": "詹尼·米纳",
+            "nameEn": "Gianni Mina",
+            "score": "6–2 6–2 6–2"
+          },
+          {
+            "name": "奥拉西奥·泽巴洛斯",
+            "nameEn": "Horacio Zeballos",
+            "score": "6–2 6–2 6–3"
+          },
+          {
+            "name": "莱顿·休伊特",
+            "nameEn": "Lleyton Hewitt",
+            "score": "6–3 6–4 6–3"
+          },
+          {
+            "name": "托马斯·贝鲁奇",
+            "nameEn": "Thomaz Bellucci",
+            "score": "6–2 7–5 6–4"
+          },
+          {
+            "name": "尼古拉斯·阿尔马格罗",
+            "nameEn": "Nicolas Almagro",
+            "score": "7–6(2) 7–6(3) 6–4"
+          },
+          {
+            "name": "于尔根·梅尔泽",
+            "nameEn": "Jürgen Melzer",
+            "score": "6–2 6–3 7–6(6)"
+          },
+          {
+            "name": "罗宾·索德林",
+            "nameEn": "Robin Söderling",
+            "score": "6–4 6–2 6–4"
+          }
+        ]
+      },
+      "2011": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=9",
+        "matches": [
+          {
+            "name": "约翰·伊斯内尔",
+            "nameEn": "John Isner",
+            "score": "6–4 6–7(2) 6–7(2) 6–2 6–4"
+          },
+          {
+            "name": "巴勃罗·安杜哈尔",
+            "nameEn": "Pablo Andujar",
+            "score": "7–5 6–3 7–6(4)"
+          },
+          {
+            "name": "安东尼奥·韦伊奇",
+            "nameEn": "Antonio Veic",
+            "score": "6–1 6–3 6–0"
+          },
+          {
+            "name": "伊万·柳比契奇",
+            "nameEn": "Ivan Ljubicic",
+            "score": "7–5 6–3 6–3"
+          },
+          {
+            "name": "罗宾·索德林",
+            "nameEn": "Robin Söderling",
+            "score": "6–4 6–1 7–6(3)"
+          },
+          {
+            "name": "安迪·穆雷",
+            "nameEn": "Andy Murray",
+            "score": "6–4 7–5 6–4"
+          },
+          {
+            "name": "罗杰·费德勒",
+            "nameEn": "Roger Federer",
+            "score": "7–5 7–6(3) 5–7 6–1"
+          }
+        ]
+      },
+      "2012": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=10",
+        "matches": [
+          {
+            "name": "西蒙尼·伯莱里",
+            "nameEn": "Simone Bolelli",
+            "score": "6–2 6–2 6–1"
+          },
+          {
+            "name": "丹尼斯·伊斯托明",
+            "nameEn": "Denis Istomin",
+            "score": "6–2 6–2 6–0"
+          },
+          {
+            "name": "爱德华多·施万克",
+            "nameEn": "Eduardo Schwank",
+            "score": "6–1 6–3 6–4"
+          },
+          {
+            "name": "胡安·摩纳哥",
+            "nameEn": "Juan Monaco",
+            "score": "6–2 6–0 6–0"
+          },
+          {
+            "name": "尼古拉斯·阿尔马格罗",
+            "nameEn": "Nicolas Almagro",
+            "score": "7–6(4) 6–2 6–3"
+          },
+          {
+            "name": "大卫·费雷尔",
+            "nameEn": "David Ferrer",
+            "score": "6–2 6–2 6–1"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "6–4 6–3 2–6 7–5"
+          }
+        ]
+      },
+      "2013": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=11",
+        "matches": [
+          {
+            "name": "丹尼尔·布兰德斯",
+            "nameEn": "Daniel Brands",
+            "score": "4–6 7–6(4) 6–4 6–3"
+          },
+          {
+            "name": "马丁·克里赞",
+            "nameEn": "Martin Klizan",
+            "score": "4–6 6–3 6–3 6–3"
+          },
+          {
+            "name": "法比奥·弗格尼尼",
+            "nameEn": "Fabio Fognini",
+            "score": "7–6(5) 6–4 6–4"
+          },
+          {
+            "name": "锦织圭",
+            "nameEn": "Kei Nishikori",
+            "score": "6–4 6–1 6–3"
+          },
+          {
+            "name": "斯坦·瓦林卡",
+            "nameEn": "Stan Wawrinka",
+            "score": "6–2 6–3 6–1"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "6–4 3–6 6–1 6–7(3) 9–7"
+          },
+          {
+            "name": "大卫·费雷尔",
+            "nameEn": "David Ferrer",
+            "score": "6–3 6–2 6–3"
+          }
+        ]
+      },
+      "2014": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=13",
+        "matches": [
+          {
+            "name": "罗比·吉内普里",
+            "nameEn": "Robby Ginepri",
+            "score": "6–0 6–3 6–0"
+          },
+          {
+            "name": "多米尼克·蒂姆",
+            "nameEn": "Dominic Thiem",
+            "score": "6–2 6–2 6–3"
+          },
+          {
+            "name": "莱昂纳多·迈尔",
+            "nameEn": "Leonardo Mayer",
+            "score": "6–2 7–5 6–2"
+          },
+          {
+            "name": "杜尚·拉约维奇",
+            "nameEn": "Dusan Lajovic",
+            "score": "6–1 6–2 6–1"
+          },
+          {
+            "name": "大卫·费雷尔",
+            "nameEn": "David Ferrer",
+            "score": "4–6 6–4 6–0 6–1"
+          },
+          {
+            "name": "安迪·穆雷",
+            "nameEn": "Andy Murray",
+            "score": "6–3 6–2 6–1"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "3–6 7–5 6–2 6–4"
+          }
+        ]
+      },
+      "2017": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=14",
+        "matches": [
+          {
+            "name": "伯努瓦·帕尔雷",
+            "nameEn": "Benoit Paire",
+            "score": "6–1 6–4 6–1"
+          },
+          {
+            "name": "罗宾·哈塞",
+            "nameEn": "Robin Haase",
+            "score": "6–1 6–4 6–3"
+          },
+          {
+            "name": "尼科洛兹·巴西拉什维利",
+            "nameEn": "Nikoloz Basilashvili",
+            "score": "6–0 6–1 6–0"
+          },
+          {
+            "name": "罗伯托·包蒂斯塔·阿古特",
+            "nameEn": "Roberto Bautista Agut",
+            "score": "6–1 6–2 6–2"
+          },
+          {
+            "name": "巴勃罗·卡雷尼奥·布斯塔",
+            "nameEn": "Pablo Carreno Busta",
+            "score": "6–2 2–0",
+            "retired": true
+          },
+          {
+            "name": "多米尼克·蒂姆",
+            "nameEn": "Dominic Thiem",
+            "score": "6–3 6–4 6–0"
+          },
+          {
+            "name": "斯坦·瓦林卡",
+            "nameEn": "Stan Wawrinka",
+            "score": "6–2 6–3 6–1",
+            "recap": "rg-2017"
+          }
+        ]
+      },
+      "2018": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=16",
+        "matches": [
+          {
+            "name": "西蒙尼·伯莱里",
+            "nameEn": "Simone Bolelli",
+            "score": "6–4 6–3 7–6(9)"
+          },
+          {
+            "name": "吉多·佩拉",
+            "nameEn": "Guido Pella",
+            "score": "6–2 6–1 6–1"
+          },
+          {
+            "name": "理查德·加斯奎特",
+            "nameEn": "Richard Gasquet",
+            "score": "6–3 6–2 6–2"
+          },
+          {
+            "name": "马克西米利安·马特尔",
+            "nameEn": "Maximilian Marterer",
+            "score": "6–3 6–2 7–6(4)"
+          },
+          {
+            "name": "迭戈·施瓦茨曼",
+            "nameEn": "Diego Schwartzman",
+            "score": "4–6 6–3 6–2 6–2"
+          },
+          {
+            "name": "胡安·马丁·德尔波特罗",
+            "nameEn": "Juan Martin Del Potro",
+            "score": "6–4 6–1 6–2"
+          },
+          {
+            "name": "多米尼克·蒂姆",
+            "nameEn": "Dominic Thiem",
+            "score": "6–4 6–3 6–2"
+          }
+        ]
+      },
+      "2019": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=17",
+        "matches": [
+          {
+            "name": "扬尼克·汉夫曼",
+            "nameEn": "Yannick Hanfmann",
+            "score": "6–2 6–1 6–3"
+          },
+          {
+            "name": "扬尼克·马登",
+            "nameEn": "Yannick Maden",
+            "score": "6–1 6–2 6–4"
+          },
+          {
+            "name": "大卫·戈芬",
+            "nameEn": "David Goffin",
+            "score": "6–1 6–3 4–6 6–3"
+          },
+          {
+            "name": "胡安·伊格纳西奥·隆德罗",
+            "nameEn": "Juan Ignacio Londero",
+            "score": "6–2 6–3 6–3"
+          },
+          {
+            "name": "锦织圭",
+            "nameEn": "Kei Nishikori",
+            "score": "6–1 6–1 6–3"
+          },
+          {
+            "name": "罗杰·费德勒",
+            "nameEn": "Roger Federer",
+            "score": "6–3 6–4 6–2"
+          },
+          {
+            "name": "多米尼克·蒂姆",
+            "nameEn": "Dominic Thiem",
+            "score": "6–3 5–7 6–1 6–1"
+          }
+        ]
+      },
+      "2020": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=19",
+        "matches": [
+          {
+            "name": "叶戈尔·格拉西莫夫",
+            "nameEn": "Egor Gerasimov",
+            "score": "6–4 6–4 6–2"
+          },
+          {
+            "name": "麦肯齐·麦克唐纳",
+            "nameEn": "Mackenzie McDonald",
+            "score": "6–1 6–0 6–3"
+          },
+          {
+            "name": "斯特凡诺·特拉瓦利亚",
+            "nameEn": "Stefano Travaglia",
+            "score": "6–1 6–4 6–0"
+          },
+          {
+            "name": "塞巴斯蒂安·科达",
+            "nameEn": "Sebastian Korda",
+            "score": "6–1 6–1 6–2"
+          },
+          {
+            "name": "扬尼克·辛纳",
+            "nameEn": "Jannik Sinner",
+            "score": "7–6(4) 6–4 6–1"
+          },
+          {
+            "name": "迭戈·施瓦茨曼",
+            "nameEn": "Diego Schwartzman",
+            "score": "6–3 6–3 7–6(0)"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "6–0 6–2 7–5"
+          }
+        ]
+      },
+      "2022": {
+        "source": "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=21",
+        "matches": [
+          {
+            "name": "乔丹·汤普森",
+            "nameEn": "Jordan Thompson",
+            "score": "6–2 6–2 6–2"
+          },
+          {
+            "name": "科朗坦·穆泰",
+            "nameEn": "Corentin Moutet",
+            "score": "6–3 6–1 6–4"
+          },
+          {
+            "name": "博蒂克·范德赞德舒尔普",
+            "nameEn": "Botic Van de Zandschulp",
+            "score": "6–3 6–2 6–4"
+          },
+          {
+            "name": "费利克斯·奥热-阿利亚西姆",
+            "nameEn": "Félix Auger-Aliassime",
+            "score": "3–6 6–3 6–2 3–6 6–3"
+          },
+          {
+            "name": "诺瓦克·德约科维奇",
+            "nameEn": "Novak Djokovic",
+            "score": "6–2 4–6 6–2 7–6(4)",
+            "recap": "rg-qf-2022"
+          },
+          {
+            "name": "亚历山大·兹维列夫",
+            "nameEn": "Alexander Zverev",
+            "score": "7–6(8) 6–6",
+            "retired": true
+          },
+          {
+            "name": "卡斯珀·鲁德",
+            "nameEn": "Casper Ruud",
+            "score": "6–3 6–3 6–0",
+            "recap": "rg-2022"
+          }
+        ]
+      }
+    }
+  },
+  "clay": {
+    "titles": 63,
+    "wins": 484,
+    "losses": 51,
+    "streak": 81,
+    "events": [
+      [
+        "巴塞罗那",
+        12
+      ],
+      [
+        "蒙特卡洛",
+        11
+      ],
+      [
+        "罗马",
+        10
+      ],
+      [
+        "马德里",
+        4
+      ]
+    ],
+    "sources": [
+      [
+        "ATP · 生涯红土统计",
+        "https://www.atptour.com/en/players/rafael-/n409/bio"
+      ],
+      [
+        "ATP · 红土赛事夺冠纪录",
+        "https://longform.atptour.com/rafael-nadal-retirement-longform-tribute/"
+      ],
+      [
+        "ATP · 马德里场地口径与巴塞罗那决赛",
+        "https://www.atptour.com/en/news/nadal-tsitsipas-barcelona-2021-sunday/"
+      ]
+    ]
+  },
+  "rivalries": [
+    {
+      "id": "federer",
+      "name": "罗杰·费德勒",
+      "en": "Roger Federer",
+      "wins": 24,
+      "losses": 16,
+      "matches": [
+        "rg-2006",
+        "wimbledon-2008",
+        "ao-2017"
+      ],
+      "url": "https://www.atptour.com/en/news/federer-nadal",
+      "surfaces": [
+        [
+          "红土",
+          14,
+          2
+        ],
+        [
+          "硬地",
+          9,
+          11
+        ],
+        [
+          "草地",
+          1,
+          3
+        ]
+      ],
+      "surfaceSource": "https://www.atptour.com/en/news/rafael-nadal-retirement-greatest-rivalries"
+    },
+    {
+      "id": "djokovic",
+      "name": "诺瓦克·德约科维奇",
+      "en": "Novak Djokovic",
+      "wins": 29,
+      "losses": 31,
+      "matches": [
+        "us-open-2010",
+        "ao-2012",
+        "rg-qf-2022"
+      ],
+      "url": "https://www.atptour.com/en/news/rivalries-nadal-djokovic",
+      "surfaces": [
+        [
+          "红土",
+          20,
+          9
+        ],
+        [
+          "硬地",
+          7,
+          20
+        ],
+        [
+          "草地",
+          2,
+          2
+        ]
+      ],
+      "surfaceSource": "https://www.atptour.com/-/media/d29b24e86a2f46f88a917fe5a73e5b1a.pdf"
+    }
+  ],
+  "matches": [
+    {
+      "id": "mallorca-2002",
+      "date": "2002-04-29",
+      "title": "15 岁，在家乡赢下巡回赛首战",
+      "event": "马略卡公开赛",
+      "round": "第一轮",
+      "surface": "红土",
+      "tags": [
+        "红土",
+        "里程碑"
+      ],
+      "opponent": "拉蒙·德尔加多",
+      "won": true,
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "拿到外卡的纳达尔在家乡马略卡出战，直落两盘击败巴拉圭选手德尔加多。15 岁零 10 个月时，他已在 ATP 巡回赛拿到首胜。",
+      "sources": [
+        [
+          "ATP · 最年轻的巡回赛胜者",
+          "https://www.atptour.com/-/media/files/media-guide/2022/2022-atp-media-guide-12-january.pdf"
+        ],
+        [
+          "首战日期与比分",
+          "https://www.tennis.com/news/articles/rafael-nadal-played-and-won-his-first-atp-match-on-this-day-20-years-ago"
+        ]
+      ]
+    },
+    {
+      "id": "miami-2004",
+      "date": "2004-03-28",
+      "title": "17 岁，首次交手击败费德勒",
+      "event": "迈阿密大师赛",
+      "round": "第三轮",
+      "surface": "硬地",
+      "tags": [
+        "里程碑"
+      ],
+      "opponent": "罗杰·费德勒",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "story": "尚未拿到巡回赛单打冠军的纳达尔，在两人首次交锋中击败世界第一费德勒。次年，两人又在迈阿密的决赛相遇。",
+      "sources": [
+        [
+          "ATP · 首次交手二十周年回顾",
+          "https://www.atptour.com/en/news/federer-nadal-miami-2004-20-year-anniversary"
+        ]
+      ],
+      "related": [
+        "看纳达尔与费德勒的交手",
+        "rivals/#rival-cards"
+      ]
+    },
+    {
+      "id": "sopot-2004",
+      "date": "2004-08-15",
+      "title": "索波特，生涯第一冠",
+      "event": "索波特公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "红土"
+      ],
+      "opponent": "何塞·阿卡苏索",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "18 岁的纳达尔在波兰索波特直落两盘击败阿卡苏索，拿到第一座巡回赛级单打冠军。",
+      "sources": [
+        [
+          "ATP · 首冠回顾",
+          "https://www.atptour.com/es/news/sopot-2004-aniversario-primer-titulo-nadal"
+        ]
+      ]
+    },
+    {
+      "id": "monte-carlo-2005",
+      "date": "2005-04-17",
+      "title": "蒙特卡洛，首座大师赛冠军",
+      "event": "蒙特卡洛大师赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "红土",
+        "里程碑"
+      ],
+      "opponent": "吉列尔莫·科里亚",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "story": "纳达尔从卫冕冠军科里亚手中先取两盘，第三盘没拿到一局，随后以 7–5 收下比赛。这是他第一座大师赛冠军，也是他在这里连续八届夺冠的起点。",
+      "sources": [
+        [
+          "ATP · 蒙特卡洛首冠回顾",
+          "https://www.atptour.com/en/news/nadal-monte-carlo-2005-title-flashback"
+        ]
+      ],
+      "related": [
+        "看蒙特卡洛冠军展柜",
+        "gallery/#title/2005-mc"
+      ]
+    },
+    {
+      "id": "rg-2005",
+      "date": "2005-06-05",
+      "title": "初登巴黎之巅",
+      "event": "法国公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土"
+      ],
+      "opponent": "马里亚诺·普埃尔塔",
+      "won": true,
+      "sets": [
+        [
+          6,
+          7,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "story": "19 岁的纳达尔首次参加法网。决赛首盘抢七失利后，他连赢三盘，拿下个人第一座大满贯单打冠军。",
+      "sources": [
+        [
+          "法网 · 首冠与比分",
+          "https://www.rolandgarros.com/fr-fr/article/rafael-nadal-chiffres-legende-victoire-14-roland-garros-22-grands-chelems"
+        ]
+      ]
+    },
+    {
+      "id": "rg-2006",
+      "date": "2006-06-11",
+      "title": "先丢一盘，仍在巴黎卫冕",
+      "event": "法国公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "经典对决"
+      ],
+      "opponent": "罗杰·费德勒",
+      "won": true,
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6,
+          4
+        ]
+      ],
+      "story": "费德勒以 6 比 1 先赢一盘。纳达尔在第二盘以同样比分扳平，再赢第三盘及第四盘抢七，连续第二年在法网捧杯。",
+      "sources": [
+        [
+          "法网 · 2006 年赛事回顾",
+          "https://www.rolandgarros.com/fr-fr/article/retour-vers-le-futur-2006-rafael-nadal-roger-federer-novak-djokovic-justine-henin-histoire-culture"
+        ]
+      ]
+    },
+    {
+      "id": "hamburg-2007",
+      "date": "2007-05-20",
+      "title": "81 场红土连胜在汉堡结束",
+      "event": "汉堡大师赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "红土",
+        "里程碑"
+      ],
+      "opponent": "罗杰·费德勒",
+      "won": false,
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "story": "纳达尔先赢一盘，费德勒随后两盘只让他拿到两局。这是费德勒第一次在红土击败纳达尔。几周后，纳达尔又在法网决赛战胜费德勒。",
+      "sources": [
+        [
+          "ATP · 汉堡冠军回顾",
+          "https://www.atptour.com/en/news/hamburg-2025-tournament-feature"
+        ]
+      ],
+      "related": [
+        "看红土连胜经过",
+        "clay/#clay-streak-title"
+      ]
+    },
+    {
+      "id": "wimbledon-2008",
+      "date": "2008-07-06",
+      "title": "温布尔登的五盘决赛",
+      "event": "温布尔登",
+      "round": "决赛",
+      "surface": "草地",
+      "tags": [
+        "经典对决"
+      ],
+      "opponent": "罗杰·费德勒",
+      "won": true,
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "story": "纳达尔先赢两盘，费德勒连赢两个抢七，把比赛拖入决胜盘。纳达尔以 9 比 7 拿下第五盘，用时 4 小时 48 分钟，首次夺得温网男单冠军。",
+      "sources": [
+        [
+          "温网 · 官方签表档案",
+          "https://assets.wimbledon.com/archive/draws/pdfs/players/c4bc02f2-3251-4c21-a8af-dbace516cd74_MS.pdf"
+        ],
+        [
+          "温网 · 赛事年鉴",
+          "https://www.wimbledon.com/pdf/2018_Wimbledon_Compendium.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "beijing-2008",
+      "date": "2008-08-17",
+      "title": "北京奥运会，男单金牌",
+      "event": "北京奥运会",
+      "round": "男单决赛",
+      "surface": "硬地",
+      "tags": [
+        "里程碑",
+        "奥运"
+      ],
+      "opponent": "费尔南多·冈萨雷斯",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "story": "半决赛击败德约科维奇后，纳达尔在决赛直落三盘战胜冈萨雷斯。这是他第一枚奥运金牌。次日，他首次升至 ATP 单打世界第一。",
+      "sources": [
+        [
+          "国际网联 · 纳达尔奥运生涯",
+          "https://www.itftennis.com/es/noticias-en-espa%C3%B1ol/noticias/rafa-nadal-leyenda-ol%C3%ADmpica/"
+        ],
+        [
+          "西班牙网协 · 北京奥运比分",
+          "https://www.rfet.es/index.php?Idioma=&Page=juegos-olimpicos-resultados"
+        ],
+        [
+          "ATP · 首次升至第一",
+          "https://www.atptour.com/es/news/primera-vez-de-nadal-como-numero-uno"
+        ]
+      ],
+      "related": [
+        "看北京金牌档案",
+        "gallery/#title/2008-bj"
+      ]
+    },
+    {
+      "id": "ao-2009",
+      "date": "2009-02-01",
+      "title": "两场五盘大战后，首夺澳网",
+      "event": "澳大利亚公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "里程碑"
+      ],
+      "opponent": "罗杰·费德勒",
+      "won": true,
+      "sets": [
+        [
+          7,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          6,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "story": "半决赛与沃达斯科打了 5 小时 14 分钟，纳达尔两天后又和费德勒打到决胜盘。第五盘以 6–2 收尾后，他夺得个人首座澳网冠军，也是第一位赢得澳网男单的西班牙球员。",
+      "sources": [
+        [
+          "澳网 · 2009 年夺冠回顾",
+          "https://ausopen.com/articles/features/ao-flashback-nadals-2009-title-winning-heroics"
+        ],
+        [
+          "澳网 · 男单决赛档案",
+          "https://ausopen.com/history/honour-roll/mens-singles"
+        ]
+      ],
+      "related": [
+        "看首座澳网冠军",
+        "gallery/#title/2009-ao"
+      ]
+    },
+    {
+      "id": "rg-2009-loss",
+      "date": "2009-05-31",
+      "title": "在巴黎的第一场败仗",
+      "event": "法国公开赛",
+      "round": "第四轮",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "里程碑"
+      ],
+      "opponent": "罗宾·索德林",
+      "won": false,
+      "sets": [
+        [
+          2,
+          6
+        ],
+        [
+          7,
+          6,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7,
+          2
+        ]
+      ],
+      "story": "此前四届法网全夺冠的纳达尔，在第四轮输给索德林。纳达尔拿下第二盘抢七，但索德林随即拿下第三盘，再用第四盘抢七结束比赛。两人次年在巴黎决赛重逢。",
+      "sources": [
+        [
+          "法网 · 索德林回顾 2009 年爆冷",
+          "https://www.rolandgarros.com/en-us/article/roland-garros-2018-soderling-rewinds-to-2009-to-reflect-on-ruling-rafael-nadal"
+        ]
+      ],
+      "related": [
+        "看次年决赛重逢",
+        "career/#match/rg-2010"
+      ]
+    },
+    {
+      "id": "rg-2010",
+      "date": "2010-06-06",
+      "title": "再遇索德林，夺回火枪手杯",
+      "event": "法国公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土"
+      ],
+      "opponent": "罗宾·索德林",
+      "won": true,
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "一年前让他首次在巴黎输球的索德林，这一次成了决赛对手。纳达尔直落三盘拿下法网第五冠，整届赛事未失一盘，也完成了当年三站红土大师赛加法网的横扫。",
+      "sources": [
+        [
+          "法网 · 历届夺冠路径",
+          "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=6"
+        ],
+        [
+          "ATP · 红土纪录",
+          "https://www.atptour.com/en/news/rafael-nadal-retirement-untouchable-records"
+        ]
+      ],
+      "related": [
+        "看 2010 年法网夺冠路径",
+        "paris/#path/2010"
+      ]
+    },
+    {
+      "id": "us-open-2010",
+      "date": "2010-09-13",
+      "title": "在纽约完成生涯全满贯",
+      "event": "美国公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "经典对决"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": true,
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "story": "原定周日的决赛因雨推迟到周一。纳达尔和德约科维奇各赢一盘后，拿下第三、第四盘，第一次夺得美网男单冠军，至此四项大满贯都已夺冠。",
+      "sources": [
+        [
+          "ATP · 纳达尔与德约科维奇交手回顾",
+          "https://www.atptour.com/en/news/rivalries-nadal-djokovic-21-to-30"
+        ]
+      ]
+    },
+    {
+      "id": "ao-2012",
+      "date": "2012-01-29",
+      "title": "墨尔本的五小时五十三分",
+      "event": "澳大利亚公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "经典对决"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": false,
+      "sets": [
+        [
+          7,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          7,
+          6,
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "story": "纳达尔赢下第四盘抢七，把决赛带进第五盘。决胜盘他曾以 4 比 2 领先，德约科维奇追了回来，最终以 7 比 5 夺冠。全场耗时 5 小时 53 分钟。",
+      "sources": [
+        [
+          "澳网 · 2012 年决赛回顾",
+          "https://ausopen.com/history/memorable-moments/2012-great-tennis-match-all-time"
+        ]
+      ]
+    },
+    {
+      "id": "indian-wells-2013",
+      "date": "2013-03-17",
+      "title": "复出后，再夺印第安维尔斯",
+      "event": "印第安维尔斯大师赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "复出"
+      ],
+      "opponent": "胡安·马丁·德尔波特罗",
+      "won": true,
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "缺席赛场八个月后，纳达尔于 2013 年 2 月在智利复出。一个月后，他在印第安维尔斯决赛先丢一盘，再连扳两盘，第三次夺得这项赛事冠军。",
+      "sources": [
+        [
+          "ATP · 2013 赛季回顾",
+          "https://www.atptour.com/en/news/rafael-nadal-retirement-best-seasons"
+        ],
+        [
+          "ATP · 官方赛果",
+          "https://www.atptour.com/en/scores/archive/indian-wells/404/2013/results"
+        ]
+      ]
+    },
+    {
+      "id": "rg-sf-2013",
+      "date": "2013-06-07",
+      "title": "巴黎半决赛，决胜盘 9–7",
+      "event": "法国公开赛",
+      "round": "半决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "复出"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": true,
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          7,
+          3
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "story": "德约科维奇拿下第四盘抢七，并在决胜盘先破发。纳达尔追回破发差距，最终以 9–7 结束这场 4 小时 37 分钟的半决赛。之后，他战胜费雷尔捧起第八座法网奖杯。",
+      "sources": [
+        [
+          "法网 · 半决赛完整回顾",
+          "https://www.rolandgarros.com/en-us/article/rg-archives-epic-match-nadal-djokovic-2013-semi-final"
+        ],
+        [
+          "法网 · 2013 年夺冠路径",
+          "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=11"
+        ]
+      ],
+      "related": [
+        "看 2013 年法网夺冠路径",
+        "paris/#path/2013"
+      ]
+    },
+    {
+      "id": "us-open-2013",
+      "date": "2013-09-09",
+      "title": "复出赛季再夺美网",
+      "event": "美国公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "复出",
+        "里程碑"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": true,
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "story": "继 2010、2011 年后，两人第三次在美网决赛相遇。纳达尔拿下第三、第四盘，夺得第二座美网冠军。他也在这一年收获十座巡回赛单打冠军，并以年终世界第一收官。",
+      "sources": [
+        [
+          "美网 · 纽约生涯回顾",
+          "https://www.usopen.org/en_US/news/articles/2017-09-08/2017-09-07_rafa_nyc_a_retrospective.html"
+        ],
+        [
+          "ATP · 最佳赛季回顾",
+          "https://www.atptour.com/en/news/rafael-nadal-retirement-best-seasons"
+        ]
+      ],
+      "related": [
+        "看 2013 年的冠军",
+        "gallery/#season/2013"
+      ]
+    },
+    {
+      "id": "ao-2017",
+      "date": "2017-01-29",
+      "title": "墨尔本重逢，决胜盘被逆转",
+      "event": "澳大利亚公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "经典对决"
+      ],
+      "opponent": "罗杰·费德勒",
+      "won": false,
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "story": "两人交替赢下前四盘。决胜盘，纳达尔率先破发并以 3 比 1 领先，费德勒连赢五局，夺得职业生涯第 18 座大满贯单打冠军。",
+      "sources": [
+        [
+          "澳网 · 2017 年决赛战报",
+          "https://ausopen.com/articles/match-report/federers-high-five"
+        ]
+      ]
+    },
+    {
+      "id": "rg-2017",
+      "date": "2017-06-11",
+      "title": "巴黎第十冠",
+      "event": "法国公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "经典对决"
+      ],
+      "opponent": "斯坦·瓦林卡",
+      "won": true,
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "story": "从 2014 年之后等了三年，纳达尔再次在巴黎捧杯。他在决赛直落三盘击败 2015 年法网冠军瓦林卡，整届赛事未失一盘。",
+      "sources": [
+        [
+          "ATP · 瓦林卡生涯回顾",
+          "https://www.atptour.com/en/news/wawrinka-40-feature-march-2025"
+        ],
+        [
+          "法网 · 夺冠纪录",
+          "https://www.rolandgarros.com/en-us/article/rafael-nadal-numbers-figures-14-roland-garros-records-clay-victories/"
+        ]
+      ]
+    },
+    {
+      "id": "rg-2018",
+      "date": "2018-06-10",
+      "title": "对阵蒂姆，法网第十一冠",
+      "event": "法国公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土"
+      ],
+      "opponent": "多米尼克·蒂姆",
+      "won": true,
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "story": "蒂姆首次打进大满贯决赛，纳达尔以三盘取胜。纳达尔整届只丢一盘，那一盘是在八强赛对施瓦茨曼时丢掉的。第二年，蒂姆再次成为他的法网决赛对手。",
+      "sources": [
+        [
+          "法网 · 第十一冠决赛战报",
+          "https://www.rolandgarros.com/en-us/article/roland-garros-2018-unstoppable-rafael-nadal-11th-title"
+        ],
+        [
+          "法网 · 2018 年逐轮赛果",
+          "https://www.rolandgarros.com/en-us/photo-gallery/rafael-nadal-22-grand-slam-titles-pictures?photo=16"
+        ]
+      ],
+      "related": [
+        "看 2018 年法网夺冠路径",
+        "paris/#path/2018"
+      ]
+    },
+    {
+      "id": "us-open-2019",
+      "date": "2019-09-08",
+      "title": "纽约挡住逆转，赢下第四座美网",
+      "event": "美国公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "里程碑"
+      ],
+      "opponent": "丹尼尔·梅德韦杰夫",
+      "won": true,
+      "sets": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "story": "纳达尔两盘领先后，首次打进大满贯决赛的梅德韦杰夫连追两盘。决胜盘纳达尔守住领先，以 6–4 收尾，拿到第四座美网和个人第十九座大满贯。这是两人 2022 年澳网五盘决赛的前一场大满贯决赛交锋。",
+      "sources": [
+        [
+          "美网 · 决赛战报",
+          "https://www.usopen.org/en_US/news/articles/2019-09-08/rafael_nadal_defeats_daniil_medvedev_in_fiveset_2019_us_open_final.html"
+        ]
+      ],
+      "related": [
+        "看两人 2022 年澳网再战",
+        "classics/#match/ao-2022"
+      ]
+    },
+    {
+      "id": "davis-2019",
+      "date": "2019-11-24",
+      "title": "在马德里为西班牙锁定戴维斯杯",
+      "event": "戴维斯杯",
+      "round": "决赛 · 第二场单打",
+      "surface": "室内硬地",
+      "tags": [
+        "里程碑"
+      ],
+      "opponent": "丹尼斯·沙波瓦洛夫",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          6,
+          7
+        ]
+      ],
+      "story": "包蒂斯塔·阿古特赢下首场单打后，纳达尔在第二场击败沙波瓦洛夫，西班牙以 2–0 战胜加拿大。这是纳达尔在该届戴维斯杯的第八场胜利，包含五场单打和三场双打。",
+      "sources": [
+        [
+          "国际网联 · 决赛与战绩",
+          "https://www.itftennis.com/en/news-and-media/articles/nadal-unforgettable-run-to-victory-in-madrid/"
+        ],
+        [
+          "戴维斯杯 · 历届冠军",
+          "https://www.daviscup.com/en/previous-champions"
+        ]
+      ]
+    },
+    {
+      "id": "rg-2020",
+      "date": "2020-10-11",
+      "title": "巴黎第十三冠，追平二十座大满贯",
+      "event": "法国公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "里程碑"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": true,
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "story": "在改到秋季举行的法网上，纳达尔从首轮到决赛一盘未失。决赛直落三盘击败德约科维奇，赢下在巴黎的第 100 场胜利，也在当时追平费德勒的 20 座大满贯男单冠军。",
+      "sources": [
+        [
+          "法网 · 决赛战报",
+          "https://www.rolandgarros.com/en-us/article/rg2020-men-final-report-djokovic-nadal"
+        ],
+        [
+          "法网 · 赛事回顾",
+          "https://www.rolandgarros.com/en-us/article/2020-rewind-roland-garros-rafael-nadal-retains-title"
+        ]
+      ],
+      "related": [
+        "看 2020 年法网夺冠路径",
+        "paris/#path/2020"
+      ]
+    },
+    {
+      "id": "barcelona-2021",
+      "date": "2021-04-25",
+      "title": "救回冠军点，巴塞罗那第十二冠",
+      "event": "巴塞罗那公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "红土",
+        "经典对决"
+      ],
+      "opponent": "斯特凡诺斯·西西帕斯",
+      "won": true,
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          7,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "story": "西西帕斯赢下第二盘抢七，决胜盘一度握有冠军点。纳达尔救回那一分，最终以 7 比 5 结束第三盘，在巴塞罗那第十二次夺冠。",
+      "sources": [
+        [
+          "ATP · 2021 年巴塞罗那决赛战报",
+          "https://www.atptour.com/en/news/nadal-tsitsipas-barcelona-2021-sunday/"
+        ]
+      ]
+    },
+    {
+      "id": "ao-2022",
+      "date": "2022-01-30",
+      "title": "从落后两盘到第 21 座大满贯",
+      "event": "澳大利亚公开赛",
+      "round": "决赛",
+      "surface": "硬地",
+      "tags": [
+        "复出",
+        "经典对决"
+      ],
+      "opponent": "丹尼尔·梅德韦杰夫",
+      "won": true,
+      "sets": [
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "story": "纳达尔因脚伤结束了 2021 赛季。重返大满贯赛场后，他在澳网决赛先输两盘，随后连扳三盘，在墨尔本拿下生涯第 21 座大满贯男单冠军。",
+      "sources": [
+        [
+          "澳网 · 2022 年决赛战报",
+          "https://ausopen.com/articles/match-report/alone-top-nadal-wins-record-21st-major-singles-title"
+        ]
+      ]
+    },
+    {
+      "id": "rg-qf-2022",
+      "date": "2022-05-31",
+      "title": "巴黎深夜，再战德约科维奇",
+      "event": "法国公开赛",
+      "round": "四分之一决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "经典对决"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": true,
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          6,
+          4
+        ]
+      ],
+      "story": "第四盘以 2 比 5 落后时，纳达尔追回比分，并在抢七中结束比赛。这场四分之一决赛打了 4 小时 12 分钟，在当地时间午夜之后落幕。",
+      "sources": [
+        [
+          "法网 · 比赛中心",
+          "https://www.rolandgarros.com/en-us/matches/2022/SM004/"
+        ],
+        [
+          "法网 · 当日战报",
+          "https://www.rolandgarros.com/en-us/article/rg2022-day-10-live-fernandez-gauff-alcaraz-nadal-djokovic"
+        ]
+      ]
+    },
+    {
+      "id": "rg-2022",
+      "date": "2022-06-05",
+      "title": "巴黎第十四冠",
+      "event": "法国公开赛",
+      "round": "决赛",
+      "surface": "红土",
+      "tags": [
+        "法网",
+        "红土",
+        "经典对决"
+      ],
+      "opponent": "卡斯珀·鲁德",
+      "won": true,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "story": "纳达尔连续赢下三盘，击败首次打进大满贯决赛的鲁德。距离第一次在巴黎夺冠正好 17 年，这座奖杯也是他的第 22 座大满贯男单冠军。",
+      "sources": [
+        [
+          "法网 · 第十四冠战报",
+          "https://www.rolandgarros.com/en-us/article/nadal-reigns-supreme-with-14th-roland-garros-title-rg2022"
+        ]
+      ]
+    },
+    {
+      "id": "brisbane-2024",
+      "date": "2024-01-02",
+      "title": "近一年后，在布里斯班重返单打赛场",
+      "event": "布里斯班国际赛",
+      "round": "第一轮",
+      "surface": "硬地",
+      "tags": [
+        "复出"
+      ],
+      "opponent": "多米尼克·蒂姆",
+      "won": true,
+      "sets": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "story": "距离上一场巡回赛单打隔了 349 天，纳达尔在布里斯班以两盘击败蒂姆。他在同一站打进八强，但负于乔丹·汤普森，随后缺席澳网。",
+      "sources": [
+        [
+          "ATP · 复出首场战报",
+          "https://www.atptour.com/en/news/thiem-nadal-brisbane-2024-tuesday"
+        ],
+        [
+          "ATP · 布里斯班八强战报",
+          "https://www.atptour.com/en/news/nadal-thompson-brisbane-2024-friday"
+        ],
+        [
+          "ATP · 生涯伤病与参赛记录",
+          "https://www.atptour.com/en/players/rafael-nadal/n409/bio"
+        ]
+      ]
+    },
+    {
+      "id": "paris-olympics-2024",
+      "date": "2024-07-29",
+      "title": "巴黎奥运会，与德约科维奇第 60 次交锋",
+      "event": "巴黎奥运会",
+      "round": "男单第二轮",
+      "surface": "红土",
+      "tags": [
+        "红土",
+        "奥运"
+      ],
+      "opponent": "诺瓦克·德约科维奇",
+      "won": false,
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "story": "回到菲利普·夏蒂埃球场，纳达尔第二盘曾从 0–4 追到 4–4，但德约科维奇随后再破发并保发取胜。两人的巡回赛级交手纪录最终停在纳达尔 29 胜、31 负。",
+      "sources": [
+        [
+          "ATP · 巴黎奥运会第二轮战报",
+          "https://www.atptour.com/en/news/djokovic-nadal-paris-olympics-2024-monday"
+        ]
+      ],
+      "related": [
+        "看与德约科维奇的交手",
+        "rivals/#rival-cards"
+      ]
+    },
+    {
+      "id": "davis-2024",
+      "date": "2024-11-19",
+      "title": "在西班牙打完最后一场",
+      "event": "戴维斯杯",
+      "round": "四分之一决赛 · 单打",
+      "surface": "室内硬地",
+      "tags": [],
+      "opponent": "博蒂克·范德赞德舒尔普",
+      "won": false,
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "story": "纳达尔在马拉加代表西班牙出战，直落两盘失利。西班牙随后以 1 比 2 输给荷兰，这场单打成为他职业生涯的最后一场正式比赛。",
+      "sources": [
+        [
+          "ATP · 最后一场单打",
+          "https://www.atptour.com/en/news/nadal-vdz-davis-cup-2024-tuesday"
+        ],
+        [
+          "ATP · 戴维斯杯团体赛果",
+          "https://www.atptour.com/en/news/spain-netherlands-davis-cup-2024-tuesday"
+        ]
+      ]
+    }
+  ],
+  "careerRecords": {
+    "masters": 36,
+    "noOneWeeks": 209,
+    "topTenWeeks": 912,
+    "yearEndNoOne": [
+      2008,
+      2010,
+      2013,
+      2017,
+      2019
+    ],
+    "sources": {
+      "masters": "https://www.atptour.com/en/news/atp-masters-1000-records-tournaments-stats",
+      "retirement": "https://www.atptour.com/en/news/rafael-nadal-retirement-press-release",
+      "ranking": "https://www.atptour.com/en/news/nadal-number-one-profile",
+      "clay": "https://www.atptour.com/en/news/rafael-nadal-retirement-untouchable-records",
+      "olympicDoubles": "https://www.daviscup.com/es/noticias/marc-lopez-el-tenista-que-se-bano-en-oro-en-rio-2016"
+    }
+  },
+  "championshipSources": {
+    "archive": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+    "guide": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf"
+  },
+  "championships": [
+    {
+      "id": "2004-so",
+      "year": 2004,
+      "event": "索波特",
+      "en": "Sopot",
+      "surface": "红土",
+      "major": false,
+      "match": "sopot-2004",
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2004"
+    },
+    {
+      "id": "2005-aq",
+      "year": 2005,
+      "event": "阿卡普尔科",
+      "en": "Acapulco",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-ba",
+      "year": 2005,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-bs",
+      "year": 2005,
+      "event": "博斯塔德",
+      "en": "Båstad",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-be",
+      "year": 2005,
+      "event": "北京·中国公开赛",
+      "en": "Beijing",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-cs",
+      "year": 2005,
+      "event": "科斯塔杜绍伊皮",
+      "en": "Costa do Sauipe",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-d05",
+      "year": 2005,
+      "event": "马德里",
+      "en": "Madrid",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": "室内硬地。纳达尔的另外四座马德里冠军来自红土赛场。",
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-mc",
+      "year": 2005,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-mo",
+      "year": 2005,
+      "event": "加拿大·蒙特利尔",
+      "en": "Montreal",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-pa",
+      "year": 2005,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": "rg-2005",
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-ro",
+      "year": 2005,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2005-st",
+      "year": 2005,
+      "event": "斯图加特",
+      "en": "Stuttgart",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "id": "2006-ba",
+      "year": 2006,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2006"
+    },
+    {
+      "id": "2006-du",
+      "year": 2006,
+      "event": "迪拜",
+      "en": "Dubai",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2006"
+    },
+    {
+      "id": "2006-mc",
+      "year": 2006,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2006"
+    },
+    {
+      "id": "2006-pa",
+      "year": 2006,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": "rg-2006",
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2006"
+    },
+    {
+      "id": "2006-ro",
+      "year": 2006,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2006"
+    },
+    {
+      "id": "2007-ba",
+      "year": 2007,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2007"
+    },
+    {
+      "id": "2007-iw",
+      "year": 2007,
+      "event": "印第安维尔斯",
+      "en": "Indian Wells",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2007"
+    },
+    {
+      "id": "2007-mc",
+      "year": 2007,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2007"
+    },
+    {
+      "id": "2007-pa",
+      "year": 2007,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2007"
+    },
+    {
+      "id": "2007-ro",
+      "year": 2007,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2007"
+    },
+    {
+      "id": "2007-st",
+      "year": 2007,
+      "event": "斯图加特",
+      "en": "Stuttgart",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2007"
+    },
+    {
+      "id": "2008-ba",
+      "year": 2008,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2008-bj",
+      "year": 2008,
+      "event": "北京奥运会男单",
+      "en": "Beijing Olympics",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": "这是北京奥运会男单金牌，也计入 ATP 巡回赛级单打冠军总数。",
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2008-ha",
+      "year": 2008,
+      "event": "汉堡",
+      "en": "Hamburg",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2008-mc",
+      "year": 2008,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2008-qu",
+      "year": 2008,
+      "event": "女王俱乐部",
+      "en": "Queen’s Club",
+      "surface": "草地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2008-pa",
+      "year": 2008,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2008-ca08",
+      "year": 2008,
+      "event": "加拿大·多伦多",
+      "en": "Toronto",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2008-wi",
+      "year": 2008,
+      "event": "温布尔登",
+      "en": "Wimbledon",
+      "surface": "草地",
+      "major": true,
+      "match": "wimbledon-2008",
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "id": "2009-ao",
+      "year": 2009,
+      "event": "澳大利亚公开赛",
+      "en": "Australian Open",
+      "surface": "硬地",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2009"
+    },
+    {
+      "id": "2009-ba",
+      "year": 2009,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2009"
+    },
+    {
+      "id": "2009-iw",
+      "year": 2009,
+      "event": "印第安维尔斯",
+      "en": "Indian Wells",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2009"
+    },
+    {
+      "id": "2009-mc",
+      "year": 2009,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2009"
+    },
+    {
+      "id": "2009-ro",
+      "year": 2009,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2009"
+    },
+    {
+      "id": "2010-md",
+      "year": 2010,
+      "event": "马德里",
+      "en": "Madrid",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "id": "2010-mc",
+      "year": 2010,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "id": "2010-pa",
+      "year": 2010,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "id": "2010-ro",
+      "year": 2010,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "id": "2010-tk",
+      "year": 2010,
+      "event": "东京",
+      "en": "Tokyo",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "id": "2010-us",
+      "year": 2010,
+      "event": "美国公开赛",
+      "en": "US Open",
+      "surface": "硬地",
+      "major": true,
+      "match": "us-open-2010",
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "id": "2010-wi",
+      "year": 2010,
+      "event": "温布尔登",
+      "en": "Wimbledon",
+      "surface": "草地",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "id": "2011-ba",
+      "year": 2011,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2011"
+    },
+    {
+      "id": "2011-mc",
+      "year": 2011,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2011"
+    },
+    {
+      "id": "2011-pa",
+      "year": 2011,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2011"
+    },
+    {
+      "id": "2012-ba",
+      "year": 2012,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2012"
+    },
+    {
+      "id": "2012-mc",
+      "year": 2012,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2012"
+    },
+    {
+      "id": "2012-pa",
+      "year": 2012,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2012"
+    },
+    {
+      "id": "2012-ro",
+      "year": 2012,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2012"
+    },
+    {
+      "id": "2013-aq",
+      "year": 2013,
+      "event": "阿卡普尔科",
+      "en": "Acapulco",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-ba",
+      "year": 2013,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-ci",
+      "year": 2013,
+      "event": "辛辛那提",
+      "en": "Cincinnati",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-iw",
+      "year": 2013,
+      "event": "印第安维尔斯",
+      "en": "Indian Wells",
+      "surface": "硬地",
+      "major": false,
+      "match": "indian-wells-2013",
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-md",
+      "year": 2013,
+      "event": "马德里",
+      "en": "Madrid",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-mc13",
+      "year": 2013,
+      "event": "加拿大·蒙特利尔",
+      "en": "Montreal",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-pa",
+      "year": 2013,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-ro",
+      "year": 2013,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-sp",
+      "year": 2013,
+      "event": "圣保罗",
+      "en": "São Paulo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2013-us",
+      "year": 2013,
+      "event": "美国公开赛",
+      "en": "US Open",
+      "surface": "硬地",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2013"
+    },
+    {
+      "id": "2014-do",
+      "year": 2014,
+      "event": "多哈",
+      "en": "Doha",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2014"
+    },
+    {
+      "id": "2014-md",
+      "year": 2014,
+      "event": "马德里",
+      "en": "Madrid",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2014"
+    },
+    {
+      "id": "2014-ri",
+      "year": 2014,
+      "event": "里约热内卢公开赛",
+      "en": "Rio de Janeiro",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2014"
+    },
+    {
+      "id": "2014-pa",
+      "year": 2014,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2014"
+    },
+    {
+      "id": "2015-bu",
+      "year": 2015,
+      "event": "布宜诺斯艾利斯",
+      "en": "Buenos Aires",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2015"
+    },
+    {
+      "id": "2015-ha",
+      "year": 2015,
+      "event": "汉堡",
+      "en": "Hamburg",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2015"
+    },
+    {
+      "id": "2015-sg",
+      "year": 2015,
+      "event": "斯图加特",
+      "en": "Stuttgart",
+      "surface": "草地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2015"
+    },
+    {
+      "id": "2016-ba",
+      "year": 2016,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2016"
+    },
+    {
+      "id": "2016-mc",
+      "year": 2016,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2016"
+    },
+    {
+      "id": "2017-ba",
+      "year": 2017,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2017"
+    },
+    {
+      "id": "2017-be",
+      "year": 2017,
+      "event": "北京·中国公开赛",
+      "en": "Beijing",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2017"
+    },
+    {
+      "id": "2017-md",
+      "year": 2017,
+      "event": "马德里",
+      "en": "Madrid",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2017"
+    },
+    {
+      "id": "2017-mc",
+      "year": 2017,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2017"
+    },
+    {
+      "id": "2017-pa",
+      "year": 2017,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": "rg-2017",
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2017"
+    },
+    {
+      "id": "2017-us",
+      "year": 2017,
+      "event": "美国公开赛",
+      "en": "US Open",
+      "surface": "硬地",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2017"
+    },
+    {
+      "id": "2018-ba",
+      "year": 2018,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2018"
+    },
+    {
+      "id": "2018-mc",
+      "year": 2018,
+      "event": "蒙特卡洛",
+      "en": "Monte-Carlo",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2018"
+    },
+    {
+      "id": "2018-pa",
+      "year": 2018,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2018"
+    },
+    {
+      "id": "2018-ro",
+      "year": 2018,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2018"
+    },
+    {
+      "id": "2018-ca08",
+      "year": 2018,
+      "event": "加拿大·多伦多",
+      "en": "Toronto",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2018"
+    },
+    {
+      "id": "2019-mc13",
+      "year": 2019,
+      "event": "加拿大·蒙特利尔",
+      "en": "Montreal",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2019"
+    },
+    {
+      "id": "2019-pa",
+      "year": 2019,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2019"
+    },
+    {
+      "id": "2019-ro",
+      "year": 2019,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2019"
+    },
+    {
+      "id": "2019-us",
+      "year": 2019,
+      "event": "美国公开赛",
+      "en": "US Open",
+      "surface": "硬地",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2019"
+    },
+    {
+      "id": "2020-aq",
+      "year": 2020,
+      "event": "阿卡普尔科",
+      "en": "Acapulco",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2020"
+    },
+    {
+      "id": "2020-pa",
+      "year": 2020,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2020"
+    },
+    {
+      "id": "2021-ba",
+      "year": 2021,
+      "event": "巴塞罗那",
+      "en": "Barcelona",
+      "surface": "红土",
+      "major": false,
+      "match": "barcelona-2021",
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2021"
+    },
+    {
+      "id": "2021-ro",
+      "year": 2021,
+      "event": "罗马",
+      "en": "Rome",
+      "surface": "红土",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2021"
+    },
+    {
+      "id": "2022-aq",
+      "year": 2022,
+      "event": "阿卡普尔科",
+      "en": "Acapulco",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2022"
+    },
+    {
+      "id": "2022-ao",
+      "year": 2022,
+      "event": "澳大利亚公开赛",
+      "en": "Australian Open",
+      "surface": "硬地",
+      "major": true,
+      "match": "ao-2022",
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2022"
+    },
+    {
+      "id": "2022-me",
+      "year": 2022,
+      "event": "墨尔本夏季系列赛",
+      "en": "Melbourne Summer Set",
+      "surface": "硬地",
+      "major": false,
+      "match": null,
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2022"
+    },
+    {
+      "id": "2022-pa",
+      "year": 2022,
+      "event": "法国公开赛",
+      "en": "Roland-Garros",
+      "surface": "红土",
+      "major": true,
+      "match": "rg-2022",
+      "note": null,
+      "source": "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals",
+      "results": "https://www.atptour.com/en/scores/results-archive?year=2022"
+    }
+  ],
+  "honours": [
+    {
+      "name": "双打 · 11 冠",
+      "text": "包括 2016 年里约奥运会男双金牌，与马克·洛佩斯搭档。",
+      "sources": [
+        [
+          "ATP · 双打统计",
+          "https://www.atptour.com/-/media/files/media-guide/2020/2020-atp-media-guide-player-bios-l-to-q.pdf#page=107"
+        ],
+        [
+          "戴维斯杯 · 里约男双回顾",
+          "https://www.daviscup.com/es/noticias/marc-lopez-el-tenista-que-se-bano-en-oro-en-rio-2016"
+        ]
+      ]
+    },
+    {
+      "name": "戴维斯杯 · 5 个夺冠赛季",
+      "text": "西班牙在纳达尔参赛的 2004、2008、2009、2011、2019 年夺冠。2008 年他未出战决赛，ITF 退役报道将其个人冠军记为 4 次。",
+      "sources": [
+        [
+          "戴维斯杯 · 历届冠军",
+          "https://www.daviscup.com/en/previous-champions"
+        ],
+        [
+          "戴维斯杯 · 纳达尔参赛回顾",
+          "https://legacy-daviscup.itftennis.com/en/news/334897.aspx"
+        ],
+        [
+          "ITF · 个人冠军统计",
+          "https://www.itftennis.com/en/news-and-media/articles/end-of-an-era-nadal-to-retire-at-this-year-s-davis-cup-final-8/"
+        ]
+      ]
+    }
+  ],
+  "doubles": [
+    {
+      "year": 2003,
+      "event": "乌马格",
+      "partner": "Álex López Morón",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2003"
+    },
+    {
+      "year": 2004,
+      "event": "金奈",
+      "partner": "Tommy Robredo",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2004"
+    },
+    {
+      "year": 2005,
+      "event": "多哈",
+      "partner": "Albert Costa",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2005"
+    },
+    {
+      "year": 2008,
+      "event": "蒙特卡洛",
+      "partner": "Tommy Robredo",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2008"
+    },
+    {
+      "year": 2009,
+      "event": "多哈",
+      "partner": "Marc López",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2009"
+    },
+    {
+      "year": 2010,
+      "event": "印第安维尔斯",
+      "partner": "Marc López",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2010"
+    },
+    {
+      "year": 2011,
+      "event": "多哈",
+      "partner": "Marc López",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2011"
+    },
+    {
+      "year": 2012,
+      "event": "印第安维尔斯",
+      "partner": "Marc López",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2012"
+    },
+    {
+      "year": 2015,
+      "event": "多哈",
+      "partner": "Juan Mónaco",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2015"
+    },
+    {
+      "year": 2016,
+      "event": "里约奥运会男双",
+      "partner": "Marc López",
+      "source": "https://www.daviscup.com/es/noticias/marc-lopez-el-tenista-que-se-bano-en-oro-en-rio-2016"
+    },
+    {
+      "year": 2016,
+      "event": "北京·中国公开赛",
+      "partner": "Pablo Carreño Busta",
+      "source": "https://www.atptour.com/en/scores/results-archive?year=2016"
+    }
+  ],
+  "trophies": {
+    "pa": {
+      "image": "assets/trophies/pa.svg",
+      "name": "火枪手杯",
+      "credit": "Leovilok",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Coupe_des_Mousquetaires_%28French_Open_-_Gentlemen%27s_single%29.svg"
+    },
+    "wi": {
+      "image": "assets/trophies/wi.svg",
+      "name": "温布尔登男单冠军奖杯",
+      "credit": "Flappiefh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Trophy_%28Wimbledon_-_Gentlemen%27s_single%29.svg"
+    },
+    "ao": {
+      "image": "assets/trophies/ao.svg",
+      "name": "诺曼·布鲁克斯挑战杯",
+      "credit": "Leovilok",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Norman_Brookes_Challenge_Cup_%28Australian_Open_-_Gentlemen%27s_single%29.svg"
+    },
+    "us": {
+      "image": "assets/trophies/us.svg",
+      "name": "美国公开赛男单冠军奖杯",
+      "credit": "Flappiefh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:US_Open_Trophy_%28US_Open_-_Gentlemen%27s_single%29.svg"
+    }
+  },
+  "matchStories": {
+    "rg-2006": {
+      "context": "20 岁的卫冕冠军纳达尔，遇上了已经连赢前三项大满贯的世界第一费德勒。两人当年已在蒙特卡洛和罗马的决赛交手，两次都由纳达尔取胜。",
+      "moments": [
+        [
+          "第 1 盘 · 1–6",
+          "费德勒先声夺人",
+          "费德勒很快拿下首盘。他距离补齐当时唯一缺少的法网冠军，只剩两盘。"
+        ],
+        [
+          "第 2 盘 · 6–1",
+          "从 0–40 追回一个接发球局",
+          "第二局，费德勒发球时一度以 40–0 领先，纳达尔却反过来完成破发，并以同样的 6–1 扳平盘分。随后他再以 6–4 拿下第三盘。"
+        ],
+        [
+          "第 4 盘 · 7–6 (4)",
+          "发球胜赛局失守，抢七收尾",
+          "纳达尔在 5–4 发球胜赛时被回破。比赛进入抢七后，他只让费德勒拿到 4 分，以正手截击结束比赛。"
+        ]
+      ],
+      "impact": "纳达尔在巴黎成功卫冕，前两次参赛都拿到了冠军。这也是两人首次在大满贯决赛相遇。",
+      "sources": [
+        [
+          "法网 · 2006 年赛事回顾",
+          "https://www.rolandgarros.com/fr-fr/article/retour-vers-le-futur-2006-rafael-nadal-roger-federer-novak-djokovic-justine-henin-histoire-culture"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "官方集锦",
+          "publisher": "法网",
+          "url": "https://www.rolandgarros.com/en-us/video/2006-first-nadal-federer-final-at-roland-garros"
+        }
+      ]
+    },
+    "wimbledon-2008": {
+      "context": "费德勒已在温网连夺五届男单冠军，其中 2006、2007 年都是在决赛击败纳达尔。22 岁的纳达尔带着同年法网冠军回到中央球场，第三次在草地决赛挑战他。",
+      "moments": [
+        [
+          "前两盘 · 6–4、6–4",
+          "从 0–3 追回第二盘",
+          "纳达尔先拿下首盘，第二盘一度 0–3 落后，仍再赢一盘，将盘分带到 2–0。"
+        ],
+        [
+          "第 3、4 盘 · 两次抢七",
+          "费德勒救下两个冠军点",
+          "费德勒先以 7–5 赢下第三盘抢七。第四盘抢七中，他挽救两个冠军点，其中一次以反手直线穿越得分，最后以 10–8 把决赛拖进第五盘。"
+        ],
+        [
+          "决胜盘 · 2–2",
+          "雨停后继续打长盘",
+          "雨在第五盘 2–2 时再次打断比赛。当年的决胜盘没有抢七，双方回到球场后一直打到 7–7。"
+        ],
+        [
+          "决胜盘 · 9–7",
+          "第 15 局破发，随后保发",
+          "纳达尔在 7–7 时破发，取得 8–7 领先。他在随后的发球局兑现本场第四个冠军点，在暮色中拿下首座温网冠军。"
+        ]
+      ],
+      "impact": "全场比赛用时 4 小时 48 分钟。纳达尔结束了费德勒的温网五连冠，并在同一年夺得法网和温网男单冠军。",
+      "sources": [
+        [
+          "温网 · 2008 年官方签表",
+          "https://assets.wimbledon.com/archive/draws/pdfs/draws/2008_MS_A4.pdf"
+        ],
+        [
+          "ATP · 交手经过",
+          "https://www.atptour.com/en/news/rivalries-federer-nadal-11-to-20"
+        ],
+        [
+          "温网 · 第四盘抢七录像",
+          "https://www.youtube.com/watch?v=YEMBXNmOTOw"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "全场回放",
+          "publisher": "温网",
+          "youtube": "mHsg2M25PzY",
+          "url": "https://www.youtube.com/watch?v=mHsg2M25PzY"
+        },
+        {
+          "kind": "第四盘抢七",
+          "publisher": "温网",
+          "youtube": "YEMBXNmOTOw",
+          "url": "https://www.youtube.com/watch?v=YEMBXNmOTOw"
+        }
+      ]
+    },
+    "us-open-2010": {
+      "context": "24 岁的纳达尔已经拿过澳网、法网和温网，美网是他生涯全满贯缺少的一站。首进美网决赛的他遇上三号种子德约科维奇，比赛因雨推迟到周一。",
+      "moments": [
+        [
+          "第 1 盘 · 6–4",
+          "纳达尔先占优势",
+          "纳达尔以一个破发优势拿下首盘。两人此前的三次交手均由德约科维奇获胜。"
+        ],
+        [
+          "第 2 盘 · 4–4、30–30",
+          "雨再度打断决赛",
+          "双方打到第二盘 4–4、局内 30–30 时停赛近两小时。恢复后，德约科维奇以 7–5 拿下第二盘。"
+        ],
+        [
+          "第 3、4 盘 · 6–4、6–2",
+          "连下两盘完成全满贯",
+          "盘分来到 1–1 后，纳达尔赢下第三盘，第四盘只让对手拿到两局，在纽约第一次捧杯。"
+        ]
+      ],
+      "impact": "纳达尔成为第七位完成生涯全满贯的男单球员。这也是两人三次美网决赛交锋的第一场，随后在 2011 和 2013 年两度重逢。",
+      "sources": [
+        [
+          "ATP · 大满贯决赛交手回顾",
+          "https://www.atptour.com/en/news/djokovic-nadal-rivalry-grand-slam-finals"
+        ],
+        [
+          "美网 · 2010 年决赛录像",
+          "https://www.usopen.org/amp/en_US/news/articles/2020-06-11/full_match_video_rafael_nadal_vs_novak_djokovic_2010_us_open_mens_singles_final.html"
+        ],
+        [
+          "美网 · 纳达尔纽约回顾",
+          "https://www.usopen.org/en_US/news/articles/2017-09-08/2017-09-07_rafa_nyc_a_retrospective.html"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "全场回放",
+          "publisher": "美网",
+          "url": "https://www.usopen.org/amp/en_US/news/articles/2020-06-11/full_match_video_rafael_nadal_vs_novak_djokovic_2010_us_open_mens_singles_final.html"
+        }
+      ]
+    },
+    "ao-2012": {
+      "context": "世界第一德约科维奇与世界第二纳达尔在罗德·拉沃尔球场争冠。此前两项大满贯的男单决赛，他们已在温布尔登和纽约连续相遇，赢球的都是德约科维奇。",
+      "moments": [
+        [
+          "前三盘 · 7–5、4–6、2–6",
+          "先赢首盘，随后被反超",
+          "纳达尔拿下首盘，德约科维奇连扳两盘，将纳达尔逼到再输一盘就结束比赛的局面。"
+        ],
+        [
+          "第 4 盘 · 7–6 (5)",
+          "抢七将比赛续入第五盘",
+          "纳达尔在第四盘抢七以 7–5 取胜。两人盘分回到 2–2。"
+        ],
+        [
+          "决胜盘 · 4–2、30–15",
+          "反手穿越出界，破发优势被追平",
+          "纳达尔距离保发拉开到 5–2 还差两分，却将一个反手穿越打出界。德约科维奇随后完成回破。来到 5–5 后，他又一次破发，并以 7–5 结束决赛。"
+        ]
+      ],
+      "impact": "比赛在当地时间凌晨 1:37 结束，用时 5 小时 53 分钟，创下大满贯决赛时长纪录。颁奖时两位球员一度需要坐下休息。",
+      "sources": [
+        [
+          "澳网 · 赛事档案",
+          "https://ausopen.com/history/memorable-moments/2012-great-tennis-match-all-time"
+        ],
+        [
+          "ATP · 决胜盘经过",
+          "https://www.atptour.com/en/news/rafael-nadal-retirement-memorable-matches"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "全场回放",
+          "publisher": "澳网",
+          "youtube": "xNbXf4-BSSA",
+          "url": "https://www.youtube.com/watch?v=xNbXf4-BSSA"
+        },
+        {
+          "kind": "加长集锦",
+          "publisher": "澳网",
+          "youtube": "IwBCCvWRoFQ",
+          "url": "https://www.youtube.com/watch?v=IwBCCvWRoFQ"
+        }
+      ]
+    },
+    "ao-2017": {
+      "context": "两人再一次在墨尔本争冠。费德勒已有约四年半未赢下大满贯，且自 2007 年温网后未在大满贯击败纳达尔。",
+      "moments": [
+        [
+          "第 1、2 盘 · 4–6、6–3",
+          "反复冲击费德勒的单反",
+          "费德勒以主动接发拿到首盘的关键破发。第二盘纳达尔用上旋正手压向费德勒反手，抢先破发，一度以 4–0 领先。"
+        ],
+        [
+          "第 3、4 盘 · 1–6、6–3",
+          "两人交替控制比赛",
+          "第三盘开局，费德勒救回三个破发点，随后以 6–1 再度领先。纳达尔在第四盘破发拉开比分，把比赛带到决胜盘。"
+        ],
+        [
+          "决胜盘 · 从 3–1 到 3–6",
+          "费德勒连赢五局",
+          "纳达尔一上来就破发，取得 3–1 领先。费德勒回破追到 3–3，又在第八局完成第二次破发，最终以一记正手制胜分兑现第二个冠军点。"
+        ]
+      ],
+      "impact": "费德勒赢得第 18 座大满贯男单冠军，也第一次在澳网击败纳达尔。",
+      "sources": [
+        [
+          "澳网 · 决赛战报",
+          "https://ausopen.com/articles/match-report/federers-high-five"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "全场回放",
+          "publisher": "澳网",
+          "youtube": "KTCDxjJvs2U",
+          "url": "https://www.youtube.com/watch?v=KTCDxjJvs2U"
+        }
+      ]
+    },
+    "rg-2017": {
+      "context": "纳达尔上一次捧起火枪手杯是在 2014 年。决赛对手瓦林卡既是 2015 年法网冠军，也曾在 2014 年澳网决赛击败他。",
+      "moments": [
+        [
+          "决赛之前",
+          "不失一盘进入决赛",
+          "纳达尔一路没有丢盘，第三轮对巴西拉什维利整场仅丢一局。瓦林卡则从另一半区进入决赛。"
+        ],
+        [
+          "前两盘 · 6–2、6–3",
+          "连拿两盘，瓦林卡尚未赢下一盘",
+          "纳达尔连拿前两盘，分别只丢两局和三局。瓦林卡若想逆转，必须在纳达尔整届赛事未失一盘的情况下连赢三盘。"
+        ],
+        [
+          "第 3 盘 · 6–1",
+          "以三盘完成十冠",
+          "纳达尔在最后一盘只丢一局。瓦林卡三盘合计拿到六局，纳达尔就此时隔三年再次在巴黎夺冠。"
+        ]
+      ],
+      "impact": "纳达尔成为公开赛年代首位在同一项大满贯单打赛事拿到十冠的球员。整届法网他未失一盘，合计只丢 35 局。",
+      "sources": [
+        [
+          "法网 · 瓦林卡档案",
+          "https://www.rolandgarros.com/en-us/players/7815-s.wawrinka"
+        ],
+        [
+          "法网 · 决赛集锦",
+          "https://www.rolandgarros.com/en-us/video/nadal-wawrinka-roland-garros-2017-final-highlights"
+        ],
+        [
+          "ATP · 年度媒体资料",
+          "https://www.atptour.com/-/media/22d42ff5702f4b30b5ac80aad6289a73.pdf"
+        ],
+        [
+          "法网 · 纳达尔纪录",
+          "https://www.rolandgarros.com/en-us/article/rafael-nadal-numbers-figures-14-roland-garros-records-clay-victories"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "官方集锦",
+          "publisher": "法网",
+          "url": "https://www.rolandgarros.com/en-us/video/nadal-wawrinka-roland-garros-2017-final-highlights"
+        }
+      ]
+    },
+    "barcelona-2021": {
+      "context": "西西帕斯刚夺下蒙特卡洛大师赛冠军，打进这场决赛前，当年红土赛事九战全胜、一盘未失。纳达尔则要争取个人第十二座巴塞罗那冠军。",
+      "moments": [
+        [
+          "第 1、2 盘 · 6–4、6–7 (6)",
+          "西西帕斯先救两个冠军点",
+          "纳达尔先赢一盘，又在第二盘 5–4 时拿到两个接发球冠军点。西西帕斯上网化险，随后从抢七 2–4 落后追到 8–6。"
+        ],
+        [
+          "决胜盘 · 4–5、30–40",
+          "这一次轮到纳达尔救赛点",
+          "纳达尔在自己的发球局只差一分就会输球。他以反手防守撑过回合，再用正手直线逼退对手，救回冠军点。"
+        ],
+        [
+          "决胜盘 · 7–5",
+          "从濒临失利到连赢三局",
+          "纳达尔守住 4–5 那个发球局，下一局利用有深度的接发完成破发，最后在自己的发球局兑现全场第三个冠军点。"
+        ]
+      ],
+      "impact": "这场三盘决赛打了 3 小时 38 分钟。纳达尔收下巴塞罗那第十二冠，也结束了西西帕斯该赛季的红土连胜。",
+      "sources": [
+        [
+          "ATP · 决赛战报",
+          "https://www.atptour.com/en/news/nadal-tsitsipas-barcelona-2021-sunday/"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "全场回放",
+          "publisher": "Tennis TV",
+          "access": "需订阅",
+          "url": "https://www.tennistv.com/videos/2339127/barcelona-2021-final-nadal-tsitsipas"
+        }
+      ]
+    },
+    "ao-2022": {
+      "context": "脚伤提前结束了纳达尔的 2021 赛季。回到墨尔本，他在决赛面对刚赢得美网冠军、世界排名第二的梅德韦杰夫。两人的上一次大满贯决赛交手是 2019 年美网。",
+      "moments": [
+        [
+          "前两盘 · 2–6、6–7 (5)",
+          "梅德韦杰夫先拿两盘",
+          "纳达尔在第二盘曾有机会扳平，但梅德韦杰夫抢七取胜。纳达尔在前两盘的一发进球率都不到 55%。"
+        ],
+        [
+          "第 3 盘 · 2–3、0–40",
+          "连救三个破发点",
+          "纳达尔保住这个发球局，并以 6–4 追回一盘。澳网统计显示，他第三盘一发进球率升到 82%，在底线内击打正手的比例也明显提高。"
+        ],
+        [
+          "第 4 盘 · 6–4",
+          "站位继续前移",
+          "纳达尔在第四盘有 35% 的正手在底线内完成，而首盘只有 11%。他再次以 6–4 取胜，把决赛带进第五盘。"
+        ],
+        [
+          "决胜盘 · 7–5",
+          "第一次没能发球胜赛，第二次兑现",
+          "纳达尔在 5–4 发球胜赛时被回破。他随即再次破发，以 6–5 进入第二个发球胜赛局，这次没有再交出领先。"
+        ]
+      ],
+      "impact": "这场逆转用时 5 小时 24 分钟。纳达尔时隔 13 年再夺澳网，成为当时首位拿到 21 座大满贯男单冠军的球员，并完成四大满贯各赢至少两次。",
+      "sources": [
+        [
+          "澳网 · 决赛战报",
+          "https://ausopen.com/articles/match-report/alone-top-nadal-wins-record-21st-major-singles-title"
+        ],
+        [
+          "澳网 · 发球与站位分析",
+          "https://ausopen.com/articles/news/analysis-nadal-steps-takes-control-and-creates-history"
+        ],
+        [
+          "澳网 · 比赛用时档案",
+          "https://ausopen.com/articles/news/10-longest-matches-australian-open-history"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "全场回放",
+          "publisher": "澳网",
+          "youtube": "6I06-ITW88k",
+          "url": "https://www.youtube.com/watch?v=6I06-ITW88k"
+        }
+      ]
+    },
+    "rg-qf-2022": {
+      "context": "德约科维奇是卫冕冠军，也在上一年法网半决赛淘汰了纳达尔。两人第 59 次交手，这一次在菲利普·夏蒂埃球场的夜场争一个半决赛席位。",
+      "moments": [
+        [
+          "前两盘 · 6–2、4–6",
+          "领先后被拖回同一起跑线",
+          "纳达尔在首盘两度破发。第二盘耗时约一个半小时，德约科维奇追回早段落后，把盘分扳成 1–1。"
+        ],
+        [
+          "第 3 盘 · 6–2",
+          "纳达尔重夺盘分领先",
+          "纳达尔再次只让对手拿到两局。德约科维奇进入第四盘后反击，一度以 5–2 领先。"
+        ],
+        [
+          "第 4 盘 · 7–6 (4)",
+          "救两个盘点，兑现第四个赛点",
+          "德约科维奇发球争取第五盘时握有两个盘点，纳达尔都救了回来。抢七中，德约科维奇接连挽救三个赛点，纳达尔最终以 7–4 结束比赛。"
+        ]
+      ],
+      "impact": "比赛持续 4 小时 12 分钟，在巴黎当地时间午夜之后结束。纳达尔第 15 次打进法网半决赛，随后拿到第十四冠。",
+      "sources": [
+        [
+          "法网 · 当日战报",
+          "https://www.rolandgarros.com/en-us/article/rg2022-day-10-live-fernandez-gauff-alcaraz-nadal-djokovic"
+        ],
+        [
+          "法网 · 第四盘及赛后采访",
+          "https://www.rolandgarros.com/en-us/article/rg2022-novak-djokovic-i-lost-to-a-better-player-today"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "官方集锦",
+          "publisher": "法网",
+          "youtube": "jzBneaWSswY",
+          "url": "https://www.youtube.com/watch?v=jzBneaWSswY"
+        }
+      ]
+    },
+    "rg-2022": {
+      "context": "纳达尔带着长期脚伤来到巴黎，与奥热-阿利亚西姆和德约科维奇的比赛都持续了四个多小时。决赛里的鲁德在纳达尔网校训练过，这是两人首次在巡回赛交手，也是鲁德第一次打进大满贯决赛。",
+      "moments": [
+        [
+          "第 1 盘 · 6–3",
+          "纳达尔先用正手穿越取得破发",
+          "纳达尔很快以 2–0 领先，随后将比分拉到 4–1，拿下首盘。"
+        ],
+        [
+          "第 2 盘 · 从 1–3 到 6–3",
+          "鲁德提高进攻强度，纳达尔连拿五局",
+          "鲁德先破发建立领先，纳达尔持续压迫他的反手，连赢五局。鲁德在盘点上双误，盘分来到 0–2。"
+        ],
+        [
+          "第 3 盘 · 6–0",
+          "连赢十一局收尾",
+          "纳达尔在第三盘没有丢掉任何一局，以一记反手制胜分兑现冠军点。最后十一局全部由他拿下。"
+        ]
+      ],
+      "impact": "36 岁的纳达尔在 2 小时 18 分钟内赢下法网第十四冠和大满贯男单第 22 冠，并首次在同一赛季连赢澳网和法网。",
+      "sources": [
+        [
+          "法网 · 决赛战报",
+          "https://www.rolandgarros.com/en-us/article/nadal-reigns-supreme-with-14th-roland-garros-title-rg2022"
+        ]
+      ],
+      "videos": [
+        {
+          "kind": "官方集锦",
+          "publisher": "法网",
+          "url": "https://www.rolandgarros.com/en-us/video/highlights-nadal-v-ruud-final-rg2022"
+        }
+      ]
+    }
+  },
+  "photos": [
+    {
+      "id": "paris-2006",
+      "date": "2006-06-11",
+      "group": "法网",
+      "title": "纳达尔捧起火枪手杯",
+      "caption": "击败费德勒后，纳达尔捧起个人第二座法网男单奖杯。",
+      "credit": "Sylvain Weber",
+      "titleId": "2006-pa",
+      "image": "assets/champions/paris-2006.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_at_the_2006_French_Open.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "paris-2006-closeup",
+      "date": "2006-06-11",
+      "group": "法网",
+      "title": "颁奖后的火枪手杯特写",
+      "caption": "拿下个人第二座法网男单冠军后，纳达尔抱着火枪手杯。",
+      "credit": "Sylvain Weber",
+      "titleId": "2006-pa",
+      "image": "assets/champions/paris-2006-closeup.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nadal_autographi%C3%A9.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "madrid-2017",
+      "date": "2017-05-14",
+      "group": "巡回赛",
+      "title": "马德里颁奖仪式",
+      "caption": "纳达尔在决赛击败多米尼克·蒂姆，拿下第五座马德里单打冠军。画面摄于赛后颁奖仪式。",
+      "credit": "Diario de Madrid",
+      "titleId": "2017-md",
+      "image": "assets/champions/madrid-2017.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrega_de_premios_del_Mutua_Madrid_Open_2017_01.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "toronto-2008",
+      "date": "2008",
+      "group": "巡回赛",
+      "title": "纳达尔与罗杰斯杯",
+      "caption": "2008 年，纳达尔在多伦多夺得加拿大公开赛男单冠军。画面中他手捧罗杰斯杯。",
+      "credit": "ataelw",
+      "titleId": "2008-ca08",
+      "image": "assets/champions/toronto-2008.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_holding_the_2008_Rogers_Cup_trophy2.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "tokyo-2010-win",
+      "date": "2010-10-10",
+      "group": "巡回赛",
+      "title": "东京赛场上的欢呼",
+      "caption": "2010 年日本公开赛决赛日，纳达尔在有明网球场举起双臂。他在该届决赛击败加埃尔·孟菲尔斯。",
+      "credit": "Christopher Johnson",
+      "titleId": "2010-tk",
+      "image": "assets/champions/tokyo-2010-win.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_brazos_en_alto_-_9919_2_Japan_Open_Tennis_Tokio_2010.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "rio-2016",
+      "date": "2016-08-12",
+      "group": "奥运会",
+      "title": "并肩走向金牌领奖台",
+      "caption": "纳达尔和马克·洛佩斯在里约奥运会赢得男双金牌。画面中两人正走向领奖台。",
+      "credit": "Rwjabour",
+      "titleId": null,
+      "image": "assets/champions/rio-2016.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Premia%C3%A7%C3%A3o_Ouro_duplas_masculinas_-_Rio_2016.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "paris-2006-final",
+      "date": "2006-06-11",
+      "group": "法网",
+      "title": "法网决赛的接发球",
+      "caption": "2006 年法网决赛，纳达尔准备接费德勒的发球。他最终用四盘拿下个人第二座火枪手杯。",
+      "credit": "Sylvain Weber",
+      "titleId": "2006-pa",
+      "image": "assets/champions/paris-2006-final.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_and_Roger_Federer_at_the_2006_French_Open.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "wimbledon-2008-final",
+      "date": "2008-07-06",
+      "group": "温网",
+      "title": "费德勒发球争取第三盘",
+      "caption": "2008 年温网决赛第三盘，费德勒迎来发球胜盘局。纳达尔最终以 9 比 7 拿下第五盘，首夺温网冠军。",
+      "credit": "David Underdown",
+      "titleId": "2008-wi",
+      "image": "assets/champions/wimbledon-2008-final.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Men's_final_2008%2C_Federer_serves_for_3rd_set.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "wimbledon-2008-royal",
+      "date": "2008-07-06",
+      "group": "温网",
+      "title": "夺冠后走向皇家包厢",
+      "caption": "击败费德勒后，纳达尔走过转播席屋顶，接受西班牙阿斯图里亚斯亲王和王妃祝贺。",
+      "credit": "David Underdown",
+      "titleId": "2008-wi",
+      "image": "assets/champions/wimbledon-2008-royal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nadal-Royal_Box.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "us-open-2010-trophy",
+      "date": "2010-09-13",
+      "group": "美网",
+      "title": "美网决赛后的颁奖现场",
+      "caption": "2010 年美网男单决赛后，亚瑟·阿什球场举行颁奖。纳达尔击败德约科维奇，夺得个人首座美网男单冠军。",
+      "credit": "JC",
+      "titleId": "2010-us",
+      "image": "assets/champions/us-open-2010-trophy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:US_Open_final_trophy_presentation_(4989776851).jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "tokyo-2010-trophy",
+      "date": "2010-10-10",
+      "group": "巡回赛",
+      "title": "捧起东京公开赛冠军奖杯",
+      "caption": "纳达尔在日本公开赛男单决赛击败孟菲尔斯。画面摄于赛后，他手捧冠军奖杯。",
+      "credit": "Christopher Johnson",
+      "titleId": "2010-tk",
+      "image": "assets/champions/tokyo-2010-trophy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_con_la_copa_-_0010_Japan_Open_Tennis_Tokio_2010.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "madrid-2017-podium",
+      "date": "2017-05-14",
+      "group": "巡回赛",
+      "title": "马德里市长为纳达尔颁奖",
+      "caption": "马德里市长曼努埃拉·卡梅纳把冠军奖杯交给纳达尔，决赛对手蒂姆站在一旁。",
+      "credit": "Diario de Madrid",
+      "titleId": "2017-md",
+      "image": "assets/champions/madrid-2017-podium.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrega_de_premios_del_Mutua_Madrid_Open_2017_02.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "portraits": {
+    "罗杰·费德勒": {
+      "image": "assets/players/federer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_%28cropped%29.jpg",
+      "credit": "Tatiana from Moscow, Russia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "诺瓦克·德约科维奇": {
+      "image": "assets/players/djokovic.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg",
+      "credit": "Andymiah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "丹尼尔·梅德韦杰夫": {
+      "image": "assets/players/medvedev.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Danill_Medvedev_Miami_2019_%28cropped%29.jpg",
+      "credit": "LacosteWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "斯特凡诺斯·西西帕斯": {
+      "image": "assets/players/tsitsipas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tsitsipas_S._MCM22_%28cropped%29.jpg",
+      "credit": "si.robi",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "胡安·马丁·德尔波特罗": {
+      "image": "assets/players/del-potro.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Juan_Martin_Del_Potro_-_Queen%27s_Club_2011.jpg",
+      "credit": "Kate",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "斯坦·瓦林卡": {
+      "image": "assets/players/wawrinka.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stan_Wawrinka_at_the_media_conference_ahead_of_the_Swiss_Indoors_Basel_2026_%28his_final_tournament%29_DSC01852_%28cropped%29.jpg",
+      "credit": "Skyscraper2010",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "卡斯珀·鲁德": {
+      "image": "assets/players/ruud.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruud_RG22_%2858%29_%2852144535415%29.jpg",
+      "credit": "si.robi",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "博蒂克·范德赞德舒尔普": {
+      "image": "assets/players/zandschulp.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Van_de_Zandschulp_MCM22_%2811%29_%2852036444288%29.jpg",
+      "credit": "si.robi",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "何塞·阿卡苏索": {
+      "image": "assets/players/acasuso.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Acasuso_Roland_Garros_2009_1.jpg",
+      "credit": "ZBOBZ",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "马里亚诺·普埃尔塔": {
+      "image": "assets/players/puerta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mariano_Puerta_at_the_2005_French_Open.png",
+      "credit": "Fresternoch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "纳达尔": {
+      "image": "assets/champions/toronto-2008.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_holding_the_2008_Rogers_Cup_trophy2.jpg",
+      "credit": "ataelw",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  "rivalArchive": {
+    "federer": {
+      "matches": [
+        [
+          2004,
+          "迈阿密大师赛",
+          "硬地",
+          "32 强",
+          true,
+          "6–3 / 6–3"
+        ],
+        [
+          2005,
+          "迈阿密大师赛",
+          "硬地",
+          "决赛",
+          false,
+          "6–2 / 7–6(4) / 6–7(5) / 3–6 / 1–6"
+        ],
+        [
+          2005,
+          "法国公开赛",
+          "红土",
+          "半决赛",
+          true,
+          "6–3 / 4–6 / 6–4 / 6–3"
+        ],
+        [
+          2006,
+          "迪拜公开赛",
+          "硬地",
+          "决赛",
+          true,
+          "2–6 / 6–4 / 6–4"
+        ],
+        [
+          2006,
+          "蒙特卡洛大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–2 / 6–7(2) / 6–3 / 7–6(5)"
+        ],
+        [
+          2006,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–7(0) / 7–6(5) / 6–4 / 2–6 / 7–6(5)"
+        ],
+        [
+          2006,
+          "法国公开赛",
+          "红土",
+          "决赛",
+          true,
+          "1–6 / 6–1 / 6–4 / 7–6(4)",
+          false,
+          "rg-2006"
+        ],
+        [
+          2006,
+          "温布尔登",
+          "草地",
+          "决赛",
+          false,
+          "0–6 / 6–7(5) / 7–6(2) / 3–6"
+        ],
+        [
+          2006,
+          "网球大师杯",
+          "室内硬地",
+          "半决赛",
+          false,
+          "4–6 / 5–7"
+        ],
+        [
+          2007,
+          "蒙特卡洛大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–4 / 6–4"
+        ],
+        [
+          2007,
+          "汉堡大师赛",
+          "红土",
+          "决赛",
+          false,
+          "6–2 / 2–6 / 0–6"
+        ],
+        [
+          2007,
+          "法国公开赛",
+          "红土",
+          "决赛",
+          true,
+          "6–3 / 4–6 / 6–3 / 6–4"
+        ],
+        [
+          2007,
+          "温布尔登",
+          "草地",
+          "决赛",
+          false,
+          "6–7(7) / 6–4 / 6–7(3) / 6–2 / 2–6"
+        ],
+        [
+          2007,
+          "网球大师杯",
+          "室内硬地",
+          "半决赛",
+          false,
+          "4–6 / 1–6"
+        ],
+        [
+          2008,
+          "蒙特卡洛大师赛",
+          "红土",
+          "决赛",
+          true,
+          "7–5 / 7–5"
+        ],
+        [
+          2008,
+          "汉堡大师赛",
+          "红土",
+          "决赛",
+          true,
+          "7–5 / 6–7(3) / 6–3"
+        ],
+        [
+          2008,
+          "法国公开赛",
+          "红土",
+          "决赛",
+          true,
+          "6–1 / 6–3 / 6–0"
+        ],
+        [
+          2008,
+          "温布尔登",
+          "草地",
+          "决赛",
+          true,
+          "6–4 / 6–4 / 6–7(5) / 6–7(8) / 9–7",
+          false,
+          "wimbledon-2008"
+        ],
+        [
+          2009,
+          "澳大利亚公开赛",
+          "硬地",
+          "决赛",
+          true,
+          "7–5 / 3–6 / 7–6(3) / 3–6 / 6–2"
+        ],
+        [
+          2009,
+          "马德里大师赛",
+          "红土",
+          "决赛",
+          false,
+          "4–6 / 4–6"
+        ],
+        [
+          2010,
+          "马德里大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–4 / 7–6(5)"
+        ],
+        [
+          2010,
+          "ATP 年终总决赛",
+          "室内硬地",
+          "决赛",
+          false,
+          "3–6 / 6–3 / 1–6"
+        ],
+        [
+          2011,
+          "迈阿密大师赛",
+          "硬地",
+          "半决赛",
+          true,
+          "6–3 / 6–2"
+        ],
+        [
+          2011,
+          "马德里大师赛",
+          "红土",
+          "半决赛",
+          true,
+          "5–7 / 6–1 / 6–3"
+        ],
+        [
+          2011,
+          "法国公开赛",
+          "红土",
+          "决赛",
+          true,
+          "7–5 / 7–6(3) / 5–7 / 6–1"
+        ],
+        [
+          2011,
+          "ATP 年终总决赛",
+          "室内硬地",
+          "小组赛",
+          false,
+          "3–6 / 0–6"
+        ],
+        [
+          2012,
+          "澳大利亚公开赛",
+          "硬地",
+          "半决赛",
+          true,
+          "6–7(5) / 6–2 / 7–6(5) / 6–4"
+        ],
+        [
+          2012,
+          "印第安维尔斯大师赛",
+          "硬地",
+          "半决赛",
+          false,
+          "3–6 / 4–6"
+        ],
+        [
+          2013,
+          "印第安维尔斯大师赛",
+          "硬地",
+          "四分之一决赛",
+          true,
+          "6–4 / 6–2"
+        ],
+        [
+          2013,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–1 / 6–3"
+        ],
+        [
+          2013,
+          "辛辛那提大师赛",
+          "硬地",
+          "四分之一决赛",
+          true,
+          "5–7 / 6–4 / 6–3"
+        ],
+        [
+          2013,
+          "ATP 年终总决赛",
+          "室内硬地",
+          "半决赛",
+          true,
+          "7–5 / 6–3"
+        ],
+        [
+          2014,
+          "澳大利亚公开赛",
+          "硬地",
+          "半决赛",
+          true,
+          "7–6(4) / 6–3 / 6–3"
+        ],
+        [
+          2015,
+          "巴塞尔室内赛",
+          "室内硬地",
+          "决赛",
+          false,
+          "3–6 / 7–5 / 3–6"
+        ],
+        [
+          2017,
+          "澳大利亚公开赛",
+          "硬地",
+          "决赛",
+          false,
+          "4–6 / 6–3 / 1–6 / 6–3 / 3–6",
+          false,
+          "ao-2017"
+        ],
+        [
+          2017,
+          "印第安维尔斯大师赛",
+          "硬地",
+          "16 强",
+          false,
+          "2–6 / 3–6"
+        ],
+        [
+          2017,
+          "迈阿密大师赛",
+          "硬地",
+          "决赛",
+          false,
+          "3–6 / 4–6"
+        ],
+        [
+          2017,
+          "上海大师赛",
+          "硬地",
+          "决赛",
+          false,
+          "4–6 / 3–6"
+        ],
+        [
+          2019,
+          "法国公开赛",
+          "红土",
+          "半决赛",
+          true,
+          "6–3 / 6–4 / 6–2"
+        ],
+        [
+          2019,
+          "温布尔登",
+          "草地",
+          "半决赛",
+          false,
+          "6–7(3) / 6–1 / 3–6 / 4–6"
+        ]
+      ],
+      "sources": [
+        [
+          "ATP · 40 场交手回顾",
+          "https://www.atptour.com/en/news/federer-nadal"
+        ],
+        [
+          "ATP · 两人的交手统计",
+          "https://www.atptour.com/en/news/rafael-nadal-retirement-greatest-rivalries"
+        ],
+        [
+          "逐场资料对照",
+          "https://en.wikipedia.org/wiki/Federer%E2%80%93Nadal_rivalry#List_of_all_matches"
+        ]
+      ]
+    },
+    "djokovic": {
+      "matches": [
+        [
+          2006,
+          "法国公开赛",
+          "红土",
+          "四分之一决赛",
+          true,
+          "6–4 / 6–4",
+          true,
+          null
+        ],
+        [
+          2007,
+          "印第安维尔斯大师赛",
+          "硬地",
+          "决赛",
+          true,
+          "6–2 / 7–5"
+        ],
+        [
+          2007,
+          "迈阿密大师赛",
+          "硬地",
+          "四分之一决赛",
+          false,
+          "3–6 / 4–6"
+        ],
+        [
+          2007,
+          "罗马大师赛",
+          "红土",
+          "四分之一决赛",
+          true,
+          "6–2 / 6–3"
+        ],
+        [
+          2007,
+          "法国公开赛",
+          "红土",
+          "半决赛",
+          true,
+          "7–5 / 6–4 / 6–2"
+        ],
+        [
+          2007,
+          "温布尔登",
+          "草地",
+          "半决赛",
+          true,
+          "3–6 / 6–1 / 4–1",
+          true,
+          null
+        ],
+        [
+          2007,
+          "加拿大大师赛",
+          "硬地",
+          "半决赛",
+          false,
+          "5–7 / 3–6"
+        ],
+        [
+          2007,
+          "网球大师杯",
+          "室内硬地",
+          "小组赛",
+          true,
+          "6–4 / 6–4"
+        ],
+        [
+          2008,
+          "印第安维尔斯大师赛",
+          "硬地",
+          "半决赛",
+          false,
+          "3–6 / 2–6"
+        ],
+        [
+          2008,
+          "汉堡大师赛",
+          "红土",
+          "半决赛",
+          true,
+          "7–5 / 2–6 / 6–2"
+        ],
+        [
+          2008,
+          "法国公开赛",
+          "红土",
+          "半决赛",
+          true,
+          "6–4 / 6–2 / 7–6(3)"
+        ],
+        [
+          2008,
+          "女王俱乐部锦标赛",
+          "草地",
+          "决赛",
+          true,
+          "7–6(6) / 7–5"
+        ],
+        [
+          2008,
+          "辛辛那提大师赛",
+          "硬地",
+          "半决赛",
+          false,
+          "1–6 / 5–7"
+        ],
+        [
+          2008,
+          "北京奥运会",
+          "硬地",
+          "半决赛",
+          true,
+          "6–4 / 1–6 / 6–4"
+        ],
+        [
+          2009,
+          "戴维斯杯",
+          "红土",
+          "首轮单打",
+          true,
+          "6–4 / 6–4 / 6–1"
+        ],
+        [
+          2009,
+          "蒙特卡洛大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–3 / 2–6 / 6–1"
+        ],
+        [
+          2009,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          true,
+          "7–6(2) / 6–2"
+        ],
+        [
+          2009,
+          "马德里大师赛",
+          "红土",
+          "半决赛",
+          true,
+          "3–6 / 7–6(5) / 7–6(9)"
+        ],
+        [
+          2009,
+          "辛辛那提大师赛",
+          "硬地",
+          "半决赛",
+          false,
+          "1–6 / 4–6"
+        ],
+        [
+          2009,
+          "巴黎大师赛",
+          "室内硬地",
+          "半决赛",
+          false,
+          "2–6 / 3–6"
+        ],
+        [
+          2009,
+          "ATP 年终总决赛",
+          "室内硬地",
+          "小组赛",
+          false,
+          "6–7(5) / 3–6"
+        ],
+        [
+          2010,
+          "美国公开赛",
+          "硬地",
+          "决赛",
+          true,
+          "6–4 / 5–7 / 6–4 / 6–2",
+          false,
+          "us-open-2010"
+        ],
+        [
+          2010,
+          "ATP 年终总决赛",
+          "室内硬地",
+          "小组赛",
+          true,
+          "7–5 / 6–2"
+        ],
+        [
+          2011,
+          "印第安维尔斯大师赛",
+          "硬地",
+          "决赛",
+          false,
+          "6–4 / 3–6 / 2–6"
+        ],
+        [
+          2011,
+          "迈阿密大师赛",
+          "硬地",
+          "决赛",
+          false,
+          "6–4 / 3–6 / 6–7(4)"
+        ],
+        [
+          2011,
+          "马德里大师赛",
+          "红土",
+          "决赛",
+          false,
+          "5–7 / 4–6"
+        ],
+        [
+          2011,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          false,
+          "4–6 / 4–6"
+        ],
+        [
+          2011,
+          "温布尔登",
+          "草地",
+          "决赛",
+          false,
+          "4–6 / 1–6 / 6–1 / 3–6"
+        ],
+        [
+          2011,
+          "美国公开赛",
+          "硬地",
+          "决赛",
+          false,
+          "2–6 / 4–6 / 7–6(3) / 1–6"
+        ],
+        [
+          2012,
+          "澳大利亚公开赛",
+          "硬地",
+          "决赛",
+          false,
+          "7–5 / 4–6 / 2–6 / 7–6(5) / 5–7",
+          false,
+          "ao-2012"
+        ],
+        [
+          2012,
+          "蒙特卡洛大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–3 / 6–1"
+        ],
+        [
+          2012,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          true,
+          "7–5 / 6–3"
+        ],
+        [
+          2012,
+          "法国公开赛",
+          "红土",
+          "决赛",
+          true,
+          "6–4 / 6–3 / 2–6 / 7–5"
+        ],
+        [
+          2013,
+          "蒙特卡洛大师赛",
+          "红土",
+          "决赛",
+          false,
+          "2–6 / 6–7(1)"
+        ],
+        [
+          2013,
+          "法国公开赛",
+          "红土",
+          "半决赛",
+          true,
+          "6–4 / 3–6 / 6–1 / 6–7(3) / 9–7"
+        ],
+        [
+          2013,
+          "加拿大大师赛",
+          "硬地",
+          "半决赛",
+          true,
+          "6–4 / 3–6 / 7–6(2)"
+        ],
+        [
+          2013,
+          "美国公开赛",
+          "硬地",
+          "决赛",
+          true,
+          "6–2 / 3–6 / 6–4 / 6–1"
+        ],
+        [
+          2013,
+          "中国公开赛",
+          "硬地",
+          "决赛",
+          false,
+          "3–6 / 4–6"
+        ],
+        [
+          2013,
+          "ATP 年终总决赛",
+          "室内硬地",
+          "决赛",
+          false,
+          "3–6 / 4–6"
+        ],
+        [
+          2014,
+          "迈阿密大师赛",
+          "硬地",
+          "决赛",
+          false,
+          "3–6 / 3–6"
+        ],
+        [
+          2014,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          false,
+          "6–4 / 3–6 / 3–6"
+        ],
+        [
+          2014,
+          "法国公开赛",
+          "红土",
+          "决赛",
+          true,
+          "3–6 / 7–5 / 6–2 / 6–4"
+        ],
+        [
+          2015,
+          "蒙特卡洛大师赛",
+          "红土",
+          "半决赛",
+          false,
+          "3–6 / 3–6"
+        ],
+        [
+          2015,
+          "法国公开赛",
+          "红土",
+          "四分之一决赛",
+          false,
+          "5–7 / 3–6 / 1–6"
+        ],
+        [
+          2015,
+          "中国公开赛",
+          "硬地",
+          "决赛",
+          false,
+          "2–6 / 2–6"
+        ],
+        [
+          2015,
+          "ATP 年终总决赛",
+          "室内硬地",
+          "半决赛",
+          false,
+          "3–6 / 3–6"
+        ],
+        [
+          2016,
+          "多哈公开赛",
+          "硬地",
+          "决赛",
+          false,
+          "1–6 / 2–6"
+        ],
+        [
+          2016,
+          "印第安维尔斯大师赛",
+          "硬地",
+          "半决赛",
+          false,
+          "6–7(5) / 2–6"
+        ],
+        [
+          2016,
+          "罗马大师赛",
+          "红土",
+          "四分之一决赛",
+          false,
+          "5–7 / 6–7(4)"
+        ],
+        [
+          2017,
+          "马德里大师赛",
+          "红土",
+          "半决赛",
+          true,
+          "6–2 / 6–4"
+        ],
+        [
+          2018,
+          "罗马大师赛",
+          "红土",
+          "半决赛",
+          true,
+          "7–6(4) / 6–3"
+        ],
+        [
+          2018,
+          "温布尔登",
+          "草地",
+          "半决赛",
+          false,
+          "4–6 / 6–3 / 6–7(9) / 6–3 / 8–10"
+        ],
+        [
+          2019,
+          "澳大利亚公开赛",
+          "硬地",
+          "决赛",
+          false,
+          "3–6 / 2–6 / 3–6"
+        ],
+        [
+          2019,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          true,
+          "6–0 / 4–6 / 6–1"
+        ],
+        [
+          2020,
+          "ATP 杯",
+          "硬地",
+          "决赛单打",
+          false,
+          "2–6 / 6–7(4)"
+        ],
+        [
+          2020,
+          "法国公开赛",
+          "红土",
+          "决赛",
+          true,
+          "6–0 / 6–2 / 7–5"
+        ],
+        [
+          2021,
+          "罗马大师赛",
+          "红土",
+          "决赛",
+          true,
+          "7–5 / 1–6 / 6–3"
+        ],
+        [
+          2021,
+          "法国公开赛",
+          "红土",
+          "半决赛",
+          false,
+          "6–3 / 3–6 / 6–7(4) / 2–6"
+        ],
+        [
+          2022,
+          "法国公开赛",
+          "红土",
+          "四分之一决赛",
+          true,
+          "6–2 / 4–6 / 6–2 / 7–6(4)",
+          false,
+          "rg-qf-2022"
+        ],
+        [
+          2024,
+          "巴黎奥运会",
+          "红土",
+          "第二轮",
+          false,
+          "1–6 / 4–6"
+        ]
+      ],
+      "sources": [
+        [
+          "ATP · 60 场交手回顾",
+          "https://www.atptour.com/en/news/rivalries-nadal-djokovic"
+        ],
+        [
+          "ATP · 两人的交手统计",
+          "https://www.atptour.com/en/news/rafael-nadal-retirement-greatest-rivalries"
+        ],
+        [
+          "逐场资料对照",
+          "https://en.wikipedia.org/wiki/Djokovic%E2%80%93Nadal_rivalry#List_of_all_matches"
+        ]
+      ]
+    }
+  },
+  "careerPhases": [
+    {
+      "end": 2007,
+      "years": "2002–2007",
+      "title": "从马略卡走向大满贯",
+      "first": "mallorca-2002"
+    },
+    {
+      "end": 2011,
+      "years": "2008–2011",
+      "title": "金牌、世界第一与全满贯",
+      "first": "wimbledon-2008"
+    },
+    {
+      "end": 2016,
+      "years": "2012–2016",
+      "title": "伤病、复出与里约金牌",
+      "first": "ao-2012"
+    },
+    {
+      "end": 2021,
+      "years": "2017–2021",
+      "title": "重返巅峰，追平二十冠",
+      "first": "ao-2017"
+    },
+    {
+      "end": 2024,
+      "years": "2022–2024",
+      "title": "最后两座大满贯与告别",
+      "first": "ao-2022"
+    }
+  ],
+  "careerMilestones": [
+    {
+      "id": "no-one-2008",
+      "date": "2008-08-18",
+      "title": "首次登顶世界第一",
+      "event": "ATP 排名",
+      "tags": [
+        "里程碑"
+      ],
+      "label": "排名",
+      "story": "在连续 160 周排在世界第二之后，纳达尔第一次登上 ATP 单打世界第一。同一个夏天，他先赢得法网和温网，又在北京夺得奥运单打金牌。这个赛季最终以年终第一收官。",
+      "sources": [
+        [
+          "ATP · 首次登顶排名",
+          "https://www.atptour.com/es/news/primera-vez-de-nadal-como-numero-uno"
+        ]
+      ],
+      "related": [
+        "看世界第一纪录",
+        "records/"
+      ]
+    },
+    {
+      "id": "season-2015",
+      "date": "2015",
+      "title": "十年后首次全年无大满贯决赛",
+      "event": "赛季回顾",
+      "tags": [
+        "里程碑"
+      ],
+      "label": "赛季",
+      "story": "纳达尔在澳网和法网止步八强，温网止步第二轮，美网止步第三轮。即使没有打进任何大满贯决赛，他仍在布宜诺斯艾利斯、斯图加特和汉堡赢下三个巡回赛单打冠军，并以世界第五结束赛季。",
+      "sources": [
+        [
+          "ATP · 大满贯与年终排名档案",
+          "https://www.atptour.com/-/media/files/media-guide/2024/2024-atp-media-guide-player-bios-birthdays.pdf"
+        ],
+        [
+          "ATP · 历年冠军",
+          "https://www.atptour.com/es/players/rafael-nadal/n409/titles-and-finals"
+        ]
+      ],
+      "related": [
+        "看 2015 年的冠军",
+        "gallery/#season/2015"
+      ]
+    },
+    {
+      "id": "rg-withdrawal-2016",
+      "date": "2016-05-27",
+      "title": "左手腕伤，退出法网",
+      "event": "法国公开赛",
+      "tags": [
+        "法网",
+        "红土",
+        "复出"
+      ],
+      "label": "伤病",
+      "story": "前两轮过关后，纳达尔因左手腕伤势退出法网，第三轮没有出赛。这次退赛是赛前弃权，他并未在第三轮输掉一场已开打的比赛。随后他也缺席了温网。",
+      "sources": [
+        [
+          "法网 · 退赛发布会",
+          "https://www.youtube.com/watch?v=yH1WExdlI4Q"
+        ],
+        [
+          "ATP · 伤病与参赛记录",
+          "https://www.atptour.com/en/players/rafael-nadal/n409/bio"
+        ]
+      ]
+    },
+    {
+      "id": "rio-doubles-2016",
+      "date": "2016-08-12",
+      "title": "和马克·洛佩斯登上里约领奖台",
+      "event": "里约奥运会",
+      "tags": [
+        "里程碑",
+        "奥运"
+      ],
+      "label": "男双金牌",
+      "story": "纳达尔和马克·洛佩斯在男双决赛以 6–2、3–6、6–4 击败罗马尼亚组合梅尔贾和特卡乌。继北京男单金牌后，纳达尔收下第二枚奥运金牌，这一次和搭档一起夺得。",
+      "sources": [
+        [
+          "国际网联 · 里约男双决赛",
+          "https://www.itftennis.com/en/news-and-media/articles/lopez-and-nadal-win-gold-for-spain/"
+        ]
+      ],
+      "related": [
+        "看里约领奖现场",
+        "gallery/#photo/rio-2016"
+      ]
+    },
+    {
+      "id": "foot-injury-2021",
+      "date": "2021-08-20",
+      "title": "左脚伤让 2021 赛季提前结束",
+      "event": "赛季公告",
+      "tags": [
+        "复出"
+      ],
+      "label": "伤病",
+      "story": "纳达尔因持续的左脚问题宣布退出美网，并结束当年赛季。此前，他已经缺席温网和东京奥运会。下一次出战大满贯是 2022 年澳网，他在那里从决赛先丢两盘的局面逆转。",
+      "sources": [
+        [
+          "法网 · 赛季结束公告",
+          "https://www.rolandgarros.com/en-us/article/us-open-rafael-nadal-withdraw-injury-end-season"
+        ],
+        [
+          "ATP · 温网与东京退赛",
+          "https://www.atptour.com/en/news/nadal-announces-wimbledon-olympic-games-tokyo-withdrawal-2021"
+        ]
+      ],
+      "related": [
+        "看 2022 澳网逆转",
+        "classics/#match/ao-2022"
+      ]
+    },
+    {
+      "id": "top-ten-2023",
+      "date": "2023-03",
+      "title": "连续 912 周位居前十的纪录结束",
+      "event": "ATP 排名",
+      "tags": [
+        "里程碑"
+      ],
+      "label": "排名",
+      "story": "从 2005 年 4 月首次进入世界前十起，纳达尔连续 912 周留在前十之内。2023 年 3 月，这段横跨近 18 年的纪录结束。",
+      "sources": [
+        [
+          "ATP · 前十排名纪录",
+          "https://www.atptour.com/en/news/top-10-records-pepperstone-atp-rankings-50th-anniversary"
+        ],
+        [
+          "ATP · 生涯总结",
+          "https://www.atptour.com/-/media/sites/atp-tour/press/press-releases/rafael-nadal-announces-end-of-storied-career.pdf"
+        ]
+      ],
+      "related": [
+        "看排名纪录",
+        "records/"
+      ]
+    },
+    {
+      "id": "rg-absence-2023",
+      "date": "2023-05-18",
+      "title": "宣布缺席法网",
+      "event": "法国公开赛",
+      "tags": [
+        "法网",
+        "红土",
+        "复出"
+      ],
+      "label": "伤病",
+      "story": "澳网期间受伤后，纳达尔未能及时恢复。他在马略卡宣布缺席当年的法网，这是他从 2005 年首秀以来第一次未参加这项赛事。",
+      "sources": [
+        [
+          "法网 · 纳达尔缺席公告",
+          "https://www.rolandgarros.com/en-us/article/roland-garros-2023-rafael-nadal-withdraws"
+        ]
+      ],
+      "related": [
+        "看次年布里斯班复出",
+        "career/#match/brisbane-2024"
+      ]
+    },
+    {
+      "id": "retirement-2024",
+      "date": "2024-10-10",
+      "title": "宣布赛季结束后退役",
+      "event": "退役公告",
+      "tags": [
+        "里程碑"
+      ],
+      "label": "告别",
+      "story": "纳达尔宣布将在 2024 赛季结束后退出职业网坛，最后一项赛事是 11 月在马拉加举行的戴维斯杯决赛阶段。他选择在西班牙、代表国家队结束生涯。",
+      "sources": [
+        [
+          "ATP · 退役公告",
+          "https://www.atptour.com/en/news/nadal-october-2024-retirement-announcement"
+        ]
+      ],
+      "related": [
+        "看马拉加最后一战",
+        "career/#match/davis-2024"
+      ]
+    }
+  ]
+}

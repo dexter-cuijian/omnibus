@@ -7,7 +7,11 @@
 <meta name="theme-color" content="#121915">
 <title>万象志</title>
 <link rel="icon" href="assets/crown.svg" type="image/svg+xml">
+<link rel="stylesheet" href="topic-layout.css">
 <link rel="stylesheet" href="style.css">
+<script defer src="route-path.js"></script>
+<script defer src="topic-catalog.js"></script>
+<script defer src="topic-header.js"></script>
 <script defer src="locale.js"></script>
 <script defer src="assets/credits.js"></script>
 <script defer src="pre-1066.js"></script>
@@ -39,9 +43,9 @@
   <button type="button" data-site-language="zh-CN" lang="zh-CN" aria-pressed="true" data-keep-language>中文</button>
   <button type="button" data-site-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
 </nav>
-<header class="top royal-top">
+<header class="top royal-top topic-header">
   <div class="top-inner">
-    <a class="brand" href="#/" aria-label="王冠纪年首页"><img src="assets/crown.svg" alt=""><span>王冠纪年<small>CROWN CHRONICLE</small></span></a>
+    <a class="brand topic-home-link" href="./" aria-label="返回万象志首页"><img src="assets/crown.svg" alt=""><span>王冠纪年<small>CROWN CHRONICLE</small></span></a>
     <nav class="tabs" aria-label="主导航">
       <a data-tab="gallery" href="#/exhibit">君王与大事</a>
       <div class="compare-nav">
@@ -59,9 +63,9 @@
     <a href="#/walk">3D 展厅</a>
   </nav>
 </header>
-<header class="top macondo-top" aria-label="百年孤独页头">
+<header class="top macondo-top topic-header" aria-label="百年孤独页头">
   <div class="top-inner">
-    <a class="macondo-masthead" href="#/">
+    <a class="macondo-masthead topic-home-link" href="./" aria-label="返回万象志首页">
       百年孤独 <small lang="es">Cien años de soledad</small>
     </a>
     <nav aria-label="百年孤独专题导航">
