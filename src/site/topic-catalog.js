@@ -1,3 +1,7 @@
+const europeanHistoryNavigation = [
+  ['', '首页'], ['timeline/', '时间线'], ['people/', '人物'], ['documents/', '文献']
+];
+
 const omnibusTopics = [
   {
     id: 'chronicle', path: 'chronicle/', defaultHash: '#/chronicle/overview',
@@ -56,6 +60,40 @@ const omnibusTopics = [
       alt: '纳达尔捧着 2019 年法网冠军奖杯竖起拇指',
       credit: ['法网 2019 · Corinne Dubreuil / FFT','https://www.rolandgarros.com/en-us/photo-gallery/gallery-12-years-of-rafa-nadal-rg-wins']
     }
+  },
+  {
+    id: 'france', path: 'france/', title: '王权之后', titleId: 'cover-france-title',
+    navigation: europeanHistoryNavigation, language: 'zh-CN',
+    copy: '法国 · 从王朝、革命与帝国读到共和国。',
+    icon: 'france/assets/fleur-de-lis.svg', image: 'france/assets/bastille.webp',
+    alt: '让-皮埃尔·乌埃尔描绘的巴士底狱攻占场景',
+    credit: ['让-皮埃尔·乌埃尔 · 巴士底狱攻占图 · 公有领域','https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg']
+  },
+  {
+    id: 'germany', path: 'germany/', title: '边界两侧', titleId: 'cover-germany-title',
+    navigation: europeanHistoryNavigation, language: 'zh-CN',
+    copy: '德国 · 从诸邦与帝国读到分裂与再统一。',
+    icon: 'germany/assets/brandenburg-gate.svg', image: 'germany/assets/checkpoint.webp',
+    alt: '1989 年柏林查理检查站附近的街景',
+    credit: ['Frits Wiarda · 查理检查站 · CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:891119b_berlin_checkpoint_charlie_grenzuebergang.jpg','https://creativecommons.org/licenses/by-sa/3.0/']
+  },
+  {
+    id: 'spain', path: 'spain/', title: '王冠与两岸', titleId: 'cover-spain-title',
+    navigation: europeanHistoryNavigation, language: 'zh-CN',
+    copy: '西班牙 · 王冠联合、跨洋帝国与现代自治。',
+    icon: 'spain/assets/atlantic-sail.svg', image: 'spain/assets/alhambra.webp',
+    mobileImage: 'spain/assets/alhambra-mobile.webp',
+    alt: '格拉纳达阿尔罕布拉宫与远处的内华达山脉',
+    credit: ['Photoglob Company · 格拉纳达阿尔罕布拉宫 · 美国国会图书馆','https://www.loc.gov/pictures/item/2017660753/']
+  },
+  {
+    id: 'italy', path: 'italy/', title: '从城邦到共和国', titleId: 'cover-italy-title',
+    navigation: europeanHistoryNavigation, language: 'zh-CN',
+    copy: '意大利 · 半岛诸邦、统一建国与共和国诞生。',
+    icon: 'italy/assets/city-tower.svg', image: 'italy/assets/venice.webp',
+    mobileImage: 'italy/assets/venice-mobile.webp',
+    alt: '卡纳莱托画中的威尼斯大运河，远处是里亚托桥',
+    credit: ['卡纳莱托 · 《威尼斯大运河，南望里亚托桥》 · 大都会艺术博物馆','https://www.metmuseum.org/art/collection/search/438100']
   }
 ];
 

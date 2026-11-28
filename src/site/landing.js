@@ -170,6 +170,10 @@ function mountLanding(guide, signal) {
     buttons[current]?.removeAttribute('aria-current');
     buttons[index].setAttribute('aria-current','location');
     current = index;
+    const address = new URL(location.href);
+    if (index === 0) address.searchParams.delete('topic');
+    else address.searchParams.set('topic',omnibusTopics[index].id);
+    if (address.href !== location.href) history.replaceState(history.state,'',address);
     emphasizeTopics();
     revealCurrentInMenu();
     clearTimeout(prefetchTimer);
@@ -228,7 +232,6 @@ function mountLanding(guide, signal) {
   home.addEventListener('click',event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     event.preventDefault();
-    history.replaceState(null,'',home.href);
     showCover(covers[0]);
   },{signal});
   let wheelTimer;

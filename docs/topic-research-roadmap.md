@@ -2,6 +2,8 @@
 
 This is an editorial backlog for Crown Chronicle, One Hundred Years of Solitude, and Rafael Nadal. Start with changes that improve discovery or explain a relationship readers already encounter. Use source and media links in the page credits, with the interpretation and essential data available locally.
 
+See the [second-pass source index](topic-source-index.md) for item-level references, cross-check examples, and additional interaction comparisons.
+
 ## Crown Chronicle
 
 | Priority | Addition | Reader interaction | Sources and comparison |

@@ -2,6 +2,8 @@
 
 Create two standalone topics with a shared reading model and their own historical questions. France follows changes in the source of political authority across dynasties, revolutions, empires, and republics. Germany follows the relationships among territories, states, and governments, from the Holy Roman Empire through division and reunification. Begin with a compact overview, a dated timeline, and one deep story per topic. Expand the remaining periods after the pilot data and interactions have been checked.
 
+See the [second-pass source index](topic-source-index.md) for item-level references, cross-check examples, and additional interaction comparisons. The [history pilot design](history-pilot-design.md) records three follow-up research and design rounds and links to the clickable prototype.
+
 ## France
 
 Use `/france/` for the overview. A reader should be able to trace who exercised authority at a given date, under what institutions, and how that changed.

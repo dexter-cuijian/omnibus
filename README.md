@@ -7,6 +7,7 @@ Omnibus is a self-hostable collection of interactive features on history, litera
 - **Crown Chronicle** follows British monarchs and major events through a timeline, historical maps, a royal family tree, side-by-side comparisons, and a 3D gallery.
 - **One Hundred Years of Solitude** follows the Buendía family through a family tree, character profiles, a plot timeline, and relationship guides filtered by episode.
 - **Rafael Nadal** traces his tennis career through classic matches, head-to-head records, a trophy gallery, and archival photographs.
+- **After Royal Rule**, **On Both Sides of the Border**, **The Crown and Two Shores**, and **From City-States to Republic** cover France, Germany, Spain, and Italy with period indexes, event timelines, people, documents, and source notes.
 
 ## Run locally
 
@@ -18,7 +19,7 @@ cd omnibus
 python3 -m http.server 8867 --bind 127.0.0.1
 ```
 
-Open the [local site](http://127.0.0.1:8867/). The map and gallery load assets over HTTP. The gallery requires WebGL 2. Language and episode progress are stored in your browser.
+Open the [local site](http://127.0.0.1:8867/). The map and gallery load assets over HTTP. The gallery requires WebGL 2. The homepage language is stored in your browser. The Macondo events page offers a filter by episode.
 
 ## Self-hosting and checks
 
@@ -30,8 +31,8 @@ Run `python3 scripts/check.py` from the root with Python 3.9 or newer and Node.j
 
 - `src/site/` contains the homepage, topic catalogue, shared application shell, and site localization.
 - `src/shared/` contains the reusable topic header, footer, layout, and family tree with PNG export.
-- `src/topics/` contains the code, datasets, and translations for Crown Chronicle, Macondo, and Rafael Nadal.
-- `index.html` and the directory indexes in `chronicle/`, `macondo/`, and `nadal/` define the public pages. The public Nadal dataset stays at `nadal/data.json`.
+- `src/topics/` contains each topic's code, datasets, and translations.
+- `index.html` and each topic's directory indexes define the site's pages. The public Nadal dataset stays at `nadal/data.json`.
 - `assets/` and `nadal/assets/` hold site media and map data. `vendor/` holds bundled libraries and their licenses.
 
 ## License
@@ -40,4 +41,4 @@ The original code and project documentation are licensed under [MIT](LICENSE). I
 
 See [Adding a topic](docs/adding-topics.md) for directory routes, the shared header and the homepage catalogue.
 
-See the [topic research roadmap](docs/topic-research-roadmap.md) for content and interaction improvements, and the [France and Germany plan](docs/france-germany-topics-plan.md) for the next history topics.
+See the [topic research roadmap](docs/topic-research-roadmap.md) and the research for [France and Germany](docs/france-germany-topics-plan.md), [Spain](docs/spain-topic-research.md), and [Italy](docs/italy-topic-research.md).

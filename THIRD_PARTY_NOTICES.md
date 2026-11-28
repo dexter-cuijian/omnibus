@@ -29,6 +29,29 @@
 
 The Nadal carousel cover uses the resized [2006 Roland-Garros trophy photograph](https://commons.wikimedia.org/wiki/File:Nadal_photographi%C3%A9.jpg) by Sylvain Weber under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The Raging Bull mark and other Nadal materials are credited in the [topic's source notes](nadal/README.md).
 
+## European history topic images
+
+The following assets were resized and converted to WebP. Dates and descriptions refer to the depicted event or the source object, as noted in each caption.
+
+| Files | Source and credit | Reuse |
+| --- | --- | --- |
+| `france/assets/bastille.webp` | [Prise de la Bastille](https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg), Jean-Pierre Houël. | Public domain |
+| `france/assets/oath.webp` | [The Tennis Court Oath](https://commons.wikimedia.org/wiki/File:Serment_du_Jeu_de_Paume_-_Jacques-Louis_David.jpg), Jacques-Louis David. | Public domain |
+| `france/assets/napoleon.webp` | [The Emperor Napoleon in His Study at the Tuileries](https://www.nga.gov/artworks/46114-emperor-napoleon-his-study-tuileries), Jacques-Louis David, National Gallery of Art. | Public domain |
+| `france/assets/rights.webp` | [Declaration of the Rights of Man and of the Citizen](https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg), Jean-Jacques-François Le Barbier. | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `germany/assets/checkpoint.webp` | [Checkpoint Charlie](https://commons.wikimedia.org/wiki/File:891119b_berlin_checkpoint_charlie_grenzuebergang.jpg), Frits Wiarda. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `germany/assets/wall.webp` | [Fall of the Berlin Wall](https://commons.wikimedia.org/wiki/File:Berlin_fallofwall_emerson.jpg), Sharon Emerson. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `germany/assets/adenauer.webp` | [Konrad Adenauer](https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P000670,_Konrad_Adenauer.jpg), Bundesarchiv, B 145 Bild-P000670. | [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/) |
+| `germany/assets/basic-law.webp` | [Miniature edition of the German Basic Law](https://commons.wikimedia.org/wiki/File:Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland_(the_German_constitution).JPG), photographed by Almanaque Lusofonista in 2018. | Public domain dedication |
+| `spain/assets/alhambra.webp`, `spain/assets/alhambra-mobile.webp` | [Alhambra and Sierra Nevada, Granada](https://www.loc.gov/pictures/item/2017660753/), Photoglob Company, Library of Congress. | No known restrictions on publication |
+| `spain/assets/third-of-may.webp` | [The Third of May 1808](https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg), Francisco de Goya. | Public domain |
+| `spain/assets/charles-v.webp` | [Charles V at Mühlberg](https://commons.wikimedia.org/wiki/File:Carlos_V_en_la_Batalla_de_M%C3%BChlberg_-_crop.jpg), Titian, cropped reproduction. | Public domain |
+| `spain/assets/cadiz-constitution.webp` | [Cover of the 1812 Cádiz Constitution](https://commons.wikimedia.org/wiki/File:Portada_de_la_constituci%C3%B3n_de_c%C3%A1diz-1812.jpg). | Public domain |
+| `italy/assets/venice.webp`, `italy/assets/venice-mobile.webp` | [The Grand Canal, Venice, Looking South toward the Rialto Bridge](https://www.metmuseum.org/art/collection/search/438100), Canaletto, Metropolitan Museum of Art 2019.141.2. | Public domain |
+| `italy/assets/teano.webp` | [The meeting at Teano](https://commons.wikimedia.org/wiki/File:REALISM_MURAL_19TH.jpg), later depiction by Pietro Aldi. | Public domain |
+| `italy/assets/risorgimento.webp` | [Garibaldi, Victor Emmanuel II, and Cavour](https://commons.wikimedia.org/wiki/File:Garibaldi,_Victor_Emmanuel_II,_Cavour.jpg), published in the September 20, 1900 issue of *La Mujer*. | No known copyright restrictions per source record |
+| `italy/assets/signing.webp` | [Enrico De Nicola signing the Constitution](https://commons.wikimedia.org/wiki/File:President_Enrico_De_Nicola_sign_the_Italian_Constitution_1947.jpg), 1947. | Public domain per source record |
+
 ## Historical portraits
 
 The portraits below were resized or converted to WebP. The source link for each portrait also appears in the site's portrait credit.
