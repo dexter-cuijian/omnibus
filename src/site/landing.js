@@ -114,8 +114,8 @@ function mountLanding(guide, signal) {
   function layoutTopicArc() {
     if (compact.matches) return;
     const middle = list.scrollTop + list.clientHeight/2;
-    const halfSpan = Math.PI*.55/2;
-    const radius = 50*2.2;
+    const halfSpan = Math.PI*.7/2;
+    const radius = 128;
     // With two topics, use the upper shoulder and the middle of the arc.
     const center = middle + (buttons.length === 2 ? 20 : 0);
     const height = Math.max(40,list.clientHeight/2-25);

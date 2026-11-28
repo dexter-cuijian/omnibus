@@ -176,7 +176,7 @@ body:has(> .topic-footer) > .topic-header { flex: none; }
   inset: auto auto 100% 0;
   width: max-content;
   min-width: 100%;
-  max-width: min(480px, calc(100vw - 2 * var(--topic-gutter)));
+  max-width: min(720px, calc(100vw - 2 * var(--topic-gutter)));
   max-height: 35dvh;
   overflow: auto;
   overscroll-behavior: contain;
@@ -192,6 +192,9 @@ body:has(> .topic-footer) > .topic-header { flex: none; }
   transform: translateY(8px);
   transition: opacity .18s ease, transform .18s ease, visibility .18s;
 }
+
+.topic-footer-discovery nav img { flex: none; object-fit: contain; }
+.topic-footer-discovery nav [aria-current] { color: #fff2d5; }
 
 .topic-footer-discovery button[aria-expanded=true] + nav {
   visibility: visible;

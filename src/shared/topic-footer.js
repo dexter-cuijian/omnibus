@@ -24,40 +24,57 @@
   const discovery = footer.querySelector('.topic-footer-discovery');
   const trigger = discovery.querySelector('button');
   const related = discovery.querySelector('nav');
+  let pinned = false;
   function showTopics(show) {
     trigger.setAttribute('aria-expanded', String(show));
     related.inert = !show;
+  }
+  function closeTopics() {
+    pinned = false;
+    showTopics(false);
   }
 
   discovery.addEventListener('pointerenter', event => {
     if (event.pointerType === 'mouse') showTopics(true);
   });
   discovery.addEventListener('pointerleave', event => {
-    if (event.pointerType === 'mouse' && !discovery.contains(document.activeElement)) showTopics(false);
+    if (event.pointerType === 'mouse' && !pinned && !discovery.contains(document.activeElement)) closeTopics();
   });
-  trigger.addEventListener('click', () => showTopics(related.inert));
+  trigger.addEventListener('click', event => {
+    if (pinned || (event.detail === 0 && !related.inert)) closeTopics();
+    else {
+      pinned = true;
+      showTopics(true);
+    }
+  });
   discovery.addEventListener('focusout', event => {
-    if (!discovery.contains(event.relatedTarget) && !discovery.matches(':hover')) showTopics(false);
+    if (!discovery.contains(event.relatedTarget) && !discovery.matches(':hover')) closeTopics();
   });
   discovery.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || related.inert) return;
     event.preventDefault();
-    showTopics(false);
+    closeTopics();
     trigger.focus();
   });
   document.addEventListener('click', event => {
-    if (!discovery.contains(event.target)) showTopics(false);
+    if (!discovery.contains(event.target)) closeTopics();
   });
   const standalone = document.querySelector('[data-topic-header]')?.dataset.topicHeader;
   function updateTopics() {
     const current = standalone || document.body.dataset.activeTopic;
-    const others = current ? omnibusTopics.filter(topic => topic.id !== current) : [];
-    showTopics(false);
-    discovery.hidden = others.length === 0;
-    related.replaceChildren(...others.map(topic => {
+    const topics = current ? omnibusTopics : [];
+    closeTopics();
+    discovery.hidden = topics.length === 0;
+    related.replaceChildren(...topics.map(topic => {
       const link = document.createElement('a');
       link.href = topic.defaultHash ? topicRouteUrl(topic.defaultHash, siteRoot) : new URL(topic.path, siteRoot);
-      link.textContent = topic.title;
+      if (topic.id === current) link.setAttribute('aria-current','true');
+      const icon = document.createElement('img');
+      icon.src = new URL(topic.icon, siteRoot).href;
+      icon.alt = '';
+      icon.width = 16;
+      icon.height = 16;
+      link.append(icon,topic.title);
       return link;
     }));
   }
