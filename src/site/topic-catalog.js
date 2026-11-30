@@ -94,6 +94,54 @@ const omnibusTopics = [
     mobileImage: 'italy/assets/venice-mobile.webp',
     alt: '卡纳莱托画中的威尼斯大运河，远处是里亚托桥',
     credit: ['卡纳莱托 · 《威尼斯大运河，南望里亚托桥》 · 大都会艺术博物馆','https://www.metmuseum.org/art/collection/search/438100']
+  },
+  {
+    id: "watergate", path: "watergate/", title: "水门案卷", titleId: "cover-watergate-title",
+    navigation: [["", "首页"], ["timeline/", "案卷时间线"]], language: 'zh-CN',
+    copy: "水门事件 · 从闯入、公开听证读到总统录音和特赦。", icon: "watergate/assets/mark.svg",
+    image: "watergate/assets/cover.webp", mobileImage: "watergate/assets/cover-mobile.webp",
+    alt: "尼克松辞职信",
+    credit: ["尼克松辞职信 · Richard Nixon / U.S. National Archives · 公有领域 · 缩放与页面裁切", "https://commons.wikimedia.org/wiki/File:Letter_of_Resignation_of_Richard_M._Nixon%2C_1974.jpg"]
+  },
+  {
+    id: "titanic", path: "titanic/", title: "冰海余波", titleId: "cover-titanic-title",
+    navigation: [["", "首页"], ["voyage/", "航程与调查"]], language: 'zh-CN',
+    copy: "泰坦尼克号 · 从首航、获救者证词读到海难调查。", icon: "titanic/assets/mark.svg",
+    image: "titanic/assets/cover.webp", mobileImage: "titanic/assets/cover-mobile.webp",
+    alt: "泰坦尼克号启航",
+    credit: ["泰坦尼克号启航 · Photographer unknown · 公有领域 · 缩放与页面裁切", "https://commons.wikimedia.org/wiki/File:1912_Titanic_Departure.jpg"]
+  },
+  {
+    id: "rome", path: "rome/", title: "元老院之后", titleId: "cover-rome-title",
+    navigation: [["", "首页"], ["collections/", "藏品对读"]], language: 'zh-CN',
+    copy: "古罗马 · 从内战钱币与大理石肖像读到元首制。", icon: "rome/assets/mark.svg",
+    image: "rome/assets/cover.webp", mobileImage: "rome/assets/cover-mobile.webp",
+    alt: "奥古斯都大理石肖像",
+    credit: ["奥古斯都大理石肖像 · The Metropolitan Museum of Art, 07.286.115 · CC0 · 缩放与页面裁切", "https://www.metmuseum.org/art/collection/search/247993", "https://creativecommons.org/publicdomain/zero/1.0/"]
+  },
+  {
+    id: "cuba", path: "cuba/", title: "十三天", titleId: "cover-cuba-title",
+    navigation: [["", "首页"], ["days/", "逐日档案"]], language: 'zh-CN',
+    copy: "古巴导弹危机 · 按日期对读三方档案与公开声明。", icon: "cuba/assets/mark.svg",
+    image: "cuba/assets/cover.webp", mobileImage: "cuba/assets/cover-mobile.webp",
+    alt: "圣克里斯托瓦尔航拍，1962 年 11 月 1 日",
+    credit: ["圣克里斯托瓦尔航拍，1962 年 11 月 1 日 · U.S. Air Force · 公有领域 · 缩放与页面裁切", "https://commons.wikimedia.org/wiki/File:Cubacrisis_01_Nov_1962.jpg"]
+  },
+  {
+    id: "senna", path: "senna/", title: "发车灯熄灭", titleId: "cover-senna-title",
+    navigation: [["", "首页"], ["seasons/", "冠军赛季"]], language: 'zh-CN',
+    copy: "塞纳 · 三个冠军赛季与改变职业生涯的比赛。", icon: "senna/assets/mark.svg",
+    image: "senna/assets/cover.webp", mobileImage: "senna/assets/cover-mobile.webp",
+    alt: "塞纳在 1991 年美国大奖赛",
+    credit: ["塞纳在 1991 年美国大奖赛 · Stuart Seeger · CC BY 2.0 · 缩放与页面裁切", "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_1991_USA.jpg", "https://creativecommons.org/licenses/by/2.0/"]
+  },
+  {
+    id: "silk", path: "silk/", title: "长安向西", titleId: "cover-silk-title",
+    navigation: [["", "首页"], ["routes/", "地点与书信"]], language: 'zh-CN',
+    copy: "丝绸之路 · 沿长安—天山廊道读遗址、驿路和粟特书信。", icon: "silk/assets/mark.svg",
+    image: "silk/assets/cover.webp", mobileImage: "silk/assets/cover-mobile.webp",
+    alt: "交河故城",
+    credit: ["交河故城 · Radosław Botev / Fundacja Nomos · CC BY 3.0 PL · 缩放与页面裁切", "https://commons.wikimedia.org/wiki/File:Jiaohe_ruins_%281%29.jpg", "https://creativecommons.org/licenses/by/3.0/pl/"]
   }
 ];
 

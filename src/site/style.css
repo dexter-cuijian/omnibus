@@ -512,6 +512,13 @@ body[data-page="macondo"] .macondo-top{display:block;background:#202117;border-c
 .cover-germany{--cover-bg:#1e3337;--cover-theme:linear-gradient(145deg,#142a2a,#3e6162)}
 .cover-spain{--cover-bg:#3d2c21;--cover-theme:linear-gradient(145deg,#281e27,#8b592c)}
 .cover-italy{--cover-bg:#1e3149;--cover-theme:linear-gradient(145deg,#16263a,#426979)}
+.cover-watergate{--cover-bg:#29201c;--cover-theme:linear-gradient(145deg,#29201c,#614332)}
+.cover-titanic{--cover-bg:#172930;--cover-theme:linear-gradient(145deg,#172930,#284c5b)}
+.cover-rome{--cover-bg:#29241e;--cover-theme:linear-gradient(145deg,#29241e,#594732)}
+.cover-cuba{--cover-bg:#1a2824;--cover-theme:linear-gradient(145deg,#1a2824,#315748)}
+.cover-senna{--cover-bg:#202b23;--cover-theme:linear-gradient(145deg,#202b23,#3d573c)}
+.cover-silk{--cover-bg:#30271e;--cover-theme:linear-gradient(145deg,#30271e,#624c32)}
+
 .cover:is(.cover-france,.cover-germany,.cover-spain,.cover-italy) h2{font-size:clamp(43px,5.25vw,86px);line-height:1.1;white-space:normal;text-wrap:balance}
 .cover-italy h2{max-width:8em}
 .cover-nadal .cover-copy img{object-fit:contain}

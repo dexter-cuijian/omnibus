@@ -140,3 +140,28 @@ The [2017 Australian Open final photograph](https://commons.wikimedia.org/wiki/F
 ### Nadal ATP weekly rankings
 
 `nadal/weekly-rankings.json` is a player-only JSON extract of the 2000s, 2010s and 2020s ATP singles ranking CSVs compiled by Jeff Sackmann / Tennis Abstract and obtained from the [Tennis Sackmann Archive mirror](https://huggingface.co/datasets/Aneeshers/tennis-sackmann-archive/tree/main/atp). It filters athlete ID 104745, converts dates to ISO format, and sorts rows by publication date. It is distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+### Six archive and sports topics
+
+Images below were resized and re-encoded to WebP. The cover also has a smaller mobile copy. The page can crop the display of an image to fit its layout.
+
+| Asset | Source | Credit | Rights |
+| --- | --- | --- | --- |
+| `watergate/assets/cover.webp` | [Nixon’s letter of resignation](https://commons.wikimedia.org/wiki/File:Letter_of_Resignation_of_Richard_M._Nixon%2C_1974.jpg) | Richard Nixon / U.S. National Archives | U.S. public domain |
+| `watergate/assets/overview.webp` | [Nixon departing the White House on August 9, 1974](https://catalog.archives.gov/id/66394382) | White House Photo Office / U.S. National Archives | U.S. public domain |
+| `watergate/assets/reading.webp` | [Nixon’s farewell to White House staff](https://catalog.archives.gov/id/194597) | White House Photo Office / U.S. National Archives | U.S. public domain |
+| `titanic/assets/cover.webp` | [Titanic at the start of her maiden voyage](https://commons.wikimedia.org/wiki/File:1912_Titanic_Departure.jpg) | Photographer unknown | Public domain |
+| `titanic/assets/overview.webp` | [Archival photograph of RMS Titanic](https://commons.wikimedia.org/wiki/File:RMS_Titanic.jpg) | Photographer unknown | Public domain |
+| `titanic/assets/reading.webp` | [Lifeboats on their way to the Carpathia](https://commons.wikimedia.org/wiki/File:TITANIC_life_boats_on_way_to_CARPATHIA.png) | Bain News Service Collection / Library of Congress | No known copyright restrictions |
+| `rome/assets/cover.webp` | [Marble portrait of Augustus](https://www.metmuseum.org/art/collection/search/247993) | The Metropolitan Museum of Art, 07.286.115 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `rome/assets/overview.webp` | [Marble portrait of Augustus](https://www.metmuseum.org/art/collection/search/248119) | The Metropolitan Museum of Art, 08.258.47 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `rome/assets/reading.webp` | [Silver denarius of Octavian](https://www.metmuseum.org/art/collection/search/248037) | The Metropolitan Museum of Art, 08.170.89 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `cuba/assets/cover.webp` | [Aerial photograph of San Cristóbal on November 1, 1962](https://commons.wikimedia.org/wiki/File:Cubacrisis_01_Nov_1962.jpg) | U.S. Air Force | U.S. public domain |
+| `cuba/assets/overview.webp` | [Aerial photograph of Sagua la Grande on October 17, 1962](https://commons.wikimedia.org/wiki/File:Cubacrisis_17_Oct_1962.jpg) | U.S. Air Force | U.S. public domain |
+| `cuba/assets/reading.webp` | [EXCOMM meeting on October 29, 1962](https://commons.wikimedia.org/wiki/File:EXCOMM_meeting%2C_Cuban_Missile_Crisis%2C_29_October_1962.jpg) | Cecil Stoughton / John F. Kennedy Presidential Library and Museum, ST-A26-25-62 | U.S. public domain |
+| `senna/assets/cover.webp` | [Ayrton Senna at the 1991 United States Grand Prix](https://commons.wikimedia.org/wiki/File:Ayrton_Senna_1991_USA.jpg) | Stuart Seeger | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `senna/assets/overview.webp` | [Senna’s first championship in 1988](https://commons.wikimedia.org/wiki/File:Ayrton_Senna_in_1988.jpg) | Instituto Ayrton Senna | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `senna/assets/reading.webp` | [Senna and Prost at the 1989 Belgian Grand Prix](https://commons.wikimedia.org/wiki/File:1989_Belgian_GP_race_start_02.jpg) | madagascarica | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `silk/assets/cover.webp` | [Jiaohe ruins](https://commons.wikimedia.org/wiki/File:Jiaohe_ruins_%281%29.jpg) | Radosław Botev / Fundacja Nomos | [CC BY 3.0 PL](https://creativecommons.org/licenses/by/3.0/pl/) |
+| `silk/assets/overview.webp` | [Site of Hanyuan Hall at Daming Palace](https://commons.wikimedia.org/wiki/File:Site_of_Hanyuan_Hall.jpg) | 千里走单骑 (Ride alone for 1,000s of miles.) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `silk/assets/reading.webp` | [Structures at Jiaohe](https://commons.wikimedia.org/wiki/File:Jiaohe_-_Yarkhoto_ruins.jpg) | Scott Newman | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
