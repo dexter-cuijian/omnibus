@@ -55,13 +55,19 @@ function mountLanding(guide, signal) {
   nav.className = 'cover-nav';
   nav.setAttribute('aria-label','首页专题目录');
   const list = document.createElement('ol');
+  const position = document.createElement('button');
+  position.type = 'button';
+  position.className = 'cover-nav-position';
+  nav.append(position);
   const trigger = document.createElement('button');
   trigger.type = 'button';
   trigger.className = 'cover-topic-trigger';
-  trigger.setAttribute('aria-haspopup','dialog');
-  trigger.setAttribute('aria-controls','cover-topic-sheet');
-  trigger.setAttribute('aria-label','专题目录');
-  trigger.title = '专题目录';
+  for (const control of [trigger,position]) {
+    control.setAttribute('aria-haspopup','dialog');
+    control.setAttribute('aria-controls','cover-topic-sheet');
+    control.setAttribute('aria-label','专题目录');
+    control.title = '专题目录';
+  }
   trigger.innerHTML = '<span class="cover-topic-list-icon" aria-hidden="true"></span>';
   const sheet = document.createElement('dialog');
   sheet.id = 'cover-topic-sheet';
@@ -85,6 +91,8 @@ function mountLanding(guide, signal) {
     const thumbnail = document.createElement('img');
     thumbnail.className = 'cover-topic-thumbnail';
     thumbnail.alt = '';
+    thumbnail.loading = 'lazy';
+    thumbnail.decoding = 'async';
     button.append(thumbnail,name,dot);
     item.append(button);
     list.append(item);
@@ -111,15 +119,25 @@ function mountLanding(guide, signal) {
   let frame = 0;
   let prefetchTimer;
   const prefetched = new Set();
+  const arcSize = Math.min(5,buttons.length);
+  let arcStart = 0;
+  function updateArcWindow() {
+    arcStart = Math.max(0,Math.min(current-Math.floor(arcSize/2),buttons.length-arcSize));
+    buttons.forEach((button,index) => {
+      button.parentElement.hidden = !sheet.contains(list) && (index < arcStart || index >= arcStart+arcSize);
+    });
+    position.textContent = `${String(current+1).padStart(2,'0')} / ${buttons.length}`;
+    updateTopicArc();
+  }
   function layoutTopicArc() {
-    if (compact.matches) return;
+    if (!nav.contains(list)) return;
     const middle = list.scrollTop + list.clientHeight/2;
-    const halfSpan = Math.PI*.7/2;
+    const halfSpan = Math.PI/4;
     const radius = 128;
     // With two topics, use the upper shoulder and the middle of the arc.
     const center = middle + (buttons.length === 2 ? 20 : 0);
     const height = Math.max(40,list.clientHeight/2-25);
-    for (const button of buttons) {
+    for (const button of buttons.slice(arcStart,arcStart+arcSize)) {
       const y = (button.offsetTop+button.offsetHeight/2-center)/height;
       const angle = Math.asin(Math.max(-1,Math.min(1,y))*Math.sin(halfSpan));
       const inset = radius * (Math.cos(angle)-Math.cos(halfSpan));
@@ -127,15 +145,16 @@ function mountLanding(guide, signal) {
     }
   }
   function emphasizeTopics() {
-    if (compact.matches) return;
+    if (!nav.contains(list)) return;
     const focus = focusIndex < 0 ? current : focusIndex;
     const mouseY = pointerY === undefined ? undefined : pointerY-list.getBoundingClientRect().top+list.scrollTop;
-    const distances = buttons.map((button,i) => mouseY === undefined
-      ? Math.abs(focus-i)
+    const visible = buttons.slice(arcStart,arcStart+arcSize);
+    const distances = visible.map((button,i) => mouseY === undefined
+      ? Math.abs(focus-arcStart-i)
       : Math.abs(mouseY-button.offsetTop-button.offsetHeight/2)/button.offsetHeight);
     const closest = Math.min(...distances);
     const closestIndex = distances.indexOf(closest);
-    buttons.forEach((button,i) => {
+    visible.forEach((button,i) => {
       const distance = distances[i]-closest;
       button.style.setProperty('--topic-scale',Math.max(.63,1.13-distance*.14));
       button.style.setProperty('--topic-opacity',Math.max(.5,1-distance*.15));
@@ -146,17 +165,20 @@ function mountLanding(guide, signal) {
     layoutTopicArc();
     emphasizeTopics();
   }
+  function placeTopicList() {
+    if (compact.matches || sheet.open) sheetContent.append(list);
+    else nav.prepend(list);
+    updateArcWindow();
+  }
   const syncMenu = () => {
     if (sheet.open) sheet.close();
     nav.hidden = compact.matches;
-    (compact.matches ? sheetContent : nav).append(list);
-    updateTopicArc();
-    revealCurrentInMenu();
+    placeTopicList();
   };
   syncMenu();
   compact.addEventListener('change',syncMenu,{signal});
   function revealCurrentInMenu() {
-    if (current < 0 || (compact.matches && !sheet.open)) return;
+    if (current < 0 || !sheet.open) return;
     const item = buttons[current].getBoundingClientRect();
     const bounds = list.getBoundingClientRect();
     if (item.top < bounds.top) list.scrollTop += item.top-bounds.top;
@@ -174,7 +196,7 @@ function mountLanding(guide, signal) {
     if (index === 0) address.searchParams.delete('topic');
     else address.searchParams.set('topic',omnibusTopics[index].id);
     if (address.href !== location.href) history.replaceState(history.state,'',address);
-    emphasizeTopics();
+    updateArcWindow();
     revealCurrentInMenu();
     clearTimeout(prefetchTimer);
     const url = covers[index].querySelector('.cover-entry').href;
@@ -195,14 +217,21 @@ function mountLanding(guide, signal) {
     updateTopicArc();
     scheduleUpdate();
   },{signal});
-  trigger.addEventListener('click',() => {
+  function openTopicDirectory() {
     buttons.forEach((button,index) => {
-      const image = covers[index].querySelector('.cover-art img');
-      button.querySelector('img').src = image.currentSrc || omnibusTopics[index].mobileImage || image.src;
+      const cover = covers[index];
+      const topic = omnibusTopics[index];
+      const image = cover.querySelector('.cover-art img');
+      const preview = cover.classList.contains('cover-' + topic.id + '-local');
+      button.querySelector('img').src = preview ? image.src : topic.mobileImage || image.src;
     });
     sheet.showModal();
+    placeTopicList();
     revealCurrentInMenu();
-  },{signal});
+  }
+  trigger.addEventListener('click',openTopicDirectory,{signal});
+  position.addEventListener('click',openTopicDirectory,{signal});
+  sheet.addEventListener('close',placeTopicList,{signal});
   sheet.addEventListener('click',event => {
     if (event.target === sheet || event.target.closest('.cover-topic-close')) sheet.close();
   },{signal});
